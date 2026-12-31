@@ -35,7 +35,12 @@
  "rules": {
   "gapSec": 2,
   "songSeparationMin": 150,
-  "songsBetweenSpots": 3
+  "songsBetweenSpots": 3,
+  "notte": [
+   "22:30",
+   "06:00"
+  ],
+  "_noteSpot": "Uno spot con la voce ogni quattro, circa uno all’ora; gli altri sono sigle d’acqua. when: «notte» solo tra le ore di «notte»; «giorno» sempre."
  },
  "spots": [
   {
@@ -55,6 +60,22 @@
    "music": "Mezzanotte in laguna",
    "duration": 14.03,
    "src": "audio/sigle/mezzanotte-in-laguna.mp3"
+  },
+  {
+   "id": "natalia-la-gondola",
+   "music": "Natalia, la gondola",
+   "when": "giorno",
+   "voce": true,
+   "duration": 25.84,
+   "src": "audio/spot/natalia-la-gondola.mp3"
+  },
+  {
+   "id": "natalia-ultima-candela",
+   "music": "Natalia, l’ultima candela",
+   "when": "notte",
+   "voce": true,
+   "duration": 37.64,
+   "src": "audio/spot/natalia-ultima-candela.mp3"
   }
  ],
  "audioromanzo": {

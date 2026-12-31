@@ -16,7 +16,7 @@ const last = new Map(), plays = new Map();
 const cap = voci.filter(v => v.kind === "romanzo"), let_ = voci.filter(v => v.kind === "lettura"), pod = voci.filter(v => v.kind === "podcast");
 const moodW = (m, x) => { const i = m.indexOf(x); return i < 0 ? .35 : [3, 2, 1.4][i]; };
 const partAt = t => S.dayparts.find(p => t >= hm(p.from) && t < hm(p.to)) || S.dayparts.at(-1);
-let spotI = 0, sinceSpot = 0;
+let spotI = 0, voiceI = 0, waterI = 0, sinceSpot = 0;
 
 // sette puntate di capitoli consecutivi, di durata simile (la più lunga è la più corta possibile)
 const puntate = {}; {
@@ -53,7 +53,13 @@ for (let wd = 0; wd < 7; wd++) {
   const items = []; let t = 0;
   const song = s => { items.push([+t.toFixed(2), s.id]); last.set(s.id, wd * DAY + t); plays.set(s.id, (plays.get(s.id) || 0) + 1); t += s.duration + GAP; sinceSpot++; };
   const voice = (v, rerun) => { items.push(rerun ? [+t.toFixed(2), v.id, 1] : [+t.toFixed(2), v.id]); t += v.duration + GAP; };
-  const spot = () => { const x = S.spots[spotI++ % S.spots.length]; items.push([+t.toFixed(2), x.id]); t += x.duration + GAP; sinceSpot = 0; };
+  // uno spot con la voce ogni quattro (circa uno all’ora), gli altri sono acqua e campane; quelli «notte» solo di notte
+  const spot = () => {
+    const [n1, n2] = S.rules.notte.map(hm), night = t >= n1 || t < n2;
+    const water = S.spots.filter(x => !x.voce), voice_ = S.spots.filter(x => x.voce && (night || x.when !== "notte"));
+    const x = spotI % 4 === 1 && voice_.length ? voice_[(voiceI++) % voice_.length] : water[(waterI++) % water.length]; spotI++;
+    items.push([+t.toFixed(2), x.id]); t += x.duration + GAP; sinceSpot = 0;
+  };
   const block = (list, rerun) => {
     spot(); let talk = 0;
     list.forEach((v, i) => {
