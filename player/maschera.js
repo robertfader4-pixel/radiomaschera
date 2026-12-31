@@ -13,7 +13,7 @@
   const G = I.immagini;
 
   // ---- la scena: immagini legate al brano, poi Natalia, poi altre del romanzo
-  const [a, b] = document.querySelectorAll("#frame img"); let front = a, queue = [], k = 0, timer = null, wanted = 0;
+  const [a, b] = document.querySelectorAll("#frame img"); let front = a, queue = [], seen = [], k = 0, timer = null, wanted = 0, fresh = true;
   function show(i) {
     const g = G[i], back = front === a ? b : a, my = ++wanted;
     const im = new Image();
@@ -27,7 +27,13 @@
     };
     im.src = g.src;
   }
-  function next() { if (document.hidden) return; show(queue[k++ % queue.length]); }
+  function next() { if (document.hidden) return; 
+    // nei canti, un'immagine già vista da poco (ultime 30) lascia il posto alla successiva
+    let i = queue[k++ % queue.length];
+    for (let n = 0; fresh && n < queue.length && seen.includes(i); n++) i = queue[k++ % queue.length];
+    seen.push(i); if (seen.length > 30) seen.shift();
+    show(i);
+  }
   const shuffle = x => { for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; } return x; };
   function onTrack() {
     const x = track.track;
@@ -35,8 +41,8 @@
     if (x.voice === "spot" && queue.length) return; // la sigla non cambia scena
     const own = x.img || [], rest = shuffle(G.map((_, i) => i).filter(i => !own.includes(i)));
     queue = !own.length ? [I.natalia[Math.floor(Math.random() * I.natalia.length)], ...rest]
-      : x.voice ? [...own, I.natalia[Math.floor(Math.random() * I.natalia.length)], ...rest] : own; // nei capitoli, solo le immagini del capitolo
-    k = 0; clearInterval(timer); next(); timer = setInterval(next, 22000);
+      : x.voice ? [...shuffle([...own]), I.natalia[Math.floor(Math.random() * I.natalia.length)], ...rest] : own; // nei capitoli, solo le immagini del capitolo
+    fresh = !!x.voice; k = 0; clearInterval(timer); next(); timer = setInterval(next, 22000);
   }
 
   // ---- il testo

@@ -1,10 +1,10 @@
 {
  "natalia": [
+  98,
   99,
   100,
   101,
-  102,
-  103
+  102
  ],
  "immagini": [
   {
@@ -342,13 +342,6 @@
    "h": 1067,
    "cap": 38,
    "t": "Capitolo 38 · Il Principe di Venezia"
-  },
-  {
-   "src": "art/romanzo/39-1.webp",
-   "w": 1280,
-   "h": 853,
-   "cap": 39,
-   "t": "Capitolo 39 · Tra l’Amore e il Destino"
   },
   {
    "src": "art/romanzo/40-1.webp",
