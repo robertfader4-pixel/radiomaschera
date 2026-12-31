@@ -1,0 +1,145 @@
+{
+ "id": "radio-maschera",
+ "lang": "it",
+ "timezone": "Europe/Moscow",
+ "seed": 1797,
+ "name": "Radio Maschera",
+ "tagline": "La musica e le voci di «Maschera di Venezia», giorno e notte dalla laguna",
+ "strings": {
+  "listen": "Ascolta",
+  "pause": "Pausa",
+  "live": "In diretta",
+  "next": "A seguire",
+  "today": "Il palinsesto di oggi",
+  "podcast": "Voce",
+  "song": "Canzone",
+  "instrumental": "Strumentale",
+  "loading": "La gondola arriva…",
+  "error": "Brano non disponibile, passiamo al prossimo…",
+  "volume": "Volume",
+  "timeNote": "ora di Mosca",
+  "weekdays": [
+   "Domenica",
+   "Lunedì",
+   "Martedì",
+   "Mercoledì",
+   "Giovedì",
+   "Venerdì",
+   "Sabato"
+  ],
+  "rerun": "replica",
+  "spot": "Dalla laguna",
+  "tapToPlay": "Tocca ▶ per ascoltare",
+  "programHint": "Tocca un programma per vedere che cosa va in onda"
+ },
+ "rules": {
+  "gapSec": 2,
+  "songSeparationMin": 150,
+  "songsBetweenSpots": 3
+ },
+ "spots": [
+  {
+   "id": "campane-lontane",
+   "music": "Campane lontane",
+   "duration": 13.04,
+   "src": "audio/sigle/campane-lontane.mp3"
+  },
+  {
+   "id": "la-gondola-passa",
+   "music": "La gondola passa",
+   "duration": 11.05,
+   "src": "audio/sigle/la-gondola-passa.mp3"
+  },
+  {
+   "id": "mezzanotte-in-laguna",
+   "music": "Mezzanotte in laguna",
+   "duration": 14.03,
+   "src": "audio/sigle/mezzanotte-in-laguna.mp3"
+  }
+ ],
+ "audioromanzo": {
+  "_note": "Il romanzo intero (62 capitoli) ogni settimana, da lunedì a domenica: la sera alle 21:00, replica alle 10:00 del giorno dopo. I capitoli si dividono da soli in sette puntate di durata simile. La domenica, dopo l'ultimo capitolo, il finale alternativo.",
+  "at": "21:00",
+  "replica": "10:00",
+  "songEveryMin": 9
+ },
+ "letture": {
+  "at": "13:00"
+ },
+ "podcast": {
+  "at": "17:00",
+  "_note": "Un episodio al giorno, a turno; la domenica tutti e due."
+ },
+ "dayparts": [
+  {
+   "from": "00:00",
+   "to": "06:00",
+   "name": "La gondola senza gondoliere",
+   "desc": "Notte sul Canal Grande: canzoni di mistero e d’amore, piano, con l’acqua sotto.",
+   "moods": "MAL"
+  },
+  {
+   "from": "06:00",
+   "to": "10:00",
+   "name": "Alba su San Marco",
+   "desc": "La città si toglie la maschera: canzoni luminose per cominciare.",
+   "moods": "EFA"
+  },
+  {
+   "from": "10:00",
+   "to": "11:30",
+   "name": "L’audioromanzo · replica",
+   "desc": "I capitoli di ieri sera, per chi si è addormentato in gondola.",
+   "moods": "MA"
+  },
+  {
+   "from": "11:30",
+   "to": "13:00",
+   "name": "Un mate a Rialto",
+   "desc": "Roberto prepara il mate: ritmo, sole e un po’ d’Argentina.",
+   "moods": "FEA"
+  },
+  {
+   "from": "13:00",
+   "to": "14:00",
+   "name": "Leggiamo in italiano",
+   "desc": "Sei letture brevi del romanzo, livello B1, una canzone tra l’una e l’altra.",
+   "moods": "AE"
+  },
+  {
+   "from": "14:00",
+   "to": "17:00",
+   "name": "Calli e campielli",
+   "desc": "Pomeriggio senza mappa: canzoni da tutti i dischi.",
+   "moods": "AFL"
+  },
+  {
+   "from": "17:00",
+   "to": "18:00",
+   "name": "Dietro la maschera",
+   "desc": "Conversazioni sul romanzo, i suoi luoghi e i suoi segreti.",
+   "moods": "MF"
+  },
+  {
+   "from": "18:00",
+   "to": "21:00",
+   "name": "Il ballo dei misteri",
+   "desc": "Si accendono le candele: canzoni per ballare fino a sera.",
+   "moods": "AFM"
+  },
+  {
+   "from": "21:00",
+   "to": "22:30",
+   "name": "L’audioromanzo",
+   "desc": "«Maschera di Venezia» letto per intero, 62 capitoli: il lunedì si comincia dal Carnevale, la domenica si arriva a Roma.",
+   "moods": "MA"
+  },
+  {
+   "from": "22:30",
+   "to": "24:00",
+   "name": "Baci fantasma",
+   "desc": "Roberto e Natalia, a bassa voce: le canzoni più romantiche.",
+   "moods": "ALM"
+  }
+ ]
+}

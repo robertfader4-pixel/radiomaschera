@@ -1,0 +1,820 @@
+{
+ "natalia": [
+  99,
+  100,
+  101,
+  102,
+  103
+ ],
+ "immagini": [
+  {
+   "src": "art/romanzo/01-1.webp",
+   "w": 1200,
+   "h": 900,
+   "cap": 1,
+   "t": "Capitolo 1 · Il Carnevale"
+  },
+  {
+   "src": "art/romanzo/01-2.webp",
+   "w": 853,
+   "h": 1280,
+   "cap": 1,
+   "t": "Capitolo 1 · Il Carnevale"
+  },
+  {
+   "src": "art/romanzo/01-3.webp",
+   "w": 1200,
+   "h": 900,
+   "cap": 1,
+   "t": "Capitolo 1 · Il Carnevale"
+  },
+  {
+   "src": "art/romanzo/02-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 2,
+   "t": "Capitolo 2 · L’Incontro nella Folla"
+  },
+  {
+   "src": "art/romanzo/02-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 2,
+   "t": "Capitolo 2 · L’Incontro nella Folla"
+  },
+  {
+   "src": "art/romanzo/02-3.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 2,
+   "t": "Capitolo 2 · L’Incontro nella Folla"
+  },
+  {
+   "src": "art/romanzo/03-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 3,
+   "t": "Capitolo 3 · La Teoria delle Acque"
+  },
+  {
+   "src": "art/romanzo/04-1.webp",
+   "w": 1200,
+   "h": 900,
+   "cap": 4,
+   "t": "Capitolo 4 · Il Ballo dei Misteri"
+  },
+  {
+   "src": "art/romanzo/05-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 5,
+   "t": "Capitolo 5 · Il Segreto dei Simboli"
+  },
+  {
+   "src": "art/romanzo/06-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 6,
+   "t": "Capitolo 6 · La Loggia"
+  },
+  {
+   "src": "art/romanzo/07-1.webp",
+   "w": 853,
+   "h": 1280,
+   "cap": 7,
+   "t": "Capitolo 7 · L’Interrogatorio"
+  },
+  {
+   "src": "art/romanzo/08-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 8,
+   "t": "Capitolo 8 · Il Bacio nel Caos"
+  },
+  {
+   "src": "art/romanzo/08-2.webp",
+   "w": 853,
+   "h": 1280,
+   "cap": 8,
+   "t": "Capitolo 8 · Il Bacio nel Caos"
+  },
+  {
+   "src": "art/romanzo/09-1.webp",
+   "w": 853,
+   "h": 1280,
+   "cap": 9,
+   "t": "Capitolo 9 · Il Segreto delle Acque Perdute"
+  },
+  {
+   "src": "art/romanzo/09-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 9,
+   "t": "Capitolo 9 · Il Segreto delle Acque Perdute"
+  },
+  {
+   "src": "art/romanzo/09-3.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 9,
+   "t": "Capitolo 9 · Il Segreto delle Acque Perdute"
+  },
+  {
+   "src": "art/romanzo/10-1.webp",
+   "w": 853,
+   "h": 1280,
+   "cap": 10,
+   "t": "Capitolo 10 · La Rivelazione della Loggia"
+  },
+  {
+   "src": "art/romanzo/10-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 10,
+   "t": "Capitolo 10 · La Rivelazione della Loggia"
+  },
+  {
+   "src": "art/romanzo/11-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 11,
+   "t": "Capitolo 11 · La Gondola dei Segreti"
+  },
+  {
+   "src": "art/romanzo/12-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 12,
+   "t": "Capitolo 12 · Gli Occhi nel Buio"
+  },
+  {
+   "src": "art/romanzo/14-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 14,
+   "t": "Capitolo 14 · Il Potere della Maschera"
+  },
+  {
+   "src": "art/romanzo/15-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 15,
+   "t": "Capitolo 15 · Il Tradimento del Sangue"
+  },
+  {
+   "src": "art/romanzo/16-1.webp",
+   "w": 853,
+   "h": 1280,
+   "cap": 16,
+   "t": "Capitolo 16 · Il Giudizio delle Acque"
+  },
+  {
+   "src": "art/romanzo/19-1.webp",
+   "w": 853,
+   "h": 1280,
+   "cap": 19,
+   "t": "Capitolo 19 · Il Ritorno Malizioso"
+  },
+  {
+   "src": "art/romanzo/19-2.webp",
+   "w": 853,
+   "h": 1280,
+   "cap": 19,
+   "t": "Capitolo 19 · Il Ritorno Malizioso"
+  },
+  {
+   "src": "art/romanzo/21-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 21,
+   "t": "Capitolo 21 · Il Segreto del Cuore"
+  },
+  {
+   "src": "art/romanzo/21-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 21,
+   "t": "Capitolo 21 · Il Segreto del Cuore"
+  },
+  {
+   "src": "art/romanzo/23-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 23,
+   "t": "Capitolo 23 · Il Messaggio e la Battaglia"
+  },
+  {
+   "src": "art/romanzo/23-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 23,
+   "t": "Capitolo 23 · Il Messaggio e la Battaglia"
+  },
+  {
+   "src": "art/romanzo/23-3.webp",
+   "w": 853,
+   "h": 1280,
+   "cap": 23,
+   "t": "Capitolo 23 · Il Messaggio e la Battaglia"
+  },
+  {
+   "src": "art/romanzo/23-4.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 23,
+   "t": "Capitolo 23 · Il Messaggio e la Battaglia"
+  },
+  {
+   "src": "art/romanzo/24-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 24,
+   "t": "Capitolo 24 · Cena e Confessioni Sotterranee"
+  },
+  {
+   "src": "art/romanzo/25-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 25,
+   "t": "Capitolo 25 · La Caccia all’Argentino"
+  },
+  {
+   "src": "art/romanzo/26-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 26,
+   "t": "Capitolo 26 · La Caduta della Maschera"
+  },
+  {
+   "src": "art/romanzo/27-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 27,
+   "t": "Capitolo 27 · La Rivolta del Popolo"
+  },
+  {
+   "src": "art/romanzo/27-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 27,
+   "t": "Capitolo 27 · La Rivolta del Popolo"
+  },
+  {
+   "src": "art/romanzo/29-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 29,
+   "t": "Capitolo 29 · Il Duello per la Maschera"
+  },
+  {
+   "src": "art/romanzo/30-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 30,
+   "t": "Capitolo 30 · Lo Sparo dal Cielo"
+  },
+  {
+   "src": "art/romanzo/31-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 31,
+   "t": "Capitolo 31 · Lacrime Color Miele"
+  },
+  {
+   "src": "art/romanzo/31-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 31,
+   "t": "Capitolo 31 · Lacrime Color Miele"
+  },
+  {
+   "src": "art/romanzo/32-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 32,
+   "t": "Capitolo 32 · Il Prezzo del Potere"
+  },
+  {
+   "src": "art/romanzo/33-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 33,
+   "t": "Capitolo 33 · Sott’Acqua"
+  },
+  {
+   "src": "art/romanzo/34-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 34,
+   "t": "Capitolo 34 · Il Sottomarino"
+  },
+  {
+   "src": "art/romanzo/34-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 34,
+   "t": "Capitolo 34 · Il Sottomarino"
+  },
+  {
+   "src": "art/romanzo/35-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 35,
+   "t": "Capitolo 35 · La Rivolta dell’Acqua"
+  },
+  {
+   "src": "art/romanzo/36-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 36,
+   "t": "Capitolo 36 · La Venezia Sommersa"
+  },
+  {
+   "src": "art/romanzo/37-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 37,
+   "t": "Capitolo 37 · Un Incontro Inatteso"
+  },
+  {
+   "src": "art/romanzo/38-1.webp",
+   "w": 1280,
+   "h": 1067,
+   "cap": 38,
+   "t": "Capitolo 38 · Il Principe di Venezia"
+  },
+  {
+   "src": "art/romanzo/39-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 39,
+   "t": "Capitolo 39 · Tra l’Amore e il Destino"
+  },
+  {
+   "src": "art/romanzo/40-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 40,
+   "t": "Capitolo 40 · Il Diluvio"
+  },
+  {
+   "src": "art/romanzo/41-1.webp",
+   "w": 853,
+   "h": 1280,
+   "cap": 41,
+   "t": "Capitolo 41 · Salto nel Vuoto"
+  },
+  {
+   "src": "art/romanzo/41-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 41,
+   "t": "Capitolo 41 · Salto nel Vuoto"
+  },
+  {
+   "src": "art/romanzo/42-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 42,
+   "t": "Capitolo 42 · Cinque Carte per Venezia"
+  },
+  {
+   "src": "art/romanzo/42-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 42,
+   "t": "Capitolo 42 · Cinque Carte per Venezia"
+  },
+  {
+   "src": "art/romanzo/43-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 43,
+   "t": "Capitolo 43 · Il Sussurro dell’Acqua"
+  },
+  {
+   "src": "art/romanzo/44-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 44,
+   "t": "Capitolo 44 · L’Isola tra la Luce e l’Acqua"
+  },
+  {
+   "src": "art/romanzo/45-1.webp",
+   "w": 853,
+   "h": 1280,
+   "cap": 45,
+   "t": "Capitolo 45 · Il Due di Spade sul Ponte dei Sospiri"
+  },
+  {
+   "src": "art/romanzo/45-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 45,
+   "t": "Capitolo 45 · Il Due di Spade sul Ponte dei Sospiri"
+  },
+  {
+   "src": "art/romanzo/46-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 46,
+   "t": "Capitolo 46 · L’Asso di Bastoni"
+  },
+  {
+   "src": "art/romanzo/47-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 47,
+   "t": "Capitolo 47 · In Diretta"
+  },
+  {
+   "src": "art/romanzo/47-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 47,
+   "t": "Capitolo 47 · In Diretta"
+  },
+  {
+   "src": "art/romanzo/48-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 48,
+   "t": "Capitolo 48 · Le Maschere della Quarantena"
+  },
+  {
+   "src": "art/romanzo/48-2.webp",
+   "w": 853,
+   "h": 1280,
+   "cap": 48,
+   "t": "Capitolo 48 · Le Maschere della Quarantena"
+  },
+  {
+   "src": "art/romanzo/49-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 49,
+   "t": "Capitolo 49 · Pizza, Maschere e un Campanile"
+  },
+  {
+   "src": "art/romanzo/49-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 49,
+   "t": "Capitolo 49 · Pizza, Maschere e un Campanile"
+  },
+  {
+   "src": "art/romanzo/49-3.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 49,
+   "t": "Capitolo 49 · Pizza, Maschere e un Campanile"
+  },
+  {
+   "src": "art/romanzo/50-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 50,
+   "t": "Capitolo 50 · La Scelta"
+  },
+  {
+   "src": "art/romanzo/50-2.webp",
+   "w": 853,
+   "h": 1280,
+   "cap": 50,
+   "t": "Capitolo 50 · La Scelta"
+  },
+  {
+   "src": "art/romanzo/51-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 51,
+   "t": "Capitolo 51 · Luci sull’Arsenale"
+  },
+  {
+   "src": "art/romanzo/51-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 51,
+   "t": "Capitolo 51 · Luci sull’Arsenale"
+  },
+  {
+   "src": "art/romanzo/52-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 52,
+   "t": "Capitolo 52 · L’Asso di Coppe"
+  },
+  {
+   "src": "art/romanzo/52-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 52,
+   "t": "Capitolo 52 · L’Asso di Coppe"
+  },
+  {
+   "src": "art/romanzo/52-3.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 52,
+   "t": "Capitolo 52 · L’Asso di Coppe"
+  },
+  {
+   "src": "art/romanzo/52-4.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 52,
+   "t": "Capitolo 52 · L’Asso di Coppe"
+  },
+  {
+   "src": "art/romanzo/52-5.webp",
+   "w": 853,
+   "h": 1280,
+   "cap": 52,
+   "t": "Capitolo 52 · L’Asso di Coppe"
+  },
+  {
+   "src": "art/romanzo/52-6.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 52,
+   "t": "Capitolo 52 · L’Asso di Coppe"
+  },
+  {
+   "src": "art/romanzo/52-7.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 52,
+   "t": "Capitolo 52 · L’Asso di Coppe"
+  },
+  {
+   "src": "art/romanzo/53-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 53,
+   "t": "Capitolo 53 · La Rinascita di Venezia"
+  },
+  {
+   "src": "art/romanzo/53-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 53,
+   "t": "Capitolo 53 · La Rinascita di Venezia"
+  },
+  {
+   "src": "art/romanzo/53-3.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 53,
+   "t": "Capitolo 53 · La Rinascita di Venezia"
+  },
+  {
+   "src": "art/romanzo/54-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 54,
+   "t": "Capitolo 54 · Il Diritto delle Due Spade"
+  },
+  {
+   "src": "art/romanzo/54-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 54,
+   "t": "Capitolo 54 · Il Diritto delle Due Spade"
+  },
+  {
+   "src": "art/romanzo/55-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 55,
+   "t": "Capitolo 55 · Sangue sulla Maschera"
+  },
+  {
+   "src": "art/romanzo/55-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 55,
+   "t": "Capitolo 55 · Sangue sulla Maschera"
+  },
+  {
+   "src": "art/romanzo/56-1.webp",
+   "w": 1280,
+   "h": 533,
+   "cap": 56,
+   "t": "Capitolo 56 · Il Piano di Arlecchino"
+  },
+  {
+   "src": "art/romanzo/56-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 56,
+   "t": "Capitolo 56 · Il Piano di Arlecchino"
+  },
+  {
+   "src": "art/romanzo/57-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 57,
+   "t": "Capitolo 57 · Caro Genero"
+  },
+  {
+   "src": "art/romanzo/57-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 57,
+   "t": "Capitolo 57 · Caro Genero"
+  },
+  {
+   "src": "art/romanzo/58-1.webp",
+   "w": 930,
+   "h": 977,
+   "cap": 58,
+   "t": "Capitolo 58 · Il Volo dell’Angelo"
+  },
+  {
+   "src": "art/romanzo/58-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 58,
+   "t": "Capitolo 58 · Il Volo dell’Angelo"
+  },
+  {
+   "src": "art/romanzo/58-3.webp",
+   "w": 1280,
+   "h": 735,
+   "cap": 58,
+   "t": "Capitolo 58 · Il Volo dell’Angelo"
+  },
+  {
+   "src": "art/romanzo/59-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 59,
+   "t": "Capitolo 59 · Il Rischio dell’Amore"
+  },
+  {
+   "src": "art/romanzo/59-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 59,
+   "t": "Capitolo 59 · Il Rischio dell’Amore"
+  },
+  {
+   "src": "art/romanzo/60-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 60,
+   "t": "Capitolo 60 · La Giacca di Mendoza"
+  },
+  {
+   "src": "art/romanzo/60-2.webp",
+   "w": 853,
+   "h": 1280,
+   "cap": 60,
+   "t": "Capitolo 60 · La Giacca di Mendoza"
+  },
+  {
+   "src": "art/romanzo/61-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 61,
+   "t": "Capitolo 61 · Una Sola Famiglia"
+  },
+  {
+   "src": "art/romanzo/61-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 61,
+   "t": "Capitolo 61 · Una Sola Famiglia"
+  },
+  {
+   "src": "art/romanzo/62-1.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 62,
+   "t": "Capitolo 62 · Roma"
+  },
+  {
+   "src": "art/romanzo/62-2.webp",
+   "w": 1280,
+   "h": 853,
+   "cap": 62,
+   "t": "Capitolo 62 · Roma"
+  },
+  {
+   "src": "art/natalia/1.webp",
+   "w": 1280,
+   "h": 720,
+   "cap": 0,
+   "t": "Natalia in onda dal suo palazzo"
+  },
+  {
+   "src": "art/natalia/2.webp",
+   "w": 1280,
+   "h": 720,
+   "cap": 0,
+   "t": "Natalia in onda dal suo palazzo"
+  },
+  {
+   "src": "art/natalia/3.webp",
+   "w": 1280,
+   "h": 720,
+   "cap": 0,
+   "t": "Natalia in onda dal suo palazzo"
+  },
+  {
+   "src": "art/natalia/4.webp",
+   "w": 1280,
+   "h": 720,
+   "cap": 0,
+   "t": "Natalia in onda dal suo palazzo"
+  },
+  {
+   "src": "art/natalia/5.webp",
+   "w": 1280,
+   "h": 720,
+   "cap": 0,
+   "t": "Natalia in onda dal suo palazzo"
+  },
+  {
+   "src": "art/locandina.webp",
+   "w": 1200,
+   "h": 800,
+   "cap": 0,
+   "t": "La locandina di «Maschera di Venezia»"
+  },
+  {
+   "src": "art/romanzo/lettura-1.webp",
+   "w": 1280,
+   "h": 957,
+   "cap": 0,
+   "t": "Lettura · Il carnevale"
+  },
+  {
+   "src": "art/romanzo/lettura-2.webp",
+   "w": 1280,
+   "h": 957,
+   "cap": 0,
+   "t": "Lettura · L’incontro nella folla"
+  },
+  {
+   "src": "art/romanzo/lettura-3.webp",
+   "w": 1280,
+   "h": 957,
+   "cap": 0,
+   "t": "Lettura · La teoria delle acque · Il ballo"
+  },
+  {
+   "src": "art/romanzo/lettura-4.webp",
+   "w": 1280,
+   "h": 957,
+   "cap": 0,
+   "t": "Lettura · Il segreto dei simboli"
+  },
+  {
+   "src": "art/romanzo/lettura-5.webp",
+   "w": 1280,
+   "h": 957,
+   "cap": 0,
+   "t": "Lettura · La Loggia e l’interrogatorio"
+  },
+  {
+   "src": "art/romanzo/lettura-6.webp",
+   "w": 1280,
+   "h": 957,
+   "cap": 0,
+   "t": "Lettura · Il bacio nel caos"
+  }
+ ],
+ "personaggi": [
+  {
+   "name": "Natalia",
+   "text": "Veneziana enigmatica dall’abito blu notte, figlia di un antico Duca. Trascina Roberto nella lotta contro la Loggia, lo riporta in vita e accoglie nel suo palazzo gli eroi dell’Ora selvaggia, risvegliando la gelosia di Nataša.",
+   "src": "art/personaggi/natalia-venice.webp"
+  },
+  {
+   "name": "Roberto",
+   "text": "Argentino con l’anima del viaggiatore. Al Carnevale di Venezia si innamora di Natalia, scopre il potere della Maschera di Venezia e guida la rivolta contro la Loggia. Vive a Venezia e chiama Luis in aiuto contro la macchina che ruba le anime.",
+   "src": "art/personaggi/roberto-venezia.webp"
+  },
+  {
+   "name": "Alessio",
+   "text": "Fiorentino innamorato dell’arte e ladro gentiluomo. Entra nella villa di Laura per rubare un quadro e ne esce con un amore; insieme a lei aiuta Lorenzo e Carlotta contro i Cromatisti e accompagna Roberto nel Carnevale di Venezia. In Ladro di cuori 2 vive a Malaga sotto il nome di Marcos Sierra.",
+   "src": "art/personaggi/alessio.webp"
+  },
+  {
+   "name": "Laura",
+   "text": "Ricca collezionista che vive in una villa sulle colline di Firenze. Sorprende Alessio mentre ruba un suo quadro e diventa la sua complice e il suo amore: elegante, leale e coraggiosa, conosce l’arte quanto lui.",
+   "src": "art/personaggi/laura-bellini.webp"
+  },
+  {
+   "name": "Nicolò Dandolo",
+   "text": "Erede ambizioso della famiglia Dandolo, discendente di grandi Dogi. Si allea con la Loggia per riportare Venezia alla sua gloria e governarla.",
+   "src": "art/personaggi/marco-dandolo.webp"
+  },
+  {
+   "name": "Il commissario Zancan",
+   "text": "Commissario corrotto della questura di Venezia, padre rinnegato di Nicolò Dandolo. Vuole la maschera a ogni costo.",
+   "src": "art/personaggi/zancan.webp"
+  }
+ ]
+}

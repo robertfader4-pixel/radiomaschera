@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Radio Maschera</title>
+<meta name="description" content="La radio di «Maschera di Venezia», il romanzo di Roberto Fader: canzoni, audioromanzo e immagini.">
+<meta name="theme-color" content="#080f22">
+<meta property="og:title" content="Radio Maschera">
+<meta property="og:description" content="La musica e le voci di «Maschera di Venezia», giorno e notte dalla laguna.">
+<meta property="og:image" content="https://robertfader4-pixel.github.io/radiomaschera/art/natalia/1.webp">
+<link rel="icon" href="art/icona.png">
+<link rel="apple-touch-icon" href="art/icona.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Alegreya:ital@1&family=Marcellus&display=swap">
+<link rel="stylesheet" href="player/style.css?v=1">
+</head>
+<body data-station="stations/it/">
+<div class="alone" id="alone" aria-hidden="true"></div>
+<main class="wrap">
+  <header>
+    <div>
+      <h1 id="name">Radio Maschera</h1>
+      <p id="tagline">La musica e le voci di «Maschera di Venezia», giorno e notte dalla laguna</p>
+    </div>
+    <a class="switch" id="switch" href="https://robertfader4-pixel.github.io/radio-secreta/sr/"><small>Cambia radio</small><b lang="sr">Тајни талас</b></a>
+  </header>
+
+  <div class="hero">
+    <figure class="stage">
+      <div class="frame" id="frame">
+        <img class="on" src="art/natalia/1.webp" width="1280" height="720" alt="Natalia in onda dal suo palazzo" fetchpriority="high">
+        <img alt="" width="1280" height="720">
+      </div>
+      <figcaption id="caption">Natalia in onda dal suo palazzo</figcaption>
+      <div class="water" aria-hidden="true"><img id="mirror" src="art/natalia/1.webp" alt=""></div>
+    </figure>
+
+    <section class="onair" aria-label="In onda">
+      <div class="live"><span class="pulse"></span> <span>In diretta</span> · <span id="clock">--:--</span> <small id="tz"></small></div>
+      <h2 id="program"></h2>
+      <p id="programDesc" class="muted"></p>
+      <div class="now">
+        <div id="kind" class="kind"></div>
+        <div id="title" class="title"></div>
+        <div id="from" class="muted"></div>
+        <p id="desc" class="desc"></p>
+        <div class="progress"><div id="bar"></div></div>
+        <div class="row"><span id="time" class="muted"></span><span id="status" class="muted" role="status"></span></div>
+      </div>
+      <div class="controls">
+        <button id="play" class="play" type="button">▶ Ascolta</button>
+        <input id="vol" type="range" min="0" max="1" step="0.01" aria-label="Volume">
+      </div>
+    </section>
+  </div>
+
+  <a class="tonight" id="tonight" href="#palinsesto" hidden></a>
+
+  <div class="cols">
+    <section id="palinsesto">
+      <h3 id="todayH">Il palinsesto di oggi</h3>
+      <table id="today" class="grid"></table>
+    </section>
+    <div>
+      <section>
+        <h3 id="nextH">A seguire</h3>
+        <ol id="next" class="next"></ol>
+      </section>
+      <section id="testoBox" hidden>
+        <h3>Il testo della canzone</h3>
+        <p id="testoT" class="testo-t"></p>
+        <div id="testo" class="testo" tabindex="0"></div>
+      </section>
+    </div>
+  </div>
+
+  <section class="open">
+    <h3>Le immagini del romanzo</h3>
+    <div class="strip" id="strip" tabindex="0" aria-label="Galleria delle immagini"></div>
+  </section>
+
+  <section class="open">
+    <h3>Dietro le maschere</h3>
+    <div class="people" id="people"></div>
+  </section>
+
+  <footer>
+    <a href="https://luisfader.github.io/litmir/#/maschera-di-venezia"><img src="art/copertina.webp" width="700" height="1050" alt="Copertina di «Maschera di Venezia»" loading="lazy"><span><b>Leggi il romanzo</b>«Maschera di Venezia», di Roberto Fader</span></a>
+    <a href="https://luisfader.github.io/litmir/#/la-roma-sotterranea"><img src="art/copertina-roma.webp" width="700" height="1050" alt="Copertina di «La Roma sotterranea»" loading="lazy"><span><b>Il seguito</b>«La Roma sotterranea»</span></a>
+  </footer>
+</main>
+<dialog id="big"><button type="button" class="x" aria-label="Chiudi">✕</button><button type="button" class="pv" aria-label="Immagine precedente">‹</button><img alt=""><button type="button" class="nx" aria-label="Immagine successiva">›</button><p></p></dialog>
+<script src="player/maschera.js?v=1"></script>
+<script src="player/player.js?v=1"></script>
+</body>
+</html>

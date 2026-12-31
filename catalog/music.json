@@ -1,0 +1,1257 @@
+{
+ "note": "Canzoni di «Maschera di Venezia». img: indici in catalog/immagini.json. L’audio resta sui siti di musica di Luis.",
+ "tracks": [
+  {
+   "id": "01-maschera-di-venezia",
+   "title": "Maschera di Venezia",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco I",
+   "mood": "M",
+   "voice": "song",
+   "duration": 208,
+   "src": "https://luisfader.github.io/mascheradivenezia/audio/01-maschera-di-venezia.mp3",
+   "cap": [
+    1
+   ],
+   "img": [
+    0,
+    1,
+    2
+   ],
+   "scene": "Una fuga nelle calli",
+   "testo": "testi/01-maschera-di-venezia.txt"
+  },
+  {
+   "id": "02-la-donna-nelle-ombre",
+   "title": "La donna nelle ombre",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco I",
+   "mood": "M",
+   "voice": "song",
+   "duration": 196,
+   "src": "https://luisfader.github.io/mascheradivenezia/audio/02-la-donna-nelle-ombre.mp3",
+   "cap": [
+    2
+   ],
+   "img": [
+    3,
+    4,
+    5
+   ],
+   "scene": "L'abito blu notte tra la folla"
+  },
+  {
+   "id": "03-tra-le-acque-e-il-silenzio",
+   "title": "Tra le Acque e il Silenzio",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco I",
+   "mood": "L",
+   "voice": "song",
+   "duration": 203,
+   "src": "https://luisfader.github.io/mascheradivenezia/audio/03-tra-le-acque-e-il-silenzio.mp3",
+   "cap": [
+    3
+   ],
+   "img": [
+    6
+   ],
+   "scene": "La gondola sul Canal Grande",
+   "testo": "testi/03-tra-le-acque-e-il-silenzio.txt"
+  },
+  {
+   "id": "04-balla-con-me",
+   "title": "Balla con me",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco I",
+   "mood": "A",
+   "voice": "song",
+   "duration": 249,
+   "src": "https://luisfader.github.io/mascheradivenezia/audio/04-balla-con-me.mp3",
+   "cap": [
+    4
+   ],
+   "img": [
+    7
+   ],
+   "scene": "Un ballo fino a mezzanotte"
+  },
+  {
+   "id": "05-notte-di-insonnia",
+   "title": "Notte di insonnia",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco I",
+   "mood": "M",
+   "voice": "song",
+   "duration": 146,
+   "src": "https://luisfader.github.io/mascheradivenezia/audio/05-notte-di-insonnia.mp3",
+   "cap": [
+    5
+   ],
+   "img": [
+    8
+   ],
+   "scene": "Simboli sullo schermo, uno sparo nel cortile"
+  },
+  {
+   "id": "06-baci-fantasma",
+   "title": "Baci fantasma",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco I",
+   "mood": "A",
+   "voice": "song",
+   "duration": 215,
+   "src": "https://luisfader.github.io/mascheradivenezia/audio/06-baci-fantasma.mp3",
+   "cap": [
+    8
+   ],
+   "img": [
+    11,
+    12
+   ],
+   "scene": "Il bacio sotto il Volo dell'Angelo",
+   "testo": "testi/06-baci-fantasma.txt"
+  },
+  {
+   "id": "07-amore-lunare",
+   "title": "Amore lunare",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco I",
+   "mood": "A",
+   "voice": "song",
+   "duration": 162,
+   "src": "https://luisfader.github.io/mascheradivenezia/audio/07-amore-lunare.mp3",
+   "cap": [
+    9
+   ],
+   "img": [
+    13,
+    14,
+    15
+   ],
+   "scene": "La casa sotto il canale",
+   "testo": "testi/07-amore-lunare.txt"
+  },
+  {
+   "id": "08-cuore-puro",
+   "title": "Cuore puro",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco I",
+   "mood": "E",
+   "voice": "song",
+   "duration": 157,
+   "src": "https://luisfader.github.io/mascheradivenezia/audio/08-cuore-puro.mp3",
+   "cap": [
+    16,
+    9
+   ],
+   "img": [
+    22,
+    13,
+    14,
+    15
+   ],
+   "scene": "La prova sotto San Marco"
+  },
+  {
+   "id": "09-il-mate-farsa",
+   "title": "Il mate farsa",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco I",
+   "mood": "F",
+   "voice": "song",
+   "duration": 168,
+   "src": "https://luisfader.github.io/mascheradivenezia/audio/09-il-mate-farsa.mp3",
+   "cap": [
+    47
+   ],
+   "img": [
+    59,
+    60
+   ],
+   "scene": "Edizione straordinaria in tv"
+  },
+  {
+   "id": "10-duecento-anni",
+   "title": "Duecento anni",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco I",
+   "mood": "A",
+   "voice": "song",
+   "duration": 242,
+   "src": "https://luisfader.github.io/mascheradivenezia/audio/10-duecento-anni.mp3",
+   "cap": [
+    21
+   ],
+   "img": [
+    25,
+    26
+   ],
+   "scene": "Il segreto di Natalia"
+  },
+  {
+   "id": "11-amare-a-duecento-anni",
+   "title": "Amare a duecento anni",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco I",
+   "mood": "A",
+   "voice": "song",
+   "duration": 219,
+   "src": "https://luisfader.github.io/mascheradivenezia/audio/11-amare-a-duecento-anni.mp3",
+   "cap": [
+    23,
+    21
+   ],
+   "img": [
+    27,
+    28,
+    29,
+    30,
+    25,
+    26
+   ],
+   "scene": "Il risveglio e la fuga"
+  },
+  {
+   "id": "12-sono-il-passato",
+   "title": "Sono il passato",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco I",
+   "mood": "L",
+   "voice": "song",
+   "duration": 190,
+   "src": "https://luisfader.github.io/mascheradivenezia/audio/12-sono-il-passato.mp3",
+   "cap": [
+    24
+   ],
+   "img": [
+    31
+   ],
+   "scene": "Cena e confessioni"
+  },
+  {
+   "id": "13-chi-sono-io",
+   "title": "Chi sono io",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco I",
+   "mood": "L",
+   "voice": "song",
+   "duration": 207,
+   "src": "https://luisfader.github.io/mascheradivenezia/audio/13-chi-sono-io.mp3",
+   "cap": [
+    26
+   ],
+   "img": [
+    33
+   ],
+   "scene": "La Maschera si spegne"
+  },
+  {
+   "id": "14-manoscritto-d-acqua",
+   "title": "Manoscritto d’acqua",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco I",
+   "mood": "E",
+   "voice": "song",
+   "duration": 170,
+   "src": "https://luisfader.github.io/mascheradivenezia/audio/14-manoscritto-d-acqua.mp3",
+   "cap": [
+    14,
+    29
+   ],
+   "img": [
+    20,
+    36
+   ],
+   "scene": "Le acque diventano cristallo"
+  },
+  {
+   "id": "15-maschera-di-venezia-alessio",
+   "title": "Maschera di Venezia (versione di Alessio)",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco I",
+   "mood": "F",
+   "voice": "song",
+   "duration": 153,
+   "src": "https://luisfader.github.io/mascheradivenezia/audio/15-maschera-di-venezia-alessio.mp3",
+   "cap": [
+    53,
+    27
+   ],
+   "img": [
+    77,
+    78,
+    79,
+    34,
+    35
+   ],
+   "scene": "L'alba della libertà"
+  },
+  {
+   "id": "i-tuoi-occhi",
+   "title": "I tuoi occhi",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco I",
+   "mood": "E",
+   "voice": "song",
+   "duration": 192,
+   "src": "https://robertfader4-pixel.github.io/radiofader-musica/audio/music/it/i-tuoi-occhi.mp3",
+   "cap": [
+    21,
+    2
+   ],
+   "img": [
+    25,
+    26,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "17-sale-e-gelsomino",
+   "title": "Sale e gelsomino",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco I",
+   "mood": "A",
+   "voice": "song",
+   "duration": 176,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/17-sale-e-gelsomino.mp3",
+   "cap": [
+    39,
+    43
+   ],
+   "img": [
+    48,
+    54
+   ],
+   "testo": "testi/17-sale-e-gelsomino.txt"
+  },
+  {
+   "id": "18-moretta",
+   "title": "Moretta",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco I",
+   "mood": "M",
+   "voice": "song",
+   "duration": 150,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/18-moretta.mp3",
+   "cap": [
+    34,
+    50
+   ],
+   "img": [
+    42,
+    43,
+    66,
+    67
+   ],
+   "testo": "testi/18-moretta.txt"
+  },
+  {
+   "id": "ii-01-maschera-di-venezia",
+   "title": "Maschera di Venezia",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco II",
+   "mood": "M",
+   "voice": "song",
+   "duration": 223,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/01-maschera-di-venezia.mp3",
+   "cap": [
+    14,
+    1
+   ],
+   "img": [
+    20,
+    0,
+    1,
+    2
+   ],
+   "testo": "testi/ii-01-maschera-di-venezia.txt"
+  },
+  {
+   "id": "ii-02-gondola-senza-gondoliere",
+   "title": "Gondola senza gondoliere",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco II",
+   "mood": "A",
+   "voice": "song",
+   "duration": 236,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/02-gondola-senza-gondoliere.mp3",
+   "cap": [
+    11,
+    3
+   ],
+   "img": [
+    18,
+    6
+   ],
+   "testo": "testi/ii-02-gondola-senza-gondoliere.txt"
+  },
+  {
+   "id": "ii-03-matevirus",
+   "title": "Matevirus",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco II",
+   "mood": "F",
+   "voice": "song",
+   "duration": 231,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/03-matevirus.mp3",
+   "cap": [
+    48,
+    47
+   ],
+   "img": [
+    61,
+    62,
+    59,
+    60
+   ],
+   "testo": "testi/ii-03-matevirus.txt"
+  },
+  {
+   "id": "ii-04-notte-di-mistero",
+   "title": "Notte di mistero",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco II",
+   "mood": "M",
+   "voice": "song",
+   "duration": 290,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/04-notte-di-mistero.mp3",
+   "cap": [
+    12,
+    6
+   ],
+   "img": [
+    19,
+    9
+   ]
+  },
+  {
+   "id": "ii-07-le-donne-di-fuoco",
+   "title": "Le donne di fuoco",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco II",
+   "mood": "F",
+   "voice": "song",
+   "duration": 213,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/07-le-donne-di-fuoco.mp3",
+   "cap": [
+    53,
+    58
+   ],
+   "img": [
+    77,
+    78,
+    79,
+    88,
+    89,
+    90
+   ]
+  },
+  {
+   "id": "ii-15-duecento-inverni-e-unestate",
+   "title": "Duecento inverni e un’estate",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco II",
+   "mood": "A",
+   "voice": "song",
+   "duration": 264,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/15-duecento-inverni-e-unestate.mp3",
+   "cap": [
+    38,
+    21
+   ],
+   "img": [
+    47,
+    25,
+    26
+   ],
+   "testo": "testi/ii-15-duecento-inverni-e-unestate.txt"
+  },
+  {
+   "id": "ii-17-duecento-inverni",
+   "title": "Duecento inverni",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco II",
+   "mood": "A",
+   "voice": "song",
+   "duration": 156,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/17-duecento-inverni.mp3",
+   "cap": [
+    31,
+    3
+   ],
+   "img": [
+    38,
+    39,
+    6
+   ],
+   "testo": "testi/ii-17-duecento-inverni.txt"
+  },
+  {
+   "id": "ii-09-il-canto-delle-sirene",
+   "title": "Il canto delle sirene",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco II",
+   "mood": "M",
+   "voice": "song",
+   "duration": 236,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/09-il-canto-delle-sirene.mp3",
+   "cap": [
+    36
+   ],
+   "img": [
+    45
+   ],
+   "testo": "testi/ii-09-il-canto-delle-sirene.txt"
+  },
+  {
+   "id": "ii-10-ti-ricordi",
+   "title": "Ti ricordi?",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco II",
+   "mood": "A",
+   "voice": "song",
+   "duration": 223,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/10-ti-ricordi.mp3",
+   "cap": [
+    8,
+    4
+   ],
+   "img": [
+    11,
+    12,
+    7
+   ],
+   "testo": "testi/ii-10-ti-ricordi.txt"
+  },
+  {
+   "id": "ii-11-non-stanotte",
+   "title": "Non stanotte",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco II",
+   "mood": "M",
+   "voice": "song",
+   "duration": 249,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/11-non-stanotte.mp3",
+   "cap": [
+    39,
+    16
+   ],
+   "img": [
+    48,
+    22
+   ],
+   "testo": "testi/ii-11-non-stanotte.txt"
+  },
+  {
+   "id": "ii-12-piu-veloce-del-vento",
+   "title": "Più veloce del vento",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco II",
+   "mood": "F",
+   "voice": "song",
+   "duration": 191,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/12-piu-veloce-del-vento.mp3",
+   "cap": [
+    41,
+    51
+   ],
+   "img": [
+    50,
+    51,
+    68,
+    69
+   ],
+   "testo": "testi/ii-12-piu-veloce-del-vento.txt"
+  },
+  {
+   "id": "ii-13-io-il-sindaco",
+   "title": "Io, il sindaco",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco II",
+   "mood": "E",
+   "voice": "song",
+   "duration": 170,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/13-io-il-sindaco.mp3",
+   "cap": [
+    27,
+    51
+   ],
+   "img": [
+    34,
+    35,
+    68,
+    69
+   ],
+   "testo": "testi/ii-13-io-il-sindaco.txt"
+  },
+  {
+   "id": "ii-14-nessuno-ci-ha-visto",
+   "title": "Nessuno ci ha visto",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco II",
+   "mood": "M",
+   "voice": "song",
+   "duration": 272,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/14-nessuno-ci-ha-visto.mp3",
+   "cap": [
+    12,
+    7
+   ],
+   "img": [
+    19,
+    10
+   ],
+   "testo": "testi/ii-14-nessuno-ci-ha-visto.txt"
+  },
+  {
+   "id": "ii-15-il-mistero-piu-grande",
+   "title": "Il mistero più grande",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco II",
+   "mood": "A",
+   "voice": "song",
+   "duration": 260,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/15-il-mistero-piu-grande.mp3",
+   "cap": [
+    36,
+    9
+   ],
+   "img": [
+    45,
+    13,
+    14,
+    15
+   ],
+   "testo": "testi/ii-15-il-mistero-piu-grande.txt"
+  },
+  {
+   "id": "ii-16-il-mistero-piu-grande-lei",
+   "title": "Il mistero più grande (lei)",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco II",
+   "mood": "A",
+   "voice": "song",
+   "duration": 260,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/16-il-mistero-piu-grande-lei.mp3",
+   "cap": [
+    9,
+    38
+   ],
+   "img": [
+    13,
+    14,
+    15,
+    47
+   ],
+   "testo": "testi/ii-16-il-mistero-piu-grande-lei.txt"
+  },
+  {
+   "id": "ii-18-tu-sai-amare",
+   "title": "Tu sai amare",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco II",
+   "mood": "A",
+   "voice": "song",
+   "duration": 178,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/venecianskaya-maska/18-tu-sai-amare.mp3",
+   "cap": [
+    16,
+    31
+   ],
+   "img": [
+    22,
+    38,
+    39
+   ],
+   "testo": "testi/ii-18-tu-sai-amare.txt"
+  },
+  {
+   "id": "19-indovina-il-mio-nome",
+   "title": "Indovina il mio nome",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 152,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/19-indovina-il-mio-nome.mp3",
+   "cap": [
+    2
+   ],
+   "img": [
+    3,
+    4,
+    5
+   ],
+   "testo": "testi/19-indovina-il-mio-nome.txt"
+  },
+  {
+   "id": "20-due-meta",
+   "title": "Due metà",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 183,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/20-due-meta.mp3",
+   "cap": [
+    33,
+    59
+   ],
+   "img": [
+    41,
+    91,
+    92
+   ],
+   "testo": "testi/20-due-meta.txt"
+  },
+  {
+   "id": "21-maschera-nera",
+   "title": "Maschera nera",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "M",
+   "voice": "song",
+   "duration": 204,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/21-maschera-nera.mp3",
+   "cap": [
+    15,
+    14
+   ],
+   "img": [
+    21,
+    20
+   ],
+   "testo": "testi/21-maschera-nera.txt"
+  },
+  {
+   "id": "22-dell-amore-parliamo-dopo",
+   "title": "Dell’amore parliamo dopo",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 165,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/22-dell-amore-parliamo-dopo.mp3",
+   "cap": [
+    23,
+    24
+   ],
+   "img": [
+    27,
+    28,
+    29,
+    30,
+    31
+   ],
+   "testo": "testi/22-dell-amore-parliamo-dopo.txt"
+  },
+  {
+   "id": "23-lume-blu",
+   "title": "Lume blu",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 190,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/23-lume-blu.mp3",
+   "cap": [
+    39,
+    43
+   ],
+   "img": [
+    48,
+    54
+   ],
+   "testo": "testi/23-lume-blu.txt"
+  },
+  {
+   "id": "24-tango-in-laguna",
+   "title": "Tango in laguna",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 222,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/24-tango-in-laguna.mp3",
+   "cap": [
+    4,
+    45
+   ],
+   "img": [
+    7,
+    56,
+    57
+   ],
+   "testo": "testi/24-tango-in-laguna.txt"
+  },
+  {
+   "id": "25-se-mi-senti",
+   "title": "Se mi senti",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "L",
+   "voice": "song",
+   "duration": 205,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/25-se-mi-senti.mp3",
+   "cap": [
+    31,
+    43
+   ],
+   "img": [
+    38,
+    39,
+    54
+   ],
+   "testo": "testi/25-se-mi-senti.txt"
+  },
+  {
+   "id": "26-benvenuto-a-casa-mia",
+   "title": "Benvenuto a casa mia",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 186,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/26-benvenuto-a-casa-mia.mp3",
+   "cap": [
+    33,
+    9
+   ],
+   "img": [
+    41,
+    13,
+    14,
+    15
+   ],
+   "testo": "testi/26-benvenuto-a-casa-mia.txt"
+  },
+  {
+   "id": "27-piu-dell-oro",
+   "title": "Più dell’oro",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 178,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/27-piu-dell-oro.mp3",
+   "cap": [
+    57,
+    60
+   ],
+   "img": [
+    86,
+    87,
+    93,
+    94
+   ],
+   "testo": "testi/27-piu-dell-oro.txt"
+  },
+  {
+   "id": "28-mongolfiera",
+   "title": "Mongolfiera",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 209,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/28-mongolfiera.mp3",
+   "cap": [
+    58,
+    53
+   ],
+   "img": [
+    88,
+    89,
+    90,
+    77,
+    78,
+    79
+   ],
+   "testo": "testi/28-mongolfiera.txt"
+  },
+  {
+   "id": "29-stretta-a-te",
+   "title": "Stretta a te",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 176,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/29-stretta-a-te.mp3",
+   "cap": [
+    45,
+    31
+   ],
+   "img": [
+    56,
+    57,
+    38,
+    39
+   ],
+   "testo": "testi/29-stretta-a-te.txt"
+  },
+  {
+   "id": "30-il-volo-della-principessa",
+   "title": "Il volo della principessa",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "F",
+   "voice": "song",
+   "duration": 180,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/30-il-volo-della-principessa.mp3",
+   "cap": [
+    58
+   ],
+   "img": [
+    88,
+    89,
+    90
+   ],
+   "testo": "testi/30-il-volo-della-principessa.txt"
+  },
+  {
+   "id": "31-asso-di-coppe",
+   "title": "Asso di coppe",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 192,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/31-asso-di-coppe.mp3",
+   "cap": [
+    52,
+    42
+   ],
+   "img": [
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    52,
+    53
+   ],
+   "testo": "testi/31-asso-di-coppe.txt"
+  },
+  {
+   "id": "32-straniero",
+   "title": "Straniero",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 198,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/32-straniero.mp3",
+   "cap": [
+    37,
+    2
+   ],
+   "img": [
+    46,
+    3,
+    4,
+    5
+   ],
+   "testo": "testi/32-straniero.txt"
+  },
+  {
+   "id": "33-perche-mi-hai-baciato",
+   "title": "Perché mi hai baciato?",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 160,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/33-perche-mi-hai-baciato.mp3",
+   "cap": [
+    43,
+    50
+   ],
+   "img": [
+    54,
+    66,
+    67
+   ],
+   "testo": "testi/33-perche-mi-hai-baciato.txt"
+  },
+  {
+   "id": "34-carezza-di-luce",
+   "title": "Carezza di luce",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 187,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/34-carezza-di-luce.mp3",
+   "cap": [
+    9,
+    21
+   ],
+   "img": [
+    13,
+    14,
+    15,
+    25,
+    26
+   ],
+   "testo": "testi/34-carezza-di-luce.txt"
+  },
+  {
+   "id": "35-sotto-la-cupola-di-vetro",
+   "title": "Sotto la cupola di vetro",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 216,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/35-sotto-la-cupola-di-vetro.mp3",
+   "cap": [
+    36,
+    9
+   ],
+   "img": [
+    45,
+    13,
+    14,
+    15
+   ],
+   "testo": "testi/35-sotto-la-cupola-di-vetro.txt"
+  },
+  {
+   "id": "36-credo-in-te",
+   "title": "Credo in te",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 238,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/36-credo-in-te.mp3",
+   "cap": [
+    59,
+    53
+   ],
+   "img": [
+    91,
+    92,
+    77,
+    78,
+    79
+   ],
+   "testo": "testi/36-credo-in-te.txt"
+  },
+  {
+   "id": "37-sottomarino",
+   "title": "Sottomarino",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 198,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/37-sottomarino.mp3",
+   "cap": [
+    34
+   ],
+   "img": [
+    42,
+    43
+   ],
+   "testo": "testi/37-sottomarino.txt"
+  },
+  {
+   "id": "38-guardavo-te",
+   "title": "Guardavo te",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 217,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/38-guardavo-te.mp3",
+   "cap": [
+    4,
+    2
+   ],
+   "img": [
+    7,
+    3,
+    4,
+    5
+   ],
+   "testo": "testi/38-guardavo-te.txt"
+  },
+  {
+   "id": "39-cicatrice",
+   "title": "Cicatrice",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 206,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/39-cicatrice.mp3",
+   "cap": [
+    60,
+    55
+   ],
+   "img": [
+    93,
+    94,
+    82,
+    83
+   ],
+   "testo": "testi/39-cicatrice.txt"
+  },
+  {
+   "id": "40-dieci-minuti",
+   "title": "Dieci minuti",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 189,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/40-dieci-minuti.mp3",
+   "cap": [
+    50,
+    8
+   ],
+   "img": [
+    66,
+    67,
+    11,
+    12
+   ],
+   "testo": "testi/40-dieci-minuti.txt"
+  },
+  {
+   "id": "41-polvere-d-oro",
+   "title": "Polvere d’oro",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 194,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/41-polvere-d-oro.mp3",
+   "cap": [
+    48,
+    52
+   ],
+   "img": [
+    61,
+    62,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76
+   ],
+   "testo": "testi/41-polvere-d-oro.txt"
+  },
+  {
+   "id": "42-dita-di-ghiaccio",
+   "title": "Dita di ghiaccio",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 192,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/42-dita-di-ghiaccio.mp3",
+   "cap": [
+    31,
+    43
+   ],
+   "img": [
+    38,
+    39,
+    54
+   ],
+   "testo": "testi/42-dita-di-ghiaccio.txt"
+  },
+  {
+   "id": "43-promettilo",
+   "title": "Promettilo",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 203,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/43-promettilo.mp3",
+   "cap": [
+    50,
+    56
+   ],
+   "img": [
+    66,
+    67,
+    84,
+    85
+   ],
+   "testo": "testi/43-promettilo.txt"
+  },
+  {
+   "id": "44-per-la-prima-volta",
+   "title": "Per la prima volta",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco III",
+   "mood": "A",
+   "voice": "song",
+   "duration": 207,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/44-per-la-prima-volta.mp3",
+   "cap": [
+    39,
+    3
+   ],
+   "img": [
+    48,
+    6
+   ],
+   "testo": "testi/44-per-la-prima-volta.txt"
+  },
+  {
+   "id": "45-richiamo-argentino",
+   "title": "Richiamo argentino",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco IV",
+   "mood": "F",
+   "voice": "song",
+   "duration": 150,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/45-richiamo-argentino.mp3",
+   "cap": [
+    49,
+    41
+   ],
+   "img": [
+    63,
+    64,
+    65,
+    50,
+    51
+   ],
+   "testo": "testi/45-richiamo-argentino.txt"
+  },
+  {
+   "id": "46-a-febbraio-torneremo",
+   "title": "A febbraio torneremo",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia · disco IV",
+   "mood": "A",
+   "voice": "song",
+   "duration": 204,
+   "src": "https://luisfader.github.io/luisfadermusica/audio/mascheradivenezia/46-a-febbraio-torneremo.mp3",
+   "cap": [
+    62,
+    60
+   ],
+   "img": [
+    97,
+    98,
+    93,
+    94
+   ],
+   "testo": "testi/46-a-febbraio-torneremo.txt"
+  }
+ ]
+}

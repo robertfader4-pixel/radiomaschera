@@ -1,0 +1,21 @@
+# Radio Maschera
+
+La radio di «Maschera di Venezia», il romanzo di Roberto Fader. Solo in italiano, 24 ore su 24, ora di Mosca.
+Pagina: https://robertfader4-pixel.github.io/radiomaschera/
+
+- `index.html`, `player/style.css`: la pagina.
+- `player/player.js`: il lettore «in diretta». `player/maschera.js`: immagini, testi, galleria, cambio di radio.
+- `catalog/music.json`: 62 canzoni. L'audio non si copia: `src` punta ai siti di musica di Luis. `cap` = capitoli legati alla canzone, `img` = immagini (indici in `catalog/immagini.json`).
+- `catalog/voci.json`: 62 capitoli letti, 2 del finale alternativo, 6 letture B1, 2 podcast.
+- `testi/`: i testi delle canzoni.
+- `audio/sigle/`: acqua e campane, senza voce, generate da `tools/sigle.py`.
+- `stations/it/station.json`: nome, programmi, regole.
+- `node tools/build-schedule.mjs`: rigenera `stations/it/schedule.json` e `schedule.md` (non modificarli a mano).
+
+## Aggiungere una canzone
+
+Aggiungerla in `catalog/music.json` (con la durata esatta in secondi), il testo in `testi/`, poi `node tools/build-schedule.mjs`.
+
+## L'altra radio
+
+Il pulsante «Cambia radio» porta a [Тајни талас](https://github.com/robertfader4-pixel/radio-secreta), e viceversa. Con `#avvia` nell'indirizzo l'altra radio parte da sola. Tutte e due hanno `noindex`.

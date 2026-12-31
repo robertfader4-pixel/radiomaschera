@@ -1,0 +1,1068 @@
+{
+ "episodes": [
+  {
+   "id": "capitolo-01",
+   "kind": "romanzo",
+   "n": 1,
+   "title": "Capitolo 1: Il Carnevale",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 226.58,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-01.mp3",
+   "img": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "capitolo-02",
+   "kind": "romanzo",
+   "n": 2,
+   "title": "Capitolo 2: L’Incontro nella Folla",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 519.96,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-02.mp3",
+   "img": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "id": "capitolo-03",
+   "kind": "romanzo",
+   "n": 3,
+   "title": "Capitolo 3: La Teoria delle Acque",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 317.26,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-03.mp3",
+   "img": [
+    6
+   ]
+  },
+  {
+   "id": "capitolo-04",
+   "kind": "romanzo",
+   "n": 4,
+   "title": "Capitolo 4: Il Ballo dei Misteri",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 394.63,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-04.mp3",
+   "img": [
+    7
+   ]
+  },
+  {
+   "id": "capitolo-05",
+   "kind": "romanzo",
+   "n": 5,
+   "title": "Capitolo 5: Il Segreto dei Simboli",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 325.15,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-05.mp3",
+   "img": [
+    8
+   ]
+  },
+  {
+   "id": "capitolo-06",
+   "kind": "romanzo",
+   "n": 6,
+   "title": "Capitolo 6: La Loggia",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 263.59,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-06.mp3",
+   "img": [
+    9
+   ]
+  },
+  {
+   "id": "capitolo-07",
+   "kind": "romanzo",
+   "n": 7,
+   "title": "Capitolo 7: L’Interrogatorio",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 329.59,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-07.mp3",
+   "img": [
+    10
+   ]
+  },
+  {
+   "id": "capitolo-08",
+   "kind": "romanzo",
+   "n": 8,
+   "title": "Capitolo 8: Il Bacio nel Caos",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 227.06,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-08.mp3",
+   "img": [
+    11,
+    12
+   ]
+  },
+  {
+   "id": "capitolo-09",
+   "kind": "romanzo",
+   "n": 9,
+   "title": "Capitolo 9: Il Segreto delle Acque Perdute",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 466.92,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-09.mp3",
+   "img": [
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "capitolo-10",
+   "kind": "romanzo",
+   "n": 10,
+   "title": "Capitolo 10: La Rivelazione della Loggia",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 231.53,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-10.mp3",
+   "img": [
+    16,
+    17
+   ]
+  },
+  {
+   "id": "capitolo-11",
+   "kind": "romanzo",
+   "n": 11,
+   "title": "Capitolo 11: La Gondola dei Segreti",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 250.25,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-11.mp3",
+   "img": [
+    18
+   ]
+  },
+  {
+   "id": "capitolo-12",
+   "kind": "romanzo",
+   "n": 12,
+   "title": "Capitolo 12: Gli Occhi nel Buio",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 213.6,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-12.mp3",
+   "img": [
+    19
+   ]
+  },
+  {
+   "id": "capitolo-13",
+   "kind": "romanzo",
+   "n": 13,
+   "title": "Capitolo 13: La Prova del Cuore Puro",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 299.66,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-13.mp3",
+   "img": [
+    19
+   ]
+  },
+  {
+   "id": "capitolo-14",
+   "kind": "romanzo",
+   "n": 14,
+   "title": "Capitolo 14: Il Potere della Maschera",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 297.29,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-14.mp3",
+   "img": [
+    20
+   ]
+  },
+  {
+   "id": "capitolo-15",
+   "kind": "romanzo",
+   "n": 15,
+   "title": "Capitolo 15: Il Tradimento del Sangue",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 291.84,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-15.mp3",
+   "img": [
+    21
+   ]
+  },
+  {
+   "id": "capitolo-16",
+   "kind": "romanzo",
+   "n": 16,
+   "title": "Capitolo 16: Il Giudizio delle Acque",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 225.31,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-16.mp3",
+   "img": [
+    22
+   ]
+  },
+  {
+   "id": "capitolo-17",
+   "kind": "romanzo",
+   "n": 17,
+   "title": "Capitolo 17: La Trappola della Loggia",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 179.28,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-17.mp3",
+   "img": [
+    22
+   ]
+  },
+  {
+   "id": "capitolo-18",
+   "kind": "romanzo",
+   "n": 18,
+   "title": "Capitolo 18: L’Ordine del Coprifuoco",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 174.14,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-18.mp3",
+   "img": [
+    23,
+    24
+   ]
+  },
+  {
+   "id": "capitolo-19",
+   "kind": "romanzo",
+   "n": 19,
+   "title": "Capitolo 19: Il Ritorno Malizioso",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 257.95,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-19.mp3",
+   "img": [
+    23,
+    24
+   ]
+  },
+  {
+   "id": "capitolo-20",
+   "kind": "romanzo",
+   "n": 20,
+   "title": "Capitolo 20: Allarme Matevirus: #RestaACasa",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 211.42,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-20.mp3",
+   "img": [
+    23,
+    24
+   ]
+  },
+  {
+   "id": "capitolo-21",
+   "kind": "romanzo",
+   "n": 21,
+   "title": "Capitolo 21: Il Segreto del Cuore",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 239.16,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-21.mp3",
+   "img": [
+    25,
+    26
+   ]
+  },
+  {
+   "id": "capitolo-22",
+   "kind": "romanzo",
+   "n": 22,
+   "title": "Capitolo 22: Fuga nella Laguna",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 206.69,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-22.mp3",
+   "img": [
+    25,
+    26
+   ]
+  },
+  {
+   "id": "capitolo-23",
+   "kind": "romanzo",
+   "n": 23,
+   "title": "Capitolo 23: Il Messaggio e la Battaglia",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 346.1,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-23.mp3",
+   "img": [
+    27,
+    28,
+    29,
+    30
+   ]
+  },
+  {
+   "id": "capitolo-24",
+   "kind": "romanzo",
+   "n": 24,
+   "title": "Capitolo 24: Cena e Confessioni Sotterranee",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 364.9,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-24.mp3",
+   "img": [
+    31
+   ]
+  },
+  {
+   "id": "capitolo-25",
+   "kind": "romanzo",
+   "n": 25,
+   "title": "Capitolo 25: La Caccia all’Argentino",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 301.2,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-25.mp3",
+   "img": [
+    32
+   ]
+  },
+  {
+   "id": "capitolo-26",
+   "kind": "romanzo",
+   "n": 26,
+   "title": "Capitolo 26: La Caduta della Maschera",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 369.74,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-26.mp3",
+   "img": [
+    33
+   ]
+  },
+  {
+   "id": "capitolo-27",
+   "kind": "romanzo",
+   "n": 27,
+   "title": "Capitolo 27: La Rivolta del Popolo",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 284.11,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-27.mp3",
+   "img": [
+    34,
+    35
+   ]
+  },
+  {
+   "id": "capitolo-28",
+   "kind": "romanzo",
+   "n": 28,
+   "title": "Capitolo 28: La Rivolta e il Ritorno della Maschera",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 333.89,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-28.mp3",
+   "img": [
+    34,
+    35
+   ]
+  },
+  {
+   "id": "capitolo-29",
+   "kind": "romanzo",
+   "n": 29,
+   "title": "Capitolo 29: Il Duello per la Maschera",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 519.38,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-29.mp3",
+   "img": [
+    36
+   ]
+  },
+  {
+   "id": "capitolo-30",
+   "kind": "romanzo",
+   "n": 30,
+   "title": "Capitolo 30: Lo Sparo dal Cielo",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 428.76,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-30.mp3",
+   "img": [
+    37
+   ]
+  },
+  {
+   "id": "capitolo-31",
+   "kind": "romanzo",
+   "n": 31,
+   "title": "Capitolo 31: Lacrime Color Miele",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 334.87,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-31.mp3",
+   "img": [
+    38,
+    39
+   ]
+  },
+  {
+   "id": "capitolo-32",
+   "kind": "romanzo",
+   "n": 32,
+   "title": "Capitolo 32: Il Prezzo del Potere",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 274.94,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-32.mp3",
+   "img": [
+    40
+   ]
+  },
+  {
+   "id": "capitolo-33",
+   "kind": "romanzo",
+   "n": 33,
+   "title": "Capitolo 33: Sott’Acqua",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 335.42,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-33.mp3",
+   "img": [
+    41
+   ]
+  },
+  {
+   "id": "capitolo-34",
+   "kind": "romanzo",
+   "n": 34,
+   "title": "Capitolo 34: Il Sottomarino",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 293.28,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-34.mp3",
+   "img": [
+    42,
+    43
+   ]
+  },
+  {
+   "id": "capitolo-35",
+   "kind": "romanzo",
+   "n": 35,
+   "title": "Capitolo 35: La Rivolta dell’Acqua",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 248.69,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-35.mp3",
+   "img": [
+    44
+   ]
+  },
+  {
+   "id": "capitolo-36",
+   "kind": "romanzo",
+   "n": 36,
+   "title": "Capitolo 36: La Venezia Sommersa",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 260.69,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-36.mp3",
+   "img": [
+    45
+   ]
+  },
+  {
+   "id": "capitolo-37",
+   "kind": "romanzo",
+   "n": 37,
+   "title": "Capitolo 37: Un Incontro Inatteso",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 375.72,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-37.mp3",
+   "img": [
+    46
+   ]
+  },
+  {
+   "id": "capitolo-38",
+   "kind": "romanzo",
+   "n": 38,
+   "title": "Capitolo 38: Il Principe di Venezia",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 352.92,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-38.mp3",
+   "img": [
+    47
+   ]
+  },
+  {
+   "id": "capitolo-39",
+   "kind": "romanzo",
+   "n": 39,
+   "title": "Capitolo 39: Tra l’Amore e il Destino",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 246.67,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-39.mp3",
+   "img": [
+    48
+   ]
+  },
+  {
+   "id": "capitolo-40",
+   "kind": "romanzo",
+   "n": 40,
+   "title": "Capitolo 40: Il Diluvio",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 259.42,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-40.mp3",
+   "img": [
+    49
+   ]
+  },
+  {
+   "id": "capitolo-41",
+   "kind": "romanzo",
+   "n": 41,
+   "title": "Capitolo 41: Salto nel Vuoto",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 439.7,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-41.mp3",
+   "img": [
+    50,
+    51
+   ]
+  },
+  {
+   "id": "capitolo-42",
+   "kind": "romanzo",
+   "n": 42,
+   "title": "Capitolo 42: Cinque Carte per Venezia",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 163.18,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-42.mp3",
+   "img": [
+    52,
+    53
+   ]
+  },
+  {
+   "id": "capitolo-43",
+   "kind": "romanzo",
+   "n": 43,
+   "title": "Capitolo 43: Il Sussurro dell’Acqua",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 254.57,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-43.mp3",
+   "img": [
+    54
+   ]
+  },
+  {
+   "id": "capitolo-44",
+   "kind": "romanzo",
+   "n": 44,
+   "title": "Capitolo 44: L’Isola tra la Luce e l’Acqua",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 347.3,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-44.mp3",
+   "img": [
+    55
+   ]
+  },
+  {
+   "id": "capitolo-45",
+   "kind": "romanzo",
+   "n": 45,
+   "title": "Capitolo 45: Il Due di Spade sul Ponte dei Sospiri",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 288.31,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-45.mp3",
+   "img": [
+    56,
+    57
+   ]
+  },
+  {
+   "id": "capitolo-46",
+   "kind": "romanzo",
+   "n": 46,
+   "title": "Capitolo 46: L’Asso di Bastoni",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 210.31,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-46.mp3",
+   "img": [
+    58
+   ]
+  },
+  {
+   "id": "capitolo-47",
+   "kind": "romanzo",
+   "n": 47,
+   "title": "Capitolo 47: In Diretta",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 298.06,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-47.mp3",
+   "img": [
+    59,
+    60
+   ]
+  },
+  {
+   "id": "capitolo-48",
+   "kind": "romanzo",
+   "n": 48,
+   "title": "Capitolo 48: Le Maschere della Quarantena",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 286.08,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-48.mp3",
+   "img": [
+    61,
+    62
+   ]
+  },
+  {
+   "id": "capitolo-49",
+   "kind": "romanzo",
+   "n": 49,
+   "title": "Capitolo 49: Pizza, Maschere e un Campanile",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 375.91,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-49.mp3",
+   "img": [
+    63,
+    64,
+    65
+   ]
+  },
+  {
+   "id": "capitolo-50",
+   "kind": "romanzo",
+   "n": 50,
+   "title": "Capitolo 50: La Scelta",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 303.77,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-50.mp3",
+   "img": [
+    66,
+    67
+   ]
+  },
+  {
+   "id": "capitolo-51",
+   "kind": "romanzo",
+   "n": 51,
+   "title": "Capitolo 51: Luci sull’Arsenale",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 392.93,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-51.mp3",
+   "img": [
+    68,
+    69
+   ]
+  },
+  {
+   "id": "capitolo-52",
+   "kind": "romanzo",
+   "n": 52,
+   "title": "Capitolo 52: L’Asso di Coppe",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 448.97,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-52.mp3",
+   "img": [
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76
+   ]
+  },
+  {
+   "id": "capitolo-53",
+   "kind": "romanzo",
+   "n": 53,
+   "title": "Capitolo 53: La Rinascita di Venezia",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 314.54,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-53.mp3",
+   "img": [
+    77,
+    78,
+    79
+   ]
+  },
+  {
+   "id": "capitolo-54",
+   "kind": "romanzo",
+   "n": 54,
+   "title": "Capitolo 54: Il Diritto delle Due Spade",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 667.85,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-54.mp3",
+   "img": [
+    80,
+    81
+   ]
+  },
+  {
+   "id": "capitolo-55",
+   "kind": "romanzo",
+   "n": 55,
+   "title": "Capitolo 55: Sangue sulla Maschera",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 640.63,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-55.mp3",
+   "img": [
+    82,
+    83
+   ]
+  },
+  {
+   "id": "capitolo-56",
+   "kind": "romanzo",
+   "n": 56,
+   "title": "Capitolo 56: Il Piano di Arlecchino",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 571.94,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-56.mp3",
+   "img": [
+    84,
+    85
+   ]
+  },
+  {
+   "id": "capitolo-57",
+   "kind": "romanzo",
+   "n": 57,
+   "title": "Capitolo 57: Caro Genero",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 827.98,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-57.mp3",
+   "img": [
+    86,
+    87
+   ]
+  },
+  {
+   "id": "capitolo-58",
+   "kind": "romanzo",
+   "n": 58,
+   "title": "Capitolo 58: Il Volo dell’Angelo",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 728.14,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-58.mp3",
+   "img": [
+    88,
+    89,
+    90
+   ]
+  },
+  {
+   "id": "capitolo-59",
+   "kind": "romanzo",
+   "n": 59,
+   "title": "Capitolo 59: Il Rischio dell’Amore",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 509.18,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-59.mp3",
+   "img": [
+    91,
+    92
+   ]
+  },
+  {
+   "id": "capitolo-60",
+   "kind": "romanzo",
+   "n": 60,
+   "title": "Capitolo 60: La Giacca di Mendoza",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 739.32,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-60.mp3",
+   "img": [
+    93,
+    94
+   ]
+  },
+  {
+   "id": "capitolo-61",
+   "kind": "romanzo",
+   "n": 61,
+   "title": "Capitolo 61: Una Sola Famiglia",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 729.94,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-61.mp3",
+   "img": [
+    95,
+    96
+   ]
+  },
+  {
+   "id": "capitolo-62",
+   "kind": "romanzo",
+   "n": 62,
+   "title": "Capitolo 62: Roma",
+   "from": "L’audioromanzo",
+   "issue": "«Maschera di Venezia» di Roberto Fader",
+   "desc": "",
+   "duration": 245.23,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia/maschera-di-venezia-capitolo-62.mp3",
+   "img": [
+    97,
+    98
+   ]
+  },
+  {
+   "id": "alternativo-1",
+   "kind": "alternativo",
+   "n": 1,
+   "title": "Finale alternativo, 1: L’Assalto e la Purificazione",
+   "from": "Il finale alternativo",
+   "issue": "«Maschera di Venezia» di Roberto Fader · l’altro finale",
+   "desc": "",
+   "duration": 340.7,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia-alternativa/maschera-di-venezia-alternativa-01.mp3",
+   "img": [
+    36,
+    20
+   ]
+  },
+  {
+   "id": "alternativo-2",
+   "kind": "alternativo",
+   "n": 2,
+   "title": "Finale alternativo, 2: La Chiamata di Roma",
+   "from": "Il finale alternativo",
+   "issue": "«Maschera di Venezia» di Roberto Fader · l’altro finale",
+   "desc": "",
+   "duration": 423.22,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/maschera-di-venezia-alternativa/maschera-di-venezia-alternativa-02.mp3",
+   "img": [
+    37,
+    97,
+    98
+   ]
+  },
+  {
+   "id": "lettura-1",
+   "kind": "lettura",
+   "n": 1,
+   "title": "Il carnevale",
+   "from": "Leggiamo in italiano",
+   "issue": "Leggiamo in italiano · livello B1",
+   "desc": "Il Carnevale di Venezia è documentato già nel 1094. Con la maschera nobili e popolani si mescolavano liberamente.",
+   "duration": 70.61,
+   "src": "https://luisfader.github.io/podcasts/novels/maschera-di-venezia/audionovela/capitolo-01.mp3",
+   "img": [
+    105
+   ]
+  },
+  {
+   "id": "lettura-2",
+   "kind": "lettura",
+   "n": 2,
+   "title": "L’incontro nella folla",
+   "from": "Leggiamo in italiano",
+   "issue": "Leggiamo in italiano · livello B1",
+   "desc": "La bauta copriva quasi tutto il viso, ma permetteva di mangiare e bere. I veneziani la usavano anche a teatro, non solo a Carnevale.",
+   "duration": 72.59,
+   "src": "https://luisfader.github.io/podcasts/novels/maschera-di-venezia/audionovela/capitolo-02.mp3",
+   "img": [
+    106
+   ]
+  },
+  {
+   "id": "lettura-3",
+   "kind": "lettura",
+   "n": 3,
+   "title": "La teoria delle acque · Il ballo",
+   "from": "Leggiamo in italiano",
+   "issue": "Leggiamo in italiano · livello B1",
+   "desc": "Venezia poggia su milioni di pali di legno piantati nel fango. Senza ossigeno il legno non marcisce e dura per secoli.",
+   "duration": 73.95,
+   "src": "https://luisfader.github.io/podcasts/novels/maschera-di-venezia/audionovela/capitolo-03.mp3",
+   "img": [
+    107
+   ]
+  },
+  {
+   "id": "lettura-4",
+   "kind": "lettura",
+   "n": 4,
+   "title": "Il segreto dei simboli",
+   "from": "Leggiamo in italiano",
+   "issue": "Leggiamo in italiano · livello B1",
+   "desc": "Il Ponte dei Sospiri porta alle prigioni: secondo la leggenda, i prigionieri sospiravano guardando Venezia per l’ultima volta.",
+   "duration": 68.91,
+   "src": "https://luisfader.github.io/podcasts/novels/maschera-di-venezia/audionovela/capitolo-04.mp3",
+   "img": [
+    108
+   ]
+  },
+  {
+   "id": "lettura-5",
+   "kind": "lettura",
+   "n": 5,
+   "title": "La Loggia e l’interrogatorio",
+   "from": "Leggiamo in italiano",
+   "issue": "Leggiamo in italiano · livello B1",
+   "desc": "Nella Repubblica c’erano le «bocche di leone»: cassette di pietra dove si potevano lasciare denunce segrete.",
+   "duration": 68.6,
+   "src": "https://luisfader.github.io/podcasts/novels/maschera-di-venezia/audionovela/capitolo-05.mp3",
+   "img": [
+    109
+   ]
+  },
+  {
+   "id": "lettura-6",
+   "kind": "lettura",
+   "n": 6,
+   "title": "Il bacio nel caos",
+   "from": "Leggiamo in italiano",
+   "issue": "Leggiamo in italiano · livello B1",
+   "desc": "Piazza San Marco è l’unica «piazza» di Venezia: gli altri spazi si chiamano «campi», perché un tempo erano coperti d’erba.",
+   "duration": 86.0,
+   "src": "https://luisfader.github.io/podcasts/novels/maschera-di-venezia/audionovela/capitolo-06.mp3",
+   "img": [
+    110
+   ]
+  },
+  {
+   "id": "maschera-di-venezia-it",
+   "kind": "podcast",
+   "title": "Maschera di Venezia: dal Carnevale al coprifuoco",
+   "from": "Pagine in onda",
+   "issue": "Pagine in onda",
+   "desc": "Un episodio lungo su «Maschera di Venezia»: dalla festa del Carnevale al coprifuoco, tra maschere, gondole e i misteri della laguna.",
+   "duration": 934,
+   "src": "https://luisfader.github.io/podcasts/podcasts/maschera-di-venezia-it.mp3",
+   "img": [
+    3,
+    4,
+    5,
+    7,
+    45
+   ]
+  },
+  {
+   "id": "venezia-non-e-nata-sull-acqua-it",
+   "kind": "podcast",
+   "title": "Venezia non è nata sull'acqua",
+   "from": "Pagine in onda",
+   "issue": "Pagine in onda",
+   "desc": "Un podcast sul romanzo «Maschera di Venezia» di Roberto Fader.",
+   "duration": 715.65,
+   "src": "https://robertfader4-pixel.github.io/radiofader-podcasts/audio/podcasts/it/pagine-in-onda/venezia-non-e-nata-sull-acqua-it.mp3",
+   "img": [
+    3,
+    4,
+    5,
+    7,
+    45
+   ]
+  }
+ ]
+}
