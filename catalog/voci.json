@@ -1048,6 +1048,25 @@
    ]
   },
   {
+   "id": "oltre-il-carnevale-it",
+   "kind": "podcast",
+   "title": "Oltre il Carnevale: le maschere di Venezia",
+   "from": "Pagine in onda",
+   "issue": "Pagine in onda",
+   "desc": "Un podcast breve sulle maschere di Venezia, oltre il Carnevale.",
+   "duration": 339.64,
+   "src": "https://luisfader.github.io/radiofader/audio/podcasts/it/pagine-in-onda/oltre-il-carnevale-it.mp3",
+   "img": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ]
+  },
+  {
    "id": "venezia-non-e-nata-sull-acqua-it",
    "kind": "podcast",
    "title": "Venezia non è nata sull'acqua",
