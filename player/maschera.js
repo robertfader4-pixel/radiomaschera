@@ -7,6 +7,8 @@
 
   // Cambia radio: se stai ascoltando, l'altra radio riparte da sola
   $("#switch").addEventListener("click", e => { if (document.body.classList.contains("on")) e.currentTarget.hash = "avvia"; else e.currentTarget.hash = ""; });
+  // nell'app l'altra radio si apre in una finestra a parte: qui facciamo silenzio, così non suonano insieme
+  $("#switch").addEventListener("click", () => setTimeout(() => { if (matchMedia("(display-mode: standalone)").matches && document.body.classList.contains("on")) $("#play").click(); }, 0));
 
   const get = f => fetch(f, { cache: "no-cache" }).then(r => { if (!r.ok) throw new Error(f); return r.json(); });
   let I; try { I = await get("catalog/immagini.json"); } catch { return; }

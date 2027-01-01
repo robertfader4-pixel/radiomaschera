@@ -104,3 +104,17 @@ dialog .x{top:14px;right:14px}dialog .pv{left:14px;top:46%}dialog .nx{right:14px
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.frame img,.alone{transition:none}}
 @media (max-width:900px){.hero,.cols{grid-template-columns:minmax(0,1fr)}.hero{gap:0}.water{height:46px}.onair{margin-top:-20px;position:relative;margin-bottom:20px}.people{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:560px){.wrap{padding:14px 14px 40px}header{align-items:flex-start;gap:12px}header p{font-size:15px;line-height:1.35}.switch{padding:7px 12px}.switch b{font-size:16px}.people{grid-template-columns:repeat(2,minmax(0,1fr))}.strip img{height:160px}section{padding:16px}.stage figcaption{font-size:14px}}
+/* l'app */
+.app{display:flex;align-items:center;gap:12px;width:100%;margin-top:14px;padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:rgba(8,15,34,.5);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.app[hidden]{display:none}
+.app:hover{border-color:var(--gold)}
+.app img{border-radius:9px;flex:none}
+.app b{display:block;color:var(--gold);line-height:1.2}
+.app small{color:var(--muted);font-size:14px;line-height:1.25;display:block}
+dialog.appbox{width:min(430px,92vw);padding:28px 26px;background:#0f1a35;border:1px solid var(--line);border-radius:16px;text-align:left}
+dialog.appbox img{width:88px;height:88px;margin:0 0 14px;border-radius:18px}
+dialog.appbox p{margin:0 0 12px;font-size:17px;color:var(--muted)}
+dialog.appbox .x{position:absolute;top:12px;right:12px}
+dialog.appbox ol{margin:0;padding-left:22px}
+dialog.appbox li{padding:5px 0}
+body{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}

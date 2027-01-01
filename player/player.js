@@ -221,7 +221,7 @@
     $("#title").textContent = x.title;
     $("#from").textContent = isPod ? x.issue : x.voice === "spot" ? x.from : [x.artist, x.from].filter(Boolean).join(" · ");
     $("#desc").textContent = isPod ? (x.desc || "") : "";
-    if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title: x.title, artist: isPod ? x.from : (x.artist || x.from), album: S.name });
+    if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title: x.title, artist: isPod ? x.from : (x.artist || x.from), album: S.name, artwork: [{ src: new URL("app/icona-512.png", document.baseURI).href, sizes: "512x512", type: "image/png" }] });
 
     const items = dayItems(L.wd), nowS = now().s;
     $("#next").innerHTML = items.slice(L.i + 1, L.i + 7).map(([t, id, rr, hl]) => {

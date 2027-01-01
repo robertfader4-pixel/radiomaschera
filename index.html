@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>Radio Maschera</title>
 <meta name="description" content="La radio di «Maschera di Venezia», il romanzo di Roberto Fader: canzoni, audioromanzo e immagini.">
@@ -10,12 +10,17 @@
 <meta property="og:title" content="Radio Maschera">
 <meta property="og:description" content="La musica e le voci di «Maschera di Venezia», giorno e notte dalla laguna.">
 <meta property="og:image" content="https://robertfader4-pixel.github.io/radiomaschera/art/natalia/1.webp">
-<link rel="icon" href="art/icona.png">
-<link rel="apple-touch-icon" href="art/icona.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="app/icona-192.png">
+<link rel="apple-touch-icon" href="app/icona-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Maschera">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Alegreya:ital@1&family=Marcellus&display=swap">
-<link rel="stylesheet" href="player/style.css?v=1">
+<link rel="stylesheet" href="player/style.css?v=2">
 </head>
 <body data-station="stations/it/">
 <div class="alone" id="alone" aria-hidden="true"></div>
@@ -54,6 +59,7 @@
         <button id="play" class="play" type="button">▶ Ascolta</button>
         <input id="vol" type="range" min="0" max="1" step="0.01" aria-label="Volume">
       </div>
+      <button id="app" class="app" type="button" hidden><img src="app/icona-192.png" width="40" height="40" alt=""><span><b>Scarica l’app</b><small>Radio Maschera sul tuo telefono o computer</small></span></button>
     </section>
   </div>
 
@@ -93,7 +99,15 @@
   </footer>
 </main>
 <dialog id="big"><button type="button" class="x" aria-label="Chiudi">✕</button><button type="button" class="pv" aria-label="Immagine precedente">‹</button><img alt=""><button type="button" class="nx" aria-label="Immagine successiva">›</button><p></p></dialog>
-<script src="player/maschera.js?v=2"></script>
-<script src="player/player.js?v=1"></script>
+<dialog id="appBox" class="appbox" aria-labelledby="appH">
+  <button type="button" class="x" aria-label="Chiudi">✕</button>
+  <img src="app/icona-192.png" width="88" height="88" alt="">
+  <h3 id="appH">Installa Radio Maschera</h3>
+  <p id="appIntro"></p>
+  <ol id="appSteps"></ol>
+</dialog>
+<script src="player/app.js?v=1"></script>
+<script src="player/maschera.js?v=3"></script>
+<script src="player/player.js?v=2"></script>
 </body>
 </html>

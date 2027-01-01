@@ -20,3 +20,7 @@ Aggiungerla in `catalog/music.json` (con la durata esatta in secondi), il testo 
 ## L'altra radio
 
 Il pulsante «Cambia radio» porta a [Тајни талас](https://github.com/robertfader4-pixel/radio-secreta), e viceversa. Con `#avvia` nell'indirizzo l'altra radio parte da sola. Tutte e due hanno `noindex`.
+
+## L'app
+
+La radio si installa come app (PWA): `manifest.webmanifest`, `sw.js`, `player/app.js`, icone in `app/`. Il pulsante «Scarica l'app» la installa; `https://robertfader4-pixel.github.io/radiomaschera/#app` apre subito le istruzioni. Le novità del sito arrivano da sole nell'app. L'audio è in diretta e serve internet.
