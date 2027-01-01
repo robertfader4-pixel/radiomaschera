@@ -1031,6 +1031,24 @@
    ]
   },
   {
+   "id": "la-citta-sotto-venezia-it",
+   "kind": "podcast",
+   "title": "La città sotto Venezia",
+   "from": "Pagine in onda",
+   "issue": "Pagine in onda",
+   "desc": "Il podcast «La città sotto Venezia».",
+   "duration": 1153.57,
+   "src": "audio/podcast/la-citta-sotto-venezia-it.mp3",
+   "img": [
+    44,
+    45,
+    42,
+    43,
+    41,
+    48
+   ]
+  },
+  {
    "id": "maschera-di-venezia-it",
    "kind": "podcast",
    "title": "Maschera di Venezia: dal Carnevale al coprifuoco",
