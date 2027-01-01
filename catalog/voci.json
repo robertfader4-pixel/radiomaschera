@@ -1024,10 +1024,29 @@
    "from": "Leggiamo in italiano",
    "issue": "Leggiamo in italiano · livello B1",
    "desc": "Piazza San Marco è l’unica «piazza» di Venezia: gli altri spazi si chiamano «campi», perché un tempo erano coperti d’erba.",
-   "duration": 86.0,
+   "duration": 86,
    "src": "https://luisfader.github.io/podcasts/novels/maschera-di-venezia/audionovela/capitolo-06.mp3",
    "img": [
     109
+   ]
+  },
+  {
+   "id": "duecento-anni-e-una-domenica-it",
+   "kind": "podcast",
+   "title": "Duecento anni e una domenica",
+   "from": "Pagine in onda",
+   "issue": "Pagine in onda",
+   "desc": "Il podcast breve «Duecento anni e una domenica».",
+   "duration": 332.77,
+   "src": "audio/podcast/duecento-anni-e-una-domenica-it.mp3",
+   "img": [
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    47
    ]
   },
   {
