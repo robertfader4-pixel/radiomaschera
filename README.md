@@ -6,9 +6,10 @@ Pagina: https://robertfader4-pixel.github.io/radiomaschera/
 - `index.html`, `player/style.css`: la pagina.
 - `player/player.js`: il lettore «in diretta». `player/maschera.js`: immagini, testi, galleria, cambio di radio.
 - `catalog/music.json`: 62 canzoni. L'audio non si copia: `src` punta ai siti di musica di Luis. `cap` = capitoli legati alla canzone, `img` = immagini (indici in `catalog/immagini.json`).
-- `catalog/voci.json`: 62 capitoli letti, 2 del finale alternativo, 6 letture B1, 3 podcast.
+- `catalog/voci.json`: 62 capitoli letti, 2 del finale alternativo, 6 letture B1, 4 podcast.
 - `testi/`: i testi delle canzoni.
 - `audio/sigle/`: acqua e campane, senza voce, generate da `tools/sigle.py`.
+- `audio/podcast/`: i podcast che non stanno su un altro sito («La città sotto Venezia»).
 - `audio/spot/`: spot con la voce di Natalia (ElevenLabs) sulla musica del romanzo; «ultima candela» solo dalle 22:30 alle 6:00.
 - `stations/it/station.json`: nome, programmi, regole.
 - `node tools/build-schedule.mjs`: rigenera `stations/it/schedule.json` e `schedule.md` (non modificarli a mano).
