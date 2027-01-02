@@ -5,7 +5,7 @@ Pagina: https://robertfader4-pixel.github.io/radiomaschera/
 
 - `index.html`, `player/style.css`: la pagina.
 - `player/player.js`: il lettore «in diretta». `player/maschera.js`: immagini, testi, galleria, cambio di radio.
-- `catalog/music.json`: 63 canzoni. L’audio di solito non si copia: `src` punta ai siti di musica di Luis; «Il labirinto dei tuoi baci» sta in `audio/canzoni/` e lo usa anche Onda alla Fader (non cancellarlo). `cap` = capitoli legati alla canzone, `img` = immagini (indici in `catalog/immagini.json`).
+- `catalog/music.json`: 64 canzoni. L’audio di solito non si copia: `src` punta ai siti di musica di Luis; «Il labirinto dei tuoi baci» e «Alba sulla Serenissima» stanno in `audio/canzoni/` e li usa anche Onda alla Fader (non cancellarli). `cap` = capitoli legati alla canzone, `img` = immagini (indici in `catalog/immagini.json`).
 - `catalog/voci.json`: 62 capitoli letti, 2 del finale alternativo, 6 letture B1, 5 podcast.
 - `testi/`: i testi delle canzoni.
 - `audio/sigle/`: acqua e campane, senza voce, generate da `tools/sigle.py`.

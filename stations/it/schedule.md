@@ -17,358 +17,361 @@ La musica e le voci di «Maschera di Venezia», giorno e notte dalla laguna. Ora
 
 ## Lunedì
 
-- 00:00 ♪ Il mistero più grande
-- 00:04 ♪ Manoscritto d’acqua
-- 00:07 ♪ Due metà
-- 00:10 ♪ Duecento inverni e un’estate
-- 00:15 ♪ Maschera nera
-- 00:18 ♪ Asso di coppe
-- 00:22 ♪ A febbraio torneremo
-- 00:26 ♪ Balla con me
-- 00:30 ♪ Sottomarino
-- 00:33 ♪ Baci fantasma
-- 00:37 ♪ Gondola senza gondoliere
-- 00:41 ♪ Polvere d’oro
-- 00:44 ♪ Cicatrice
-- 00:48 ♪ Duecento anni
-- 00:52 ♪ Maschera di Venezia
-- 00:56 ♪ Guardavo te
-- 00:59 ♪ Cuore puro
-- 01:02 ♪ Amare a duecento anni
-- 01:06 ♪ Ti ricordi?
-- 01:10 ♪ Per la prima volta
-- 01:13 ♪ Tra le Acque e il Silenzio
-- 01:17 ♪ Moretta
-- 01:20 ♪ Straniero
-- 01:23 ♪ Tango in laguna
-- 01:27 ♪ Dita di ghiaccio
-- 01:30 ♪ Il mate farsa
-- 01:33 ♪ La donna nelle ombre
-- 01:36 ♪ Dell’amore parliamo dopo
-- 01:39 ♪ Non stanotte
-- 01:43 ♪ Perché mi hai baciato?
-- 01:47 ♪ Amore lunare
-- 01:50 ♪ Io, il sindaco
-- 01:52 ♪ Promettilo
-- 01:56 ♪ Sale e gelsomino
-- 01:59 ♪ Nessuno ci ha visto
-- 02:04 ♪ Il mistero più grande (lei)
-- 02:08 ♪ Più dell’oro
-- 02:11 ♪ Chi sono io
-- 02:15 ♪ Tu sai amare
-- 02:18 ♪ Stretta a te
-- 02:21 ♪ Benvenuto a casa mia
-- 02:24 ♪ Sono il passato
-- 02:28 ♪ Indovina il mio nome
-- 02:30 ♪ Notte di mistero
-- 02:35 ♪ Il labirinto dei tuoi baci
-- 02:39 ♪ Se mi senti
-- 02:42 ♪ Duecento inverni e un’estate
-- 02:47 ♪ Maschera nera
-- 02:51 ♪ Lume blu
-- 02:54 ♪ Carezza di luce
-- 02:57 ♪ Due metà
-- 03:00 ♪ Il mistero più grande
-- 03:05 ♪ Duecento inverni
-- 03:07 ♪ Il canto delle sirene
-- 03:12 ♪ Baci fantasma
-- 03:16 ♪ Maschera di Venezia
-- 03:19 ♪ Notte di insonnia
-- 03:22 ♪ Duecento anni
-- 03:26 ♪ Guardavo te
-- 03:30 ♪ Asso di coppe
-- 03:33 ♪ Gondola senza gondoliere
-- 03:37 ♪ Maschera di Venezia
-- 03:41 ♪ Credo in te
-- 03:45 ♪ Sottomarino
-- 03:48 ♪ Per la prima volta
-- 03:52 ♪ Più veloce del vento
-- 03:55 ♪ Balla con me
-- 04:00 ♪ A febbraio torneremo
-- 04:03 ♪ Tra le Acque e il Silenzio
-- 04:07 ♪ La donna nelle ombre
-- 04:10 ♪ Dell’amore parliamo dopo
-- 04:13 ♪ Polvere d’oro
-- 04:16 ♪ Sotto la cupola di vetro
-- 04:20 ♪ Io, il sindaco
-- 04:23 ♪ Il mate farsa
-- 04:26 ♪ Ti ricordi?
-- 04:30 ♪ Nessuno ci ha visto
-- 04:34 ♪ Perché mi hai baciato?
-- 04:38 ♪ Il mistero più grande (lei)
-- 04:42 ♪ Più dell’oro
-- 04:45 ♪ Tango in laguna
-- 04:49 ♪ Non stanotte
-- 04:53 ♪ Moretta
-- 04:56 ♪ Cicatrice
-- 04:59 ♪ Tu sai amare
-- 05:02 ♪ Stretta a te
-- 05:05 ♪ Dieci minuti
-- 05:09 ♪ Il labirinto dei tuoi baci
-- 05:12 ♪ Amare a duecento anni
-- 05:16 ♪ Sale e gelsomino
-- 05:20 ♪ Chi sono io
-- 05:23 ♪ Maschera nera
-- 05:26 ♪ Straniero
-- 05:30 ♪ Mongolfiera
-- 05:34 ♪ Due metà
-- 05:37 ♪ Notte di mistero
-- 05:42 ♪ Sono il passato
-- 05:45 ♪ Promettilo
-- 05:48 ♪ Maschera di Venezia
-- 05:52 ♪ Amore lunare
-- 05:55 ♪ Il volo della principessa
-- 05:58 ♪ Duecento inverni e un’estate
-- 06:03 ♪ Cuore puro
-- 06:06 ♪ Manoscritto d’acqua
-- 06:09 ♪ Notte di insonnia
-- 06:11 ♪ Lume blu
-- 06:14 ♪ Benvenuto a casa mia
-- 06:18 ♪ Credo in te
-- 06:22 ♪ Matevirus
+- 00:00 ♪ Manoscritto d’acqua
+- 00:03 ♪ Maschera di Venezia
+- 00:06 ♪ Maschera nera
+- 00:10 ♪ Il canto delle sirene
+- 00:14 ♪ Sottomarino
+- 00:17 ♪ Notte di insonnia
+- 00:20 ♪ Duecento inverni e un’estate
+- 00:24 ♪ Promettilo
+- 00:28 ♪ Maschera di Venezia (versione di Alessio)
+- 00:31 ♪ Non stanotte
+- 00:35 ♪ Il mistero più grande (lei)
+- 00:39 ♪ Asso di coppe
+- 00:43 ♪ Chi sono io
+- 00:46 ♪ Tu sai amare
+- 00:49 ♪ Carezza di luce
+- 00:53 ♪ Perché mi hai baciato?
+- 00:55 ♪ Baci fantasma
+- 00:59 ♪ Più dell’oro
+- 01:02 ♪ Maschera di Venezia
+- 01:06 ♪ Alba sulla Serenissima
+- 01:10 ♪ Il volo della principessa
+- 01:13 ♪ Sale e gelsomino
+- 01:16 ♪ Sotto la cupola di vetro
+- 01:20 ♪ Mongolfiera
+- 01:24 ♪ Guardavo te
+- 01:27 ♪ Indovina il mio nome
+- 01:30 ♪ Nessuno ci ha visto
+- 01:35 ♪ Duecento inverni
+- 01:37 ♪ Ti ricordi?
+- 01:41 ♪ Balla con me
+- 01:45 ♪ Moretta
+- 01:48 ♪ La donna nelle ombre
+- 01:51 ♪ Gondola senza gondoliere
+- 01:56 ♪ Dieci minuti
+- 01:59 ♪ Tango in laguna
+- 02:03 ♪ Il mistero più grande
+- 02:07 ♪ Cuore puro
+- 02:10 ♪ Straniero
+- 02:13 ♪ Stretta a te
+- 02:17 ♪ Per la prima volta
+- 02:20 ♪ Lume blu
+- 02:23 ♪ Tra le Acque e il Silenzio
+- 02:27 ♪ A febbraio torneremo
+- 02:30 ♪ Amare a duecento anni
+- 02:34 ♪ Maschera di Venezia
+- 02:38 ♪ Dell’amore parliamo dopo
+- 02:41 ♪ Dita di ghiaccio
+- 02:44 ♪ Credo in te
+- 02:48 ♪ Due metà
+- 02:51 ♪ Notte di insonnia
+- 02:54 ♪ Il canto delle sirene
+- 02:58 ♪ Maschera nera
+- 03:02 ♪ Cicatrice
+- 03:05 ♪ Io, il sindaco
+- 03:08 ♪ Il mistero più grande (lei)
+- 03:12 ♪ Se mi senti
+- 03:16 ♪ Non stanotte
+- 03:21 ♪ Notte di mistero
+- 03:26 ♪ Sottomarino
+- 03:29 ♪ Più veloce del vento
+- 03:32 ♪ Perché mi hai baciato?
+- 03:35 ♪ Carezza di luce
+- 03:38 ♪ Alba sulla Serenissima
+- 03:42 ♪ Amore lunare
+- 03:45 ♪ I tuoi occhi
+- 03:48 ♪ Sono il passato
+- 03:52 ♪ Tu sai amare
+- 03:55 ♪ Guardavo te
+- 03:58 ♪ Sotto la cupola di vetro
+- 04:02 ♪ Indovina il mio nome
+- 04:05 ♪ Sale e gelsomino
+- 04:08 ♪ Duecento anni
+- 04:12 ♪ Il labirinto dei tuoi baci
+- 04:16 ♪ Maschera di Venezia
+- 04:20 ♪ Baci fantasma
+- 04:24 ♪ Polvere d’oro
+- 04:27 ♪ Gondola senza gondoliere
+- 04:31 ♪ Balla con me
+- 04:35 ♪ Chi sono io
+- 04:39 ♪ La donna nelle ombre
+- 04:42 ♪ Mongolfiera
+- 04:46 ♪ Stretta a te
+- 04:49 ♪ Dieci minuti
+- 04:52 ♪ Il mistero più grande
+- 04:57 ♪ Ti ricordi?
+- 05:01 ♪ Amare a duecento anni
+- 05:04 ♪ Moretta
+- 05:07 ♪ Benvenuto a casa mia
+- 05:10 ♪ Maschera di Venezia
+- 05:14 ♪ Nessuno ci ha visto
+- 05:19 ♪ Duecento inverni
+- 05:21 ♪ Cuore puro
+- 05:24 ♪ Lume blu
+- 05:28 ♪ Dell’amore parliamo dopo
+- 05:30 ♪ Asso di coppe
+- 05:34 ♪ Straniero
+- 05:37 ♪ Duecento inverni e un’estate
+- 05:42 ♪ Due metà
+- 05:45 ♪ Cicatrice
+- 05:48 ♪ Le donne di fuoco
+- 05:52 ♪ Notte di insonnia
+- 05:54 ♪ Più dell’oro
+- 05:58 ♪ Notte di mistero
+- 06:03 ♪ Sottomarino
+- 06:06 ♪ Il mate farsa
+- 06:09 ♪ Manoscritto d’acqua
+- 06:12 ♪ Dita di ghiaccio
+- 06:15 ♪ Promettilo
+- 06:19 ♪ Più veloce del vento
+- 06:22 ♪ Per la prima volta
 - 06:26 ♪ I tuoi occhi
-- 06:29 ♪ Duecento anni
-- 06:33 ♪ Maschera di Venezia (versione di Alessio)
-- 06:36 ♪ Asso di coppe
-- 06:39 ♪ Maschera di Venezia
-- 06:43 ♪ Duecento inverni
-- 06:46 ♪ Le donne di fuoco
-- 06:49 ♪ Balla con me
-- 06:54 ♪ Io, il sindaco
-- 06:57 ♪ Indovina il mio nome
-- 06:59 ♪ Guardavo te
-- 07:03 ♪ Sottomarino
-- 07:06 ♪ Il canto delle sirene
-- 07:10 ♪ Il mistero più grande
-- 07:15 ♪ Dita di ghiaccio
-- 07:18 ♪ Gondola senza gondoliere
-- 07:22 ♪ Baci fantasma
-- 07:26 ♪ Sotto la cupola di vetro
-- 07:30 ♪ Il mate farsa
-- 07:33 ♪ Per la prima volta
-- 07:36 ♪ Ti ricordi?
-- 07:40 ♪ Moretta
-- 07:43 ♪ Cicatrice
-- 07:46 ♪ Dieci minuti
-- 07:50 ♪ Tu sai amare
-- 07:53 ♪ Richiamo argentino
-- 07:55 ♪ Non stanotte
-- 08:00 ♪ Sale e gelsomino
-- 08:02 ♪ Amare a duecento anni
-- 08:07 ♪ Nessuno ci ha visto
-- 08:11 ♪ Stretta a te
-- 08:14 ♪ A febbraio torneremo
+- 06:29 ♪ Maschera di Venezia (versione di Alessio)
+- 06:32 ♪ Matevirus
+- 06:36 ♪ Io, il sindaco
+- 06:39 ♪ Credo in te
+- 06:43 ♪ Il labirinto dei tuoi baci
+- 06:46 ♪ Guardavo te
+- 06:50 ♪ Il canto delle sirene
+- 06:54 ♪ Alba sulla Serenissima
+- 06:58 ♪ Richiamo argentino
+- 07:01 ♪ Sotto la cupola di vetro
+- 07:04 ♪ Carezza di luce
+- 07:08 ♪ Polvere d’oro
+- 07:11 ♪ Indovina il mio nome
+- 07:14 ♪ A febbraio torneremo
+- 07:17 ♪ Il volo della principessa
+- 07:20 ♪ Il mistero più grande (lei)
+- 07:25 ♪ Tango in laguna
+- 07:29 ♪ Duecento anni
+- 07:33 ♪ Sono il passato
+- 07:36 ♪ Stretta a te
+- 07:39 ♪ Tu sai amare
+- 07:42 ♪ Il mistero più grande
+- 07:47 ♪ Nessuno ci ha visto
+- 07:51 ♪ Cuore puro
+- 07:54 ♪ Ti ricordi?
+- 07:58 ♪ Se mi senti
+- 08:02 ♪ Asso di coppe
+- 08:05 ♪ Amore lunare
+- 08:08 ♪ Lume blu
+- 08:11 ♪ Dieci minuti
+- 08:15 ♪ Maschera nera
 - 08:18 ♪ Mongolfiera
-- 08:21 ♪ Più veloce del vento
-- 08:25 ♪ Il labirinto dei tuoi baci
-- 08:29 ♪ Straniero
-- 08:32 ♪ Carezza di luce
-- 08:35 ♪ Il volo della principessa
-- 08:38 ♪ Perché mi hai baciato?
-- 08:41 ♪ Il mistero più grande (lei)
-- 08:45 ♪ Promettilo
-- 08:49 ♪ Credo in te
-- 08:53 ♪ Matevirus
-- 08:57 ♪ Due metà
-- 09:00 ♪ Duecento anni
-- 09:04 ♪ Manoscritto d’acqua
-- 09:07 ♪ Più dell’oro
-- 09:11 ♪ Duecento inverni e un’estate
-- 09:15 ♪ Notte di mistero
-- 09:20 ♪ Le donne di fuoco
-- 09:24 ♪ Cuore puro
-- 09:26 ♪ Io, il sindaco
-- 09:29 ♪ Lume blu
-- 09:33 ♪ Benvenuto a casa mia
-- 09:36 ♪ Maschera di Venezia (versione di Alessio)
-- 09:39 ♪ Maschera nera
-- 09:42 ♪ Polvere d’oro
-- 09:46 ♪ I tuoi occhi
-- 09:49 ♪ Se mi senti
-- 09:52 ♪ Maschera di Venezia
-- 09:56 ♪ Chi sono io
+- 08:22 ♪ Perché mi hai baciato?
+- 08:24 ♪ Amare a duecento anni
+- 08:28 ♪ Le donne di fuoco
+- 08:32 ♪ Maschera di Venezia
+- 08:35 ♪ Benvenuto a casa mia
+- 08:39 ♪ Maschera di Venezia
+- 08:42 ♪ Gondola senza gondoliere
+- 08:47 ♪ Balla con me
+- 08:51 ♪ Sale e gelsomino
+- 08:54 ♪ Manoscritto d’acqua
+- 08:57 ♪ I tuoi occhi
+- 09:00 ♪ Straniero
+- 09:04 ♪ Il mate farsa
+- 09:07 ♪ Baci fantasma
+- 09:10 ♪ Moretta
+- 09:13 ♪ Duecento inverni
+- 09:16 ♪ Tra le Acque e il Silenzio
+- 09:19 ♪ Dell’amore parliamo dopo
+- 09:22 ♪ Io, il sindaco
+- 09:25 ♪ Più veloce del vento
+- 09:28 ♪ Guardavo te
+- 09:32 ♪ La donna nelle ombre
+- 09:36 ♪ Matevirus
+- 09:40 ♪ Richiamo argentino
+- 09:42 ♪ Credo in te
+- 09:46 ♪ Maschera di Venezia (versione di Alessio)
+- 09:49 ♪ Non stanotte
+- 09:53 ♪ Promettilo
+- 09:56 ♪ Più dell’oro
 - 10:00 🎙 Capitolo 58: Il Volo dell’Angelo (replica)
-- 10:12 ♪ Sono il passato
+- 10:12 ♪ Il volo della principessa
 - 10:15 🎙 Capitolo 59: Il Rischio dell’Amore (replica)
-- 10:24 🎙 Capitolo 60: La Giacca di Mendoza (replica)
+- 10:23 🎙 Capitolo 60: La Giacca di Mendoza (replica)
 - 10:36 ♪ Cicatrice
 - 10:39 🎙 Capitolo 61: Una Sola Famiglia (replica)
-- 10:52 ♪ La donna nelle ombre
+- 10:52 ♪ Alba sulla Serenissima
 - 10:55 🎙 Capitolo 62: Roma (replica)
 - 10:59 ♪ A febbraio torneremo
 - 11:03 🎙 Finale alternativo, 1: L’Assalto e la Purificazione (replica)
-- 11:08 ♪ Asso di coppe
-- 11:11 🎙 Finale alternativo, 2: La Chiamata di Roma (replica)
-- 11:19 ♪ Notte di insonnia
-- 11:21 ♪ Carezza di luce
-- 11:24 ♪ Il canto delle sirene
-- 11:29 ♪ Straniero
-- 11:32 ♪ Duecento inverni
-- 11:35 ♪ Dell’amore parliamo dopo
-- 11:38 ♪ Il volo della principessa
-- 11:41 ♪ Il mate farsa
-- 11:44 ♪ Manoscritto d’acqua
-- 11:47 ♪ Credo in te
-- 11:51 ♪ Richiamo argentino
-- 11:53 ♪ Sale e gelsomino
-- 11:57 ♪ Guardavo te
-- 12:00 ♪ Stretta a te
-- 12:03 ♪ Sottomarino
-- 12:07 ♪ Dieci minuti
-- 12:10 ♪ Moretta
-- 12:13 ♪ Le donne di fuoco
-- 12:17 ♪ Benvenuto a casa mia
-- 12:20 ♪ Balla con me
-- 12:24 ♪ Amare a duecento anni
-- 12:28 ♪ Gondola senza gondoliere
-- 12:32 ♪ Maschera di Venezia
-- 12:35 ♪ Duecento anni
-- 12:40 ♪ Due metà
-- 12:43 ♪ Baci fantasma
-- 12:47 ♪ I tuoi occhi
-- 12:50 ♪ Matevirus
-- 12:54 ♪ Maschera di Venezia (versione di Alessio)
-- 12:56 ♪ Polvere d’oro
+- 11:08 ♪ Ti ricordi?
+- 11:12 🎙 Finale alternativo, 2: La Chiamata di Roma (replica)
+- 11:20 ♪ Nessuno ci ha visto
+- 11:24 ♪ Notte di insonnia
+- 11:27 ♪ Stretta a te
+- 11:30 ♪ Cuore puro
+- 11:33 ♪ Le donne di fuoco
+- 11:36 ♪ Amore lunare
+- 11:39 ♪ Il labirinto dei tuoi baci
+- 11:43 ♪ Tango in laguna
+- 11:47 ♪ Duecento inverni
+- 11:50 ♪ Manoscritto d’acqua
+- 11:52 ♪ Sale e gelsomino
+- 11:55 ♪ Il mate farsa
+- 11:58 ♪ Sotto la cupola di vetro
+- 12:02 ♪ Straniero
+- 12:05 ♪ Mongolfiera
+- 12:09 ♪ Duecento inverni e un’estate
+- 12:14 ♪ Per la prima volta
+- 12:17 ♪ Maschera di Venezia (versione di Alessio)
+- 12:20 ♪ Benvenuto a casa mia
+- 12:23 ♪ Baci fantasma
+- 12:27 ♪ Richiamo argentino
+- 12:30 ♪ Dieci minuti
+- 12:33 ♪ Balla con me
+- 12:37 ♪ Dita di ghiaccio
+- 12:40 ♪ Tu sai amare
+- 12:43 ♪ Non stanotte
+- 12:48 ♪ Io, il sindaco
+- 12:51 ♪ Tra le Acque e il Silenzio
+- 12:54 ♪ Moretta
+- 12:56 ♪ Più dell’oro
 - 13:00 🎙 Il carnevale
-- 13:01 ♪ Tango in laguna
+- 13:01 ♪ Promettilo
 - 13:05 🎙 L’incontro nella folla
-- 13:06 ♪ Per la prima volta
-- 13:10 🎙 La teoria delle acque · Il ballo
-- 13:11 ♪ Indovina il mio nome
-- 13:13 🎙 Il segreto dei simboli
-- 13:15 ♪ Ti ricordi?
+- 13:06 ♪ Sono il passato
+- 13:09 🎙 La teoria delle acque · Il ballo
+- 13:10 ♪ Asso di coppe
+- 13:14 🎙 Il segreto dei simboli
+- 13:15 ♪ Lume blu
 - 13:18 🎙 La Loggia e l’interrogatorio
-- 13:20 ♪ Cicatrice
-- 13:23 🎙 Il bacio nel caos
-- 13:25 ♪ Io, il sindaco
-- 13:28 ♪ Più dell’oro
-- 13:31 ♪ Sotto la cupola di vetro
-- 13:34 ♪ Duecento inverni e un’estate
-- 13:39 ♪ Dita di ghiaccio
-- 13:42 ♪ Lume blu
-- 13:46 ♪ A febbraio torneremo
-- 13:49 ♪ Cuore puro
-- 13:52 ♪ Il labirinto dei tuoi baci
-- 13:56 ♪ La donna nelle ombre
-- 13:59 ♪ Amore lunare
-- 14:02 ♪ Se mi senti
-- 14:06 ♪ Il mistero più grande (lei)
-- 14:10 ♪ Il volo della principessa
-- 14:13 ♪ Carezza di luce
-- 14:16 ♪ Tra le Acque e il Silenzio
-- 14:20 ♪ Non stanotte
-- 14:24 ♪ Mongolfiera
-- 14:28 ♪ Straniero
-- 14:31 ♪ Il mistero più grande
-- 14:35 ♪ Sottomarino
-- 14:39 ♪ Duecento inverni
-- 14:42 ♪ Dell’amore parliamo dopo
-- 14:45 ♪ Promettilo
-- 14:48 ♪ Guardavo te
-- 14:52 ♪ Credo in te
-- 14:56 ♪ Il mate farsa
-- 14:59 ♪ Asso di coppe
-- 15:02 ♪ Richiamo argentino
-- 15:05 ♪ Gondola senza gondoliere
-- 15:09 ♪ Più veloce del vento
-- 15:12 ♪ Stretta a te
-- 15:15 ♪ Tu sai amare
-- 15:19 ♪ Baci fantasma
-- 15:22 ♪ Chi sono io
-- 15:26 ♪ Benvenuto a casa mia
-- 15:29 ♪ Amare a duecento anni
-- 15:33 ♪ Tango in laguna
-- 15:37 ♪ Due metà
-- 15:40 ♪ Polvere d’oro
-- 15:43 ♪ Balla con me
-- 15:47 ♪ Duecento anni
-- 15:52 ♪ Per la prima volta
-- 15:55 ♪ Maschera di Venezia (versione di Alessio)
-- 15:58 ♪ Indovina il mio nome
-- 16:01 ♪ Più dell’oro
-- 16:04 ♪ Ti ricordi?
-- 16:08 ♪ Le donne di fuoco
-- 16:11 ♪ Dieci minuti
-- 16:14 ♪ Matevirus
-- 16:18 ♪ Notte di insonnia
-- 16:21 ♪ Perché mi hai baciato?
-- 16:24 ♪ Duecento inverni e un’estate
-- 16:28 ♪ Cicatrice
-- 16:32 ♪ Sono il passato
-- 16:35 ♪ Il canto delle sirene
-- 16:39 ♪ A febbraio torneremo
-- 16:43 ♪ Amore lunare
-- 16:46 ♪ Maschera di Venezia
-- 16:49 ♪ Cuore puro
-- 16:52 ♪ Il mistero più grande (lei)
-- 16:56 ♪ Lume blu
+- 13:19 ♪ Dell’amore parliamo dopo
+- 13:22 🎙 Il bacio nel caos
+- 13:24 ♪ Indovina il mio nome
+- 13:26 ♪ Cicatrice
+- 13:30 ♪ Il canto delle sirene
+- 13:34 ♪ Duecento anni
+- 13:38 ♪ Carezza di luce
+- 13:41 ♪ Il mistero più grande
+- 13:46 ♪ Credo in te
+- 13:50 ♪ I tuoi occhi
+- 13:53 ♪ Il mistero più grande (lei)
+- 13:58 ♪ Polvere d’oro
+- 14:01 ♪ Amare a duecento anni
+- 14:05 ♪ Se mi senti
+- 14:08 ♪ Sottomarino
+- 14:12 ♪ Amore lunare
+- 14:14 ♪ Guardavo te
+- 14:18 ♪ Due metà
+- 14:21 ♪ Chi sono io
+- 14:25 ♪ Stretta a te
+- 14:28 ♪ Il volo della principessa
+- 14:31 ♪ A febbraio torneremo
+- 14:35 ♪ Perché mi hai baciato?
+- 14:38 ♪ Il mate farsa
+- 14:41 ♪ Matevirus
+- 14:44 ♪ Le donne di fuoco
+- 14:48 ♪ Tango in laguna
+- 14:52 ♪ Sale e gelsomino
+- 14:55 ♪ Mongolfiera
+- 14:59 ♪ Benvenuto a casa mia
+- 15:02 ♪ Baci fantasma
+- 15:05 ♪ Duecento inverni e un’estate
+- 15:10 ♪ Richiamo argentino
+- 15:13 ♪ Il labirinto dei tuoi baci
+- 15:16 ♪ Maschera di Venezia (versione di Alessio)
+- 15:19 ♪ Dita di ghiaccio
+- 15:23 ♪ Per la prima volta
+- 15:26 ♪ Straniero
+- 15:30 ♪ Dieci minuti
+- 15:33 ♪ Ti ricordi?
+- 15:37 ♪ La donna nelle ombre
+- 15:40 ♪ Gondola senza gondoliere
+- 15:44 ♪ Duecento inverni
+- 15:47 ♪ Più dell’oro
+- 15:50 ♪ Sotto la cupola di vetro
+- 15:54 ♪ Asso di coppe
+- 15:57 ♪ Maschera nera
+- 16:01 ♪ Più veloce del vento
+- 16:04 ♪ Tra le Acque e il Silenzio
+- 16:07 ♪ Balla con me
+- 16:12 ♪ Lume blu
+- 16:15 ♪ Indovina il mio nome
+- 16:18 ♪ Cicatrice
+- 16:21 ♪ Il mistero più grande
+- 16:26 ♪ Tu sai amare
+- 16:29 ♪ Sono il passato
+- 16:32 ♪ Il mistero più grande (lei)
+- 16:37 ♪ Se mi senti
+- 16:40 ♪ Dell’amore parliamo dopo
+- 16:43 ♪ Polvere d’oro
+- 16:47 ♪ Notte di insonnia
+- 16:49 ♪ Manoscritto d’acqua
+- 16:52 ♪ Alba sulla Serenissima
+- 16:56 ♪ Il canto delle sirene
 - 17:00 🎙 Duecento anni e una domenica
-- 17:05 ♪ Il volo della principessa
-- 17:08 ♪ Non stanotte
-- 17:13 ♪ Maschera di Venezia
-- 17:17 ♪ La donna nelle ombre
-- 17:20 ♪ I tuoi occhi
-- 17:23 ♪ Maschera nera
-- 17:27 ♪ Nessuno ci ha visto
-- 17:31 ♪ Credo in te
-- 17:35 ♪ Gondola senza gondoliere
-- 17:40 ♪ Più veloce del vento
-- 17:43 ♪ Manoscritto d’acqua
-- 17:46 ♪ Notte di mistero
-- 17:51 ♪ Dell’amore parliamo dopo
-- 17:54 ♪ Moretta
-- 17:56 ♪ Richiamo argentino
-- 17:59 ♪ Stretta a te
-- 18:02 ♪ Guardavo te
-- 18:06 ♪ Sottomarino
-- 18:09 ♪ Il labirinto dei tuoi baci
-- 18:13 ♪ Mongolfiera
-- 18:16 ♪ Promettilo
-- 18:20 ♪ Il mistero più grande
-- 18:25 ♪ Sale e gelsomino
-- 18:28 ♪ Due metà
-- 18:31 ♪ Polvere d’oro
-- 18:34 ♪ Asso di coppe
-- 18:37 ♪ Dita di ghiaccio
-- 18:41 ♪ Carezza di luce
-- 18:44 ♪ Indovina il mio nome
-- 18:47 ♪ Duecento anni
-- 18:51 ♪ Tango in laguna
-- 18:55 ♪ Matevirus
-- 18:59 ♪ Più dell’oro
-- 19:02 ♪ Duecento inverni
-- 19:05 ♪ Maschera di Venezia (versione di Alessio)
-- 19:07 ♪ Io, il sindaco
-- 19:10 ♪ Baci fantasma
-- 19:14 ♪ Amare a duecento anni
-- 19:18 ♪ Sotto la cupola di vetro
-- 19:22 ♪ Chi sono io
-- 19:25 ♪ Cicatrice
-- 19:29 ♪ Dieci minuti
-- 19:32 ♪ Duecento inverni e un’estate
-- 19:36 ♪ Perché mi hai baciato?
-- 19:39 ♪ Amore lunare
-- 19:42 ♪ Balla con me
-- 19:46 ♪ Lume blu
-- 19:50 ♪ Benvenuto a casa mia
-- 19:53 ♪ Il mistero più grande (lei)
-- 19:57 ♪ Il mate farsa
-- 20:00 ♪ A febbraio torneremo
-- 20:04 ♪ Ti ricordi?
-- 20:08 ♪ Il volo della principessa
-- 20:11 ♪ Per la prima volta
-- 20:14 ♪ Il canto delle sirene
-- 20:18 ♪ Straniero
-- 20:22 ♪ Maschera di Venezia
-- 20:26 ♪ Tu sai amare
-- 20:29 ♪ Maschera nera
-- 20:32 ♪ Dell’amore parliamo dopo
-- 20:35 ♪ Credo in te
-- 20:39 ♪ Nessuno ci ha visto
-- 20:44 ♪ Se mi senti
-- 20:47 ♪ Maschera di Venezia
+- 17:05 ♪ Non stanotte
+- 17:09 ♪ Nessuno ci ha visto
+- 17:14 ♪ Matevirus
+- 17:18 ♪ Il mate farsa
+- 17:21 ♪ Guardavo te
+- 17:25 ♪ Maschera di Venezia
+- 17:29 ♪ Le donne di fuoco
+- 17:32 ♪ A febbraio torneremo
+- 17:36 ♪ Moretta
+- 17:39 ♪ Il volo della principessa
+- 17:42 ♪ Maschera di Venezia
+- 17:45 ♪ Promettilo
+- 17:49 ♪ Perché mi hai baciato?
+- 17:52 ♪ Io, il sindaco
+- 17:54 ♪ Richiamo argentino
+- 17:57 ♪ Notte di mistero
+- 18:02 ♪ Benvenuto a casa mia
+- 18:05 ♪ Tango in laguna
+- 18:09 ♪ Maschera di Venezia (versione di Alessio)
+- 18:12 ♪ Baci fantasma
+- 18:15 ♪ Sale e gelsomino
+- 18:19 ♪ Duecento inverni
+- 18:21 ♪ Ti ricordi?
+- 18:25 ♪ Dita di ghiaccio
+- 18:29 ♪ Amore lunare
+- 18:31 ♪ Maschera nera
+- 18:35 ♪ Sottomarino
+- 18:38 ♪ Duecento inverni e un’estate
+- 18:43 ♪ Credo in te
+- 18:47 ♪ Indovina il mio nome
+- 18:50 ♪ Carezza di luce
+- 18:53 ♪ Amare a duecento anni
+- 18:57 ♪ Due metà
+- 19:00 ♪ Stretta a te
+- 19:03 ♪ Tu sai amare
+- 19:06 ♪ Sotto la cupola di vetro
+- 19:10 ♪ Mongolfiera
+- 19:13 ♪ Dell’amore parliamo dopo
+- 19:16 ♪ Più veloce del vento
+- 19:20 ♪ Asso di coppe
+- 19:23 ♪ Duecento anni
+- 19:27 ♪ Il labirinto dei tuoi baci
+- 19:31 ♪ Dieci minuti
+- 19:34 ♪ Il canto delle sirene
+- 19:38 ♪ Polvere d’oro
+- 19:42 ♪ Sono il passato
+- 19:45 ♪ Gondola senza gondoliere
+- 19:49 ♪ Il mistero più grande
+- 19:54 ♪ Matevirus
+- 19:57 ♪ Lume blu
+- 20:01 ♪ Manoscritto d’acqua
+- 20:04 ♪ I tuoi occhi
+- 20:07 ♪ Per la prima volta
+- 20:10 ♪ A febbraio torneremo
+- 20:14 ♪ La donna nelle ombre
+- 20:17 ♪ Chi sono io
+- 20:21 ♪ Più dell’oro
+- 20:24 ♪ Maschera di Venezia
+- 20:28 ♪ Cuore puro
+- 20:31 ♪ Il volo della principessa
+- 20:34 ♪ Perché mi hai baciato?
+- 20:37 ♪ Moretta
+- 20:39 ♪ Balla con me
+- 20:44 ♪ Tra le Acque e il Silenzio
+- 20:47 ♪ Il mistero più grande (lei)
 - 20:51 ♪ Notte di mistero
-- 20:56 ♪ Il labirinto dei tuoi baci
+- 20:56 ♪ Straniero
 - 21:00 🎙 Capitolo 1: Il Carnevale
 - 21:04 🎙 Capitolo 2: L’Incontro nella Folla
 - 21:12 ♪ Guardavo te
@@ -377,2077 +380,2072 @@ La musica e le voci di «Maschera di Venezia», giorno e notte dalla laguna. Ora
 - 21:28 ♪ Tango in laguna
 - 21:32 🎙 Capitolo 5: Il Segreto dei Simboli
 - 21:37 🎙 Capitolo 6: La Loggia
-- 21:41 ♪ Moretta
+- 21:41 ♪ Notte di insonnia
 - 21:44 🎙 Capitolo 7: L’Interrogatorio
-- 21:50 🎙 Capitolo 8: Il Bacio nel Caos
-- 21:53 ♪ Baci fantasma
+- 21:49 🎙 Capitolo 8: Il Bacio nel Caos
+- 21:53 ♪ Ti ricordi?
 - 21:57 🎙 Capitolo 9: Il Segreto delle Acque Perdute
-- 22:05 ♪ Amare a duecento anni
-- 22:09 ♪ Gondola senza gondoliere
-- 22:13 ♪ Non stanotte
-- 22:17 ♪ Le donne di fuoco
-- 22:21 ♪ Lume blu
-- 22:24 ♪ I tuoi occhi
-- 22:28 ♪ Manoscritto d’acqua
-- 22:30 ♪ Dieci minuti
-- 22:34 ♪ A febbraio torneremo
-- 22:37 ♪ Balla con me
-- 22:41 ♪ Sale e gelsomino
-- 22:44 ♪ Due metà
-- 22:48 ♪ La donna nelle ombre
-- 22:51 ♪ Duecento anni
-- 22:55 ♪ Mongolfiera
-- 22:59 ♪ Perché mi hai baciato?
-- 23:02 ♪ Chi sono io
-- 23:06 ♪ Tra le Acque e il Silenzio
-- 23:09 ♪ Maschera di Venezia
-- 23:13 ♪ Benvenuto a casa mia
-- 23:16 ♪ Cicatrice
-- 23:20 ♪ Notte di insonnia
-- 23:22 ♪ Asso di coppe
-- 23:25 ♪ Sotto la cupola di vetro
-- 23:29 ♪ Carezza di luce
-- 23:32 ♪ Credo in te
-- 23:36 ♪ Amore lunare
-- 23:39 ♪ Maschera di Venezia (versione di Alessio)
-- 23:42 ♪ Sono il passato
-- 23:45 ♪ Se mi senti
-- 23:49 ♪ Cuore puro
-- 23:51 ♪ Notte di mistero
-- 23:56 ♪ Polvere d’oro
+- 22:05 ♪ Credo in te
+- 22:09 ♪ Due metà
+- 22:12 ♪ Indovina il mio nome
+- 22:15 ♪ Baci fantasma
+- 22:19 ♪ Il labirinto dei tuoi baci
+- 22:22 ♪ Non stanotte
+- 22:27 ♪ Maschera di Venezia
+- 22:31 ♪ Promettilo
+- 22:34 ♪ Tu sai amare
+- 22:37 ♪ Duecento inverni e un’estate
+- 22:42 ♪ Asso di coppe
+- 22:45 ♪ Stretta a te
+- 22:49 ♪ La donna nelle ombre
+- 22:52 ♪ Carezza di luce
+- 22:55 ♪ Gondola senza gondoliere
+- 22:59 ♪ Sottomarino
+- 23:03 ♪ Mongolfiera
+- 23:06 ♪ Sale e gelsomino
+- 23:09 ♪ Duecento inverni
+- 23:12 ♪ Amore lunare
+- 23:15 ♪ Maschera nera
+- 23:18 ♪ Sotto la cupola di vetro
+- 23:22 ♪ Il mistero più grande (lei)
+- 23:26 ♪ Balla con me
+- 23:31 ♪ Se mi senti
+- 23:35 ♪ Chi sono io
+- 23:38 ♪ Nessuno ci ha visto
+- 23:43 ♪ Polvere d’oro
+- 23:46 ♪ Io, il sindaco
+- 23:49 ♪ I tuoi occhi
+- 23:52 ♪ Alba sulla Serenissima
+- 23:56 ♪ Amare a duecento anni
 
 ## Martedì
 
-- 00:00 ♪ Il mistero più grande
-- 00:04 ♪ Più dell’oro
-- 00:07 ♪ Dell’amore parliamo dopo
-- 00:10 ♪ Stretta a te
-- 00:13 ♪ Il labirinto dei tuoi baci
-- 00:17 ♪ Straniero
-- 00:20 ♪ Nessuno ci ha visto
-- 00:25 ♪ Duecento inverni
-- 00:28 ♪ Il mistero più grande (lei)
-- 00:33 ♪ Guardavo te
-- 00:36 ♪ Moretta
-- 00:39 ♪ Il canto delle sirene
-- 00:43 ♪ Promettilo
-- 00:46 ♪ Gondola senza gondoliere
-- 00:50 ♪ Maschera nera
-- 00:54 ♪ Lume blu
-- 00:57 ♪ Amare a duecento anni
-- 01:01 ♪ Maschera di Venezia
-- 01:05 ♪ Baci fantasma
-- 01:09 ♪ Tango in laguna
-- 01:12 ♪ Sale e gelsomino
-- 01:16 ♪ Non stanotte
-- 01:20 ♪ Ti ricordi?
-- 01:24 ♪ Due metà
-- 01:27 ♪ Balla con me
-- 01:31 ♪ A febbraio torneremo
-- 01:35 ♪ Dieci minuti
-- 01:38 ♪ Dita di ghiaccio
-- 01:41 ♪ Maschera di Venezia
-- 01:45 ♪ Chi sono io
-- 01:48 ♪ La donna nelle ombre
-- 01:52 ♪ Tu sai amare
-- 01:55 ♪ Più veloce del vento
-- 01:59 ♪ Notte di insonnia
-- 02:01 ♪ Per la prima volta
-- 02:05 ♪ Mongolfiera
-- 02:08 ♪ Sotto la cupola di vetro
-- 02:12 ♪ Asso di coppe
-- 02:15 ♪ Duecento inverni e un’estate
-- 02:20 ♪ Amore lunare
-- 02:23 ♪ Sono il passato
-- 02:26 ♪ Benvenuto a casa mia
-- 02:29 ♪ Notte di mistero
-- 02:34 ♪ Il mistero più grande
-- 02:38 ♪ Il volo della principessa
-- 02:42 ♪ Indovina il mio nome
-- 02:45 ♪ Carezza di luce
-- 02:48 ♪ Le donne di fuoco
-- 02:51 ♪ Tra le Acque e il Silenzio
-- 02:55 ♪ Sottomarino
-- 02:58 ♪ Nessuno ci ha visto
-- 03:03 ♪ Cuore puro
-- 03:06 ♪ Perché mi hai baciato?
-- 03:08 ♪ Il mistero più grande (lei)
-- 03:13 ♪ Matevirus
-- 03:17 ♪ Stretta a te
-- 03:20 ♪ Il canto delle sirene
-- 03:25 ♪ Gondola senza gondoliere
-- 03:28 ♪ Se mi senti
-- 03:32 ♪ Maschera nera
-- 03:36 ♪ Duecento inverni
-- 03:38 ♪ Più dell’oro
-- 03:41 ♪ Dell’amore parliamo dopo
-- 03:44 ♪ Duecento anni
-- 03:48 ♪ Maschera di Venezia
-- 03:52 ♪ Tango in laguna
-- 03:56 ♪ Amare a duecento anni
-- 04:00 ♪ Promettilo
-- 04:03 ♪ Io, il sindaco
-- 04:07 ♪ Non stanotte
-- 04:11 ♪ Il labirinto dei tuoi baci
+- 00:00 ♪ Notte di mistero
+- 00:05 ♪ Più dell’oro
+- 00:08 ♪ Il canto delle sirene
+- 00:12 ♪ Straniero
+- 00:15 ♪ Duecento anni
+- 00:19 ♪ Maschera di Venezia
+- 00:23 ♪ Cicatrice
+- 00:27 ♪ Moretta
+- 00:29 ♪ Tra le Acque e il Silenzio
+- 00:33 ♪ Il volo della principessa
+- 00:36 ♪ Dell’amore parliamo dopo
+- 00:39 ♪ Manoscritto d’acqua
+- 00:42 ♪ Perché mi hai baciato?
+- 00:45 ♪ Il mistero più grande
+- 00:49 ♪ Sono il passato
+- 00:53 ♪ Lume blu
+- 00:56 ♪ Due metà
+- 00:59 ♪ Non stanotte
+- 01:03 ♪ Credo in te
+- 01:07 ♪ Indovina il mio nome
+- 01:10 ♪ Notte di insonnia
+- 01:13 ♪ Tu sai amare
+- 01:16 ♪ Asso di coppe
+- 01:19 ♪ La donna nelle ombre
+- 01:22 ♪ A febbraio torneremo
+- 01:26 ♪ Benvenuto a casa mia
+- 01:29 ♪ Tango in laguna
+- 01:33 ♪ Il labirinto dei tuoi baci
+- 01:37 ♪ Dieci minuti
+- 01:40 ♪ Dita di ghiaccio
+- 01:44 ♪ Promettilo
+- 01:47 ♪ Mongolfiera
+- 01:51 ♪ Baci fantasma
+- 01:55 ♪ Guardavo te
+- 01:58 ♪ Duecento inverni
+- 02:01 ♪ Maschera di Venezia
+- 02:05 ♪ Più veloce del vento
+- 02:08 ♪ Nessuno ci ha visto
+- 02:13 ♪ Gondola senza gondoliere
+- 02:17 ♪ Duecento inverni e un’estate
+- 02:21 ♪ Sale e gelsomino
+- 02:24 ♪ Carezza di luce
+- 02:28 ♪ Ti ricordi?
+- 02:32 ♪ Per la prima volta
+- 02:35 ♪ Se mi senti
+- 02:39 ♪ Sotto la cupola di vetro
+- 02:42 ♪ Chi sono io
+- 02:46 ♪ Notte di mistero
+- 02:51 ♪ Io, il sindaco
+- 02:54 ♪ Sottomarino
+- 02:57 ♪ Balla con me
+- 03:02 ♪ Polvere d’oro
+- 03:05 ♪ I tuoi occhi
+- 03:08 ♪ Più dell’oro
+- 03:12 ♪ Moretta
+- 03:14 ♪ Maschera nera
+- 03:18 ♪ Maschera di Venezia
+- 03:22 ♪ Dell’amore parliamo dopo
+- 03:24 ♪ Il mistero più grande (lei)
+- 03:29 ♪ Il canto delle sirene
+- 03:33 ♪ Stretta a te
+- 03:36 ♪ Non stanotte
+- 03:40 ♪ Due metà
+- 03:43 ♪ Richiamo argentino
+- 03:46 ♪ Asso di coppe
+- 03:49 ♪ Duecento anni
+- 03:54 ♪ Indovina il mio nome
+- 03:56 ♪ Il mistero più grande
+- 04:01 ♪ Amore lunare
+- 04:04 ♪ La donna nelle ombre
+- 04:07 ♪ Tango in laguna
+- 04:11 ♪ Tu sai amare
 - 04:14 ♪ Dieci minuti
-- 04:18 ♪ Polvere d’oro
-- 04:21 ♪ Dita di ghiaccio
-- 04:24 ♪ Due metà
-- 04:28 ♪ Maschera di Venezia
-- 04:31 ♪ Cicatrice
-- 04:35 ♪ Sale e gelsomino
-- 04:38 ♪ Notte di insonnia
-- 04:40 ♪ Ti ricordi?
-- 04:44 ♪ Tu sai amare
-- 04:48 ♪ I tuoi occhi
-- 04:51 ♪ Chi sono io
-- 04:54 ♪ Il mate farsa
-- 04:57 ♪ Straniero
-- 05:01 ♪ Moretta
-- 05:03 ♪ Per la prima volta
-- 05:07 ♪ Benvenuto a casa mia
-- 05:10 ♪ Sotto la cupola di vetro
-- 05:14 ♪ Amore lunare
-- 05:17 ♪ Notte di mistero
-- 05:22 ♪ Il mistero più grande
-- 05:26 ♪ Credo in te
-- 05:31 ♪ Tra le Acque e il Silenzio
-- 05:34 ♪ Guardavo te
-- 05:38 ♪ Duecento inverni e un’estate
-- 05:42 ♪ Perché mi hai baciato?
-- 05:45 ♪ Nessuno ci ha visto
-- 05:50 ♪ Stretta a te
-- 05:53 ♪ La donna nelle ombre
-- 05:56 ♪ Mongolfiera
-- 06:00 ♪ Il mistero più grande (lei)
-- 06:04 ♪ Gondola senza gondoliere
-- 06:08 ♪ Se mi senti
-- 06:12 ♪ Duecento inverni
-- 06:15 ♪ Indovina il mio nome
-- 06:17 ♪ A febbraio torneremo
-- 06:21 ♪ Più dell’oro
-- 06:24 ♪ Maschera di Venezia (versione di Alessio)
-- 06:26 ♪ Maschera nera
-- 06:30 ♪ Le donne di fuoco
-- 06:34 ♪ Manoscritto d’acqua
-- 06:37 ♪ Balla con me
-- 06:41 ♪ Io, il sindaco
-- 06:44 ♪ Non stanotte
-- 06:48 ♪ Sottomarino
-- 06:51 ♪ Più veloce del vento
-- 06:55 ♪ Baci fantasma
-- 06:59 ♪ Richiamo argentino
-- 07:01 ♪ Dita di ghiaccio
+- 04:17 ♪ Lume blu
+- 04:20 ♪ Tra le Acque e il Silenzio
+- 04:24 ♪ A febbraio torneremo
+- 04:27 ♪ Promettilo
+- 04:31 ♪ Straniero
+- 04:35 ♪ Sono il passato
+- 04:38 ♪ Benvenuto a casa mia
+- 04:41 ♪ Maschera di Venezia
+- 04:45 ♪ Cicatrice
+- 04:49 ♪ Dita di ghiaccio
+- 04:52 ♪ Duecento inverni
+- 04:55 ♪ Sale e gelsomino
+- 04:58 ♪ Credo in te
+- 05:02 ♪ Guardavo te
+- 05:06 ♪ Carezza di luce
+- 05:09 ♪ Notte di insonnia
+- 05:11 ♪ Nessuno ci ha visto
+- 05:16 ♪ Le donne di fuoco
+- 05:20 ♪ Sotto la cupola di vetro
+- 05:23 ♪ Gondola senza gondoliere
+- 05:28 ♪ Io, il sindaco
+- 05:30 ♪ Notte di mistero
+- 05:35 ♪ Baci fantasma
+- 05:39 ♪ Perché mi hai baciato?
+- 05:42 ♪ Il mate farsa
+- 05:45 ♪ Duecento inverni e un’estate
+- 05:49 ♪ Per la prima volta
+- 05:53 ♪ Moretta
+- 05:55 ♪ Il labirinto dei tuoi baci
+- 06:00 ♪ Maschera di Venezia (versione di Alessio)
+- 06:02 ♪ Matevirus
+- 06:06 ♪ Il mistero più grande (lei)
+- 06:11 ♪ Cuore puro
+- 06:14 ♪ Alba sulla Serenissima
+- 06:17 ♪ Manoscritto d’acqua
+- 06:20 ♪ Richiamo argentino
+- 06:23 ♪ I tuoi occhi
+- 06:26 ♪ Amare a duecento anni
+- 06:30 ♪ Polvere d’oro
+- 06:33 ♪ Più veloce del vento
+- 06:36 ♪ La donna nelle ombre
+- 06:40 ♪ Chi sono io
+- 06:44 ♪ Sottomarino
+- 06:47 ♪ Il mistero più grande
+- 06:52 ♪ Due metà
+- 06:55 ♪ Più dell’oro
+- 06:58 ♪ Il canto delle sirene
+- 07:02 ♪ Amore lunare
 - 07:05 ♪ Il volo della principessa
-- 07:08 ♪ Sono il passato
-- 07:11 ♪ Due metà
-- 07:14 ♪ Matevirus
-- 07:18 ♪ Dieci minuti
-- 07:21 ♪ Polvere d’oro
-- 07:25 ♪ Sale e gelsomino
-- 07:28 ♪ Chi sono io
-- 07:31 ♪ Carezza di luce
-- 07:35 ♪ Per la prima volta
-- 07:38 ♪ Straniero
-- 07:42 ♪ Cuore puro
-- 07:45 ♪ Il canto delle sirene
-- 07:49 ♪ Maschera di Venezia
-- 07:52 ♪ Asso di coppe
-- 07:56 ♪ I tuoi occhi
-- 07:59 ♪ Lume blu
-- 08:02 ♪ Il mistero più grande
-- 08:07 ♪ Amore lunare
-- 08:10 ♪ Sotto la cupola di vetro
-- 08:13 ♪ Il mate farsa
-- 08:17 ♪ Tu sai amare
-- 08:20 ♪ Promettilo
-- 08:23 ♪ Ti ricordi?
-- 08:27 ♪ Il labirinto dei tuoi baci
-- 08:31 ♪ Duecento inverni e un’estate
-- 08:35 ♪ Dell’amore parliamo dopo
-- 08:38 ♪ Benvenuto a casa mia
-- 08:41 ♪ Tra le Acque e il Silenzio
-- 08:45 ♪ Cicatrice
-- 08:48 ♪ Duecento anni
-- 08:52 ♪ Guardavo te
-- 08:56 ♪ Gondola senza gondoliere
-- 09:01 ♪ Maschera di Venezia (versione di Alessio)
-- 09:03 ♪ A febbraio torneremo
-- 09:07 ♪ Manoscritto d’acqua
-- 09:10 ♪ La donna nelle ombre
-- 09:13 ♪ Le donne di fuoco
-- 09:17 ♪ Credo in te
-- 09:21 ♪ Duecento inverni
-- 09:23 ♪ Io, il sindaco
-- 09:26 ♪ Indovina il mio nome
-- 09:29 ♪ Amare a duecento anni
-- 09:33 ♪ Baci fantasma
-- 09:36 ♪ Il volo della principessa
-- 09:40 ♪ Mongolfiera
-- 09:43 ♪ Balla con me
-- 09:48 ♪ Richiamo argentino
-- 09:50 ♪ Notte di insonnia
-- 09:53 ♪ Matevirus
-- 09:57 ♪ Stretta a te
+- 07:08 ♪ Se mi senti
+- 07:11 ♪ Balla con me
+- 07:16 ♪ A febbraio torneremo
+- 07:19 ♪ Asso di coppe
+- 07:23 ♪ Promettilo
+- 07:26 ♪ Sono il passato
+- 07:29 ♪ Dita di ghiaccio
+- 07:33 ♪ Mongolfiera
+- 07:36 ♪ Ti ricordi?
+- 07:40 ♪ Cicatrice
+- 07:44 ♪ Maschera di Venezia
+- 07:48 ♪ Stretta a te
+- 07:51 ♪ Maschera nera
+- 07:54 ♪ Dell’amore parliamo dopo
+- 07:57 ♪ Sotto la cupola di vetro
+- 08:01 ♪ Straniero
+- 08:04 ♪ Le donne di fuoco
+- 08:08 ♪ Dieci minuti
+- 08:11 ♪ Benvenuto a casa mia
+- 08:15 ♪ Io, il sindaco
+- 08:17 ♪ Guardavo te
+- 08:21 ♪ Carezza di luce
+- 08:24 ♪ Notte di insonnia
+- 08:27 ♪ Indovina il mio nome
+- 08:30 ♪ Tango in laguna
+- 08:34 ♪ Maschera di Venezia (versione di Alessio)
+- 08:36 ♪ Per la prima volta
+- 08:40 ♪ Matevirus
+- 08:44 ♪ Credo in te
+- 08:48 ♪ Lume blu
+- 08:51 ♪ Nessuno ci ha visto
+- 08:56 ♪ Duecento inverni e un’estate
+- 09:00 ♪ Manoscritto d’acqua
+- 09:03 ♪ I tuoi occhi
+- 09:07 ♪ Tra le Acque e il Silenzio
+- 09:10 ♪ Il mate farsa
+- 09:13 ♪ Cuore puro
+- 09:16 ♪ Alba sulla Serenissima
+- 09:20 ♪ Il labirinto dei tuoi baci
+- 09:23 ♪ Il mistero più grande
+- 09:28 ♪ Chi sono io
+- 09:32 ♪ Amare a duecento anni
+- 09:35 ♪ Richiamo argentino
+- 09:38 ♪ Perché mi hai baciato?
+- 09:41 ♪ Amore lunare
+- 09:43 ♪ Più veloce del vento
+- 09:47 ♪ Se mi senti
+- 09:50 ♪ Maschera di Venezia
+- 09:54 ♪ Tu sai amare
+- 09:57 ♪ Duecento inverni
 - 10:00 🎙 Capitolo 1: Il Carnevale (replica)
 - 10:04 🎙 Capitolo 2: L’Incontro nella Folla (replica)
-- 10:12 ♪ Straniero
+- 10:12 ♪ La donna nelle ombre
 - 10:16 🎙 Capitolo 3: La Teoria delle Acque (replica)
 - 10:21 🎙 Capitolo 4: Il Ballo dei Misteri (replica)
-- 10:27 ♪ Tango in laguna
+- 10:27 ♪ Ti ricordi?
 - 10:31 🎙 Capitolo 5: Il Segreto dei Simboli (replica)
 - 10:37 🎙 Capitolo 6: La Loggia (replica)
 - 10:41 ♪ Notte di mistero
 - 10:46 🎙 Capitolo 7: L’Interrogatorio (replica)
-- 10:51 🎙 Capitolo 8: Il Bacio nel Caos (replica)
-- 10:55 ♪ Ti ricordi?
+- 10:52 🎙 Capitolo 8: Il Bacio nel Caos (replica)
+- 10:55 ♪ Baci fantasma
 - 10:59 🎙 Capitolo 9: Il Segreto delle Acque Perdute (replica)
-- 11:07 ♪ Sottomarino
-- 11:10 ♪ Carezza di luce
-- 11:14 ♪ Dell’amore parliamo dopo
-- 11:17 ♪ Maschera nera
-- 11:20 ♪ Non stanotte
-- 11:24 ♪ Nessuno ci ha visto
-- 11:29 ♪ Maschera di Venezia
-- 11:33 ♪ Maschera di Venezia (versione di Alessio)
-- 11:35 ♪ Il mate farsa
-- 11:38 ♪ A febbraio torneremo
-- 11:42 ♪ Il labirinto dei tuoi baci
-- 11:46 ♪ Il mistero più grande
-- 11:50 ♪ I tuoi occhi
-- 11:53 ♪ Manoscritto d’acqua
-- 11:56 ♪ Per la prima volta
-- 12:00 ♪ Cicatrice
-- 12:04 ♪ Cuore puro
-- 12:06 ♪ Il mistero più grande (lei)
-- 12:11 ♪ Mongolfiera
-- 12:15 ♪ Duecento inverni e un’estate
-- 12:19 ♪ Tu sai amare
-- 12:22 ♪ Lume blu
-- 12:25 ♪ Più veloce del vento
-- 12:29 ♪ Due metà
-- 12:32 ♪ Duecento inverni
-- 12:35 ♪ Matevirus
-- 12:38 ♪ Richiamo argentino
-- 12:41 ♪ Le donne di fuoco
-- 12:45 ♪ Tra le Acque e il Silenzio
-- 12:48 ♪ Sono il passato
-- 12:51 ♪ Credo in te
-- 12:55 ♪ Duecento anni
+- 11:07 ♪ Non stanotte
+- 11:11 ♪ Sale e gelsomino
+- 11:14 ♪ Il canto delle sirene
+- 11:19 ♪ Stretta a te
+- 11:22 ♪ Dita di ghiaccio
+- 11:25 ♪ Mongolfiera
+- 11:29 ♪ Tango in laguna
+- 11:32 ♪ Sottomarino
+- 11:36 ♪ Cicatrice
+- 11:39 ♪ Dell’amore parliamo dopo
+- 11:42 ♪ Due metà
+- 11:45 ♪ Il mate farsa
+- 11:48 ♪ Il mistero più grande (lei)
+- 11:53 ♪ Maschera di Venezia (versione di Alessio)
+- 11:55 ♪ Il volo della principessa
+- 11:59 ♪ Promettilo
+- 12:02 ♪ Il labirinto dei tuoi baci
+- 12:06 ♪ Guardavo te
+- 12:10 ♪ Alba sulla Serenissima
+- 12:13 ♪ I tuoi occhi
+- 12:17 ♪ Matevirus
+- 12:21 ♪ Polvere d’oro
+- 12:24 ♪ Balla con me
+- 12:28 ♪ Richiamo argentino
+- 12:31 ♪ Straniero
+- 12:35 ♪ Moretta
+- 12:37 ♪ Le donne di fuoco
+- 12:41 ♪ Sotto la cupola di vetro
+- 12:45 ♪ Maschera nera
+- 12:48 ♪ Tra le Acque e il Silenzio
+- 12:51 ♪ Maschera di Venezia
+- 12:55 ♪ Il mistero più grande
 - 13:00 🎙 Il carnevale
-- 13:01 ♪ Baci fantasma
+- 13:01 ♪ Gondola senza gondoliere
 - 13:05 🎙 L’incontro nella folla
-- 13:06 ♪ Guardavo te
-- 13:10 🎙 La teoria delle acque · Il ballo
-- 13:11 ♪ Asso di coppe
+- 13:06 ♪ Lume blu
+- 13:09 🎙 La teoria delle acque · Il ballo
+- 13:11 ♪ Amare a duecento anni
 - 13:14 🎙 Il segreto dei simboli
-- 13:15 ♪ Perché mi hai baciato?
+- 13:16 ♪ Io, il sindaco
 - 13:18 🎙 La Loggia e l’interrogatorio
-- 13:19 ♪ Stretta a te
-- 13:22 🎙 Il bacio nel caos
-- 13:24 ♪ Dita di ghiaccio
-- 13:27 ♪ Benvenuto a casa mia
-- 13:30 ♪ Promettilo
-- 13:34 ♪ Polvere d’oro
-- 13:37 ♪ Sottomarino
-- 13:41 ♪ Sale e gelsomino
-- 13:44 ♪ Amare a duecento anni
-- 13:47 ♪ Dieci minuti
-- 13:51 ♪ Dell’amore parliamo dopo
-- 13:54 ♪ Amore lunare
-- 13:57 ♪ Tango in laguna
-- 14:00 ♪ Carezza di luce
-- 14:04 ♪ Balla con me
-- 14:08 ♪ Se mi senti
-- 14:11 ♪ Ti ricordi?
-- 14:15 ♪ Sotto la cupola di vetro
-- 14:19 ♪ Il labirinto dei tuoi baci
-- 14:23 ♪ Il canto delle sirene
-- 14:27 ♪ Indovina il mio nome
-- 14:29 ♪ Il mistero più grande
-- 14:34 ♪ Cicatrice
-- 14:38 ♪ Maschera di Venezia (versione di Alessio)
-- 14:40 ♪ Moretta
-- 14:43 ♪ A febbraio torneremo
-- 14:47 ♪ Più dell’oro
-- 14:50 ♪ Tu sai amare
-- 14:53 ♪ Gondola senza gondoliere
-- 14:57 ♪ Il mistero più grande (lei)
-- 15:01 ♪ Mongolfiera
-- 15:05 ♪ Duecento inverni e un’estate
-- 15:09 ♪ Straniero
-- 15:13 ♪ Duecento inverni
-- 15:15 ♪ Io, il sindaco
-- 15:19 ♪ Il mate farsa
-- 15:21 ♪ Tra le Acque e il Silenzio
-- 15:25 ♪ Credo in te
-- 15:29 ♪ Più veloce del vento
-- 15:32 ♪ Richiamo argentino
-- 15:35 ♪ Due metà
-- 15:38 ♪ Duecento anni
-- 15:42 ♪ Sono il passato
-- 15:45 ♪ Baci fantasma
-- 15:49 ♪ Non stanotte
-- 15:54 ♪ Lume blu
-- 15:57 ♪ Nessuno ci ha visto
-- 16:02 ♪ Per la prima volta
-- 16:05 ♪ Matevirus
-- 16:09 ♪ Le donne di fuoco
-- 16:13 ♪ Dita di ghiaccio
-- 16:16 ♪ Amare a duecento anni
-- 16:20 ♪ Notte di mistero
-- 16:25 ♪ Dell’amore parliamo dopo
-- 16:28 ♪ Asso di coppe
-- 16:31 ♪ Sale e gelsomino
-- 16:34 ♪ Stretta a te
-- 16:37 ♪ Carezza di luce
-- 16:40 ♪ Notte di insonnia
-- 16:43 ♪ Promettilo
-- 16:47 ♪ Se mi senti
-- 16:50 ♪ Cuore puro
-- 16:53 ♪ I tuoi occhi
-- 16:56 ♪ Chi sono io
+- 13:20 ♪ Benvenuto a casa mia
+- 13:23 🎙 Il bacio nel caos
+- 13:24 ♪ Cuore puro
+- 13:27 ♪ A febbraio torneremo
+- 13:30 ♪ Ti ricordi?
+- 13:35 ♪ Dieci minuti
+- 13:38 ♪ Baci fantasma
+- 13:42 ♪ Duecento anni
+- 13:46 ♪ Carezza di luce
+- 13:49 ♪ Credo in te
+- 13:53 ♪ Duecento inverni
+- 13:56 ♪ Stretta a te
+- 13:59 ♪ Più dell’oro
+- 14:02 ♪ Amore lunare
+- 14:05 ♪ Tu sai amare
+- 14:08 ♪ Sale e gelsomino
+- 14:11 ♪ Tango in laguna
+- 14:15 ♪ Più veloce del vento
+- 14:18 ♪ Dell’amore parliamo dopo
+- 14:21 ♪ Il mistero più grande (lei)
+- 14:26 ♪ Mongolfiera
+- 14:29 ♪ Maschera di Venezia (versione di Alessio)
+- 14:32 ♪ Sottomarino
+- 14:35 ♪ Promettilo
+- 14:39 ♪ Due metà
+- 14:42 ♪ Se mi senti
+- 14:45 ♪ Per la prima volta
+- 14:49 ♪ Asso di coppe
+- 14:52 ♪ Perché mi hai baciato?
+- 14:55 ♪ Guardavo te
+- 14:59 ♪ Il labirinto dei tuoi baci
+- 15:03 ♪ Richiamo argentino
+- 15:05 ♪ Cicatrice
+- 15:09 ♪ Dita di ghiaccio
+- 15:12 ♪ Indovina il mio nome
+- 15:15 ♪ Matevirus
+- 15:19 ♪ Sotto la cupola di vetro
+- 15:22 ♪ Il mate farsa
+- 15:26 ♪ Polvere d’oro
+- 15:29 ♪ Balla con me
+- 15:33 ♪ Il mistero più grande
+- 15:38 ♪ Notte di insonnia
+- 15:40 ♪ Le donne di fuoco
+- 15:44 ♪ Straniero
+- 15:47 ♪ Lume blu
+- 15:51 ♪ Gondola senza gondoliere
+- 15:55 ♪ Il canto delle sirene
+- 15:59 ♪ Amare a duecento anni
+- 16:03 ♪ Ti ricordi?
+- 16:06 ♪ Il volo della principessa
+- 16:10 ♪ Chi sono io
+- 16:13 ♪ Dieci minuti
+- 16:16 ♪ Baci fantasma
+- 16:20 ♪ La donna nelle ombre
+- 16:24 ♪ Io, il sindaco
+- 16:26 ♪ Duecento inverni
+- 16:29 ♪ Più dell’oro
+- 16:32 ♪ Benvenuto a casa mia
+- 16:35 ♪ Credo in te
+- 16:40 ♪ Sono il passato
+- 16:43 ♪ A febbraio torneremo
+- 16:46 ♪ Cuore puro
+- 16:49 ♪ Manoscritto d’acqua
+- 16:52 ♪ Maschera nera
+- 16:55 ♪ Non stanotte
 - 17:00 🎙 La città sotto Venezia
-- 17:19 ♪ Il canto delle sirene
-- 17:23 ♪ Maschera di Venezia
-- 17:27 ♪ Dieci minuti
-- 17:30 ♪ Cicatrice
-- 17:34 ♪ Maschera nera
-- 17:37 ♪ Guardavo te
-- 17:41 ♪ Duecento inverni e un’estate
-- 17:45 ♪ Manoscritto d’acqua
-- 17:48 ♪ Il volo della principessa
-- 17:52 ♪ La donna nelle ombre
-- 17:55 ♪ Sotto la cupola di vetro
-- 17:59 ♪ Maschera di Venezia
-- 18:02 ♪ Credo in te
-- 18:06 ♪ Il mate farsa
-- 18:09 ♪ Tu sai amare
-- 18:12 ♪ A febbraio torneremo
-- 18:16 ♪ Sottomarino
-- 18:19 ♪ Il mistero più grande (lei)
-- 18:24 ♪ Benvenuto a casa mia
-- 18:27 ♪ Maschera di Venezia (versione di Alessio)
-- 18:30 ♪ Indovina il mio nome
-- 18:33 ♪ Mongolfiera
-- 18:36 ♪ Duecento inverni
-- 18:39 ♪ Polvere d’oro
-- 18:42 ♪ Amore lunare
-- 18:45 ♪ Balla con me
-- 18:49 ♪ Lume blu
-- 18:53 ♪ Più veloce del vento
-- 18:56 ♪ Dell’amore parliamo dopo
-- 18:59 ♪ Più dell’oro
-- 19:02 ♪ Per la prima volta
-- 19:05 ♪ Matevirus
-- 19:09 ♪ Il labirinto dei tuoi baci
-- 19:13 ♪ Gondola senza gondoliere
-- 19:17 ♪ Amare a duecento anni
-- 19:21 ♪ Straniero
-- 19:25 ♪ Se mi senti
-- 19:28 ♪ Dita di ghiaccio
-- 19:31 ♪ Io, il sindaco
-- 19:34 ♪ Promettilo
-- 19:38 ♪ Asso di coppe
-- 19:41 ♪ Carezza di luce
-- 19:44 ♪ Richiamo argentino
-- 19:47 ♪ Il mistero più grande
-- 19:51 ♪ Sale e gelsomino
-- 19:55 ♪ Duecento anni
-- 19:59 ♪ Le donne di fuoco
-- 20:02 ♪ Dieci minuti
-- 20:06 ♪ Notte di insonnia
-- 20:08 ♪ Guardavo te
-- 20:12 ♪ Maschera nera
-- 20:16 ♪ Perché mi hai baciato?
-- 20:18 ♪ Nessuno ci ha visto
-- 20:23 ♪ Tango in laguna
-- 20:27 ♪ Maschera di Venezia
-- 20:31 ♪ La donna nelle ombre
-- 20:34 ♪ Baci fantasma
-- 20:38 ♪ Sotto la cupola di vetro
-- 20:42 ♪ Moretta
-- 20:44 ♪ Sono il passato
-- 20:47 ♪ Tra le Acque e il Silenzio
+- 17:19 ♪ Nessuno ci ha visto
+- 17:24 ♪ Maschera di Venezia (versione di Alessio)
+- 17:26 ♪ Il mistero più grande (lei)
+- 17:31 ♪ Maschera di Venezia
+- 17:34 ♪ Maschera di Venezia
+- 17:38 ♪ Notte di mistero
+- 17:43 ♪ Richiamo argentino
+- 17:46 ♪ Guardavo te
+- 17:50 ♪ Se mi senti
+- 17:53 ♪ Duecento anni
+- 17:57 ♪ Due metà
+- 18:00 ♪ Sottomarino
+- 18:04 ♪ Per la prima volta
+- 18:07 ♪ Mongolfiera
+- 18:11 ♪ Polvere d’oro
+- 18:15 ♪ Promettilo
+- 18:18 ♪ Sale e gelsomino
+- 18:21 ♪ Straniero
+- 18:25 ♪ Le donne di fuoco
+- 18:28 ♪ Tra le Acque e il Silenzio
+- 18:32 ♪ Amore lunare
+- 18:35 ♪ Tu sai amare
+- 18:38 ♪ Carezza di luce
+- 18:41 ♪ Balla con me
+- 18:45 ♪ Dell’amore parliamo dopo
+- 18:48 ♪ Duecento inverni e un’estate
+- 18:52 ♪ Dieci minuti
+- 18:56 ♪ Amare a duecento anni
+- 19:00 ♪ Stretta a te
+- 19:03 ♪ Il canto delle sirene
+- 19:07 ♪ Moretta
+- 19:09 ♪ La donna nelle ombre
+- 19:13 ♪ Sotto la cupola di vetro
+- 19:17 ♪ Ti ricordi?
+- 19:20 ♪ Più dell’oro
+- 19:23 ♪ Dita di ghiaccio
+- 19:27 ♪ Maschera nera
+- 19:30 ♪ Matevirus
+- 19:34 ♪ Tango in laguna
+- 19:38 ♪ Il volo della principessa
+- 19:41 ♪ Il mate farsa
+- 19:44 ♪ A febbraio torneremo
+- 19:48 ♪ Il mistero più grande
+- 19:52 ♪ I tuoi occhi
+- 19:56 ♪ Gondola senza gondoliere
+- 20:00 ♪ Il labirinto dei tuoi baci
+- 20:03 ♪ Maschera di Venezia (versione di Alessio)
+- 20:06 ♪ Credo in te
+- 20:10 ♪ Lume blu
+- 20:13 ♪ Più veloce del vento
+- 20:17 ♪ Richiamo argentino
+- 20:20 ♪ Cicatrice
+- 20:23 ♪ Maschera di Venezia
+- 20:27 ♪ Chi sono io
+- 20:30 ♪ Perché mi hai baciato?
+- 20:33 ♪ Indovina il mio nome
+- 20:36 ♪ Per la prima volta
+- 20:39 ♪ Non stanotte
+- 20:44 ♪ Alba sulla Serenissima
+- 20:47 ♪ Duecento anni
 - 20:51 ♪ Notte di mistero
-- 20:56 ♪ Ti ricordi?
+- 20:56 ♪ Sottomarino
 - 21:00 🎙 Capitolo 10: La Rivelazione della Loggia
 - 21:04 🎙 Capitolo 11: La Gondola dei Segreti
 - 21:08 🎙 Capitolo 12: Gli Occhi nel Buio
-- 21:11 ♪ Il canto delle sirene
-- 21:15 🎙 Capitolo 13: La Prova del Cuore Puro
-- 21:20 🎙 Capitolo 14: Il Potere della Maschera
-- 21:25 ♪ Manoscritto d’acqua
-- 21:28 🎙 Capitolo 15: Il Tradimento del Sangue
-- 21:33 🎙 Capitolo 16: Il Giudizio delle Acque
-- 21:37 🎙 Capitolo 17: La Trappola della Loggia
-- 21:40 ♪ Cuore puro
+- 21:11 ♪ Nessuno ci ha visto
+- 21:16 🎙 Capitolo 13: La Prova del Cuore Puro
+- 21:21 🎙 Capitolo 14: Il Potere della Maschera
+- 21:26 ♪ Manoscritto d’acqua
+- 21:29 🎙 Capitolo 15: Il Tradimento del Sangue
+- 21:34 🎙 Capitolo 16: Il Giudizio delle Acque
+- 21:38 🎙 Capitolo 17: La Trappola della Loggia
+- 21:41 ♪ Moretta
 - 21:43 🎙 Capitolo 18: L’Ordine del Coprifuoco
 - 21:46 🎙 Capitolo 19: Il Ritorno Malizioso
 - 21:50 🎙 Capitolo 20: Allarme Matevirus: #RestaACasa
-- 21:53 ♪ Più dell’oro
-- 21:56 🎙 Capitolo 21: Il Segreto del Cuore
-- 22:00 🎙 Capitolo 22: Fuga nella Laguna
-- 22:04 ♪ Non stanotte
-- 22:08 ♪ Amare a duecento anni
-- 22:12 ♪ Maschera di Venezia
-- 22:16 ♪ Polvere d’oro
-- 22:19 ♪ Il mistero più grande (lei)
-- 22:23 ♪ Il volo della principessa
-- 22:27 ♪ Per la prima volta
-- 22:30 ♪ Lume blu
-- 22:34 ♪ Duecento inverni e un’estate
-- 22:38 ♪ Benvenuto a casa mia
-- 22:41 ♪ Straniero
-- 22:45 ♪ Chi sono io
-- 22:49 ♪ Promettilo
-- 22:52 ♪ Indovina il mio nome
-- 22:54 ♪ Sale e gelsomino
-- 22:58 ♪ Più veloce del vento
-- 23:01 ♪ A febbraio torneremo
-- 23:04 ♪ Gondola senza gondoliere
-- 23:09 ♪ Dieci minuti
-- 23:12 ♪ Perché mi hai baciato?
-- 23:15 ♪ Tu sai amare
-- 23:18 ♪ Dita di ghiaccio
-- 23:21 ♪ Cicatrice
-- 23:25 ♪ Tra le Acque e il Silenzio
-- 23:28 ♪ Moretta
-- 23:31 ♪ Sottomarino
-- 23:34 ♪ Tango in laguna
-- 23:38 ♪ Guardavo te
-- 23:42 ♪ Ti ricordi?
-- 23:46 ♪ I tuoi occhi
-- 23:49 ♪ Notte di insonnia
-- 23:51 ♪ Sono il passato
+- 21:54 ♪ Balla con me
+- 21:58 🎙 Capitolo 21: Il Segreto del Cuore
+- 22:02 🎙 Capitolo 22: Fuga nella Laguna
+- 22:06 ♪ Benvenuto a casa mia
+- 22:09 ♪ Carezza di luce
+- 22:12 ♪ Notte di insonnia
+- 22:15 ♪ Più dell’oro
+- 22:18 ♪ Maschera di Venezia
+- 22:22 ♪ La donna nelle ombre
+- 22:25 ♪ Il mistero più grande (lei)
+- 22:30 ♪ Asso di coppe
+- 22:33 ♪ Baci fantasma
+- 22:37 ♪ Due metà
+- 22:40 ♪ I tuoi occhi
+- 22:43 ♪ Straniero
+- 22:47 ♪ Gondola senza gondoliere
+- 22:51 ♪ Il mistero più grande
+- 22:55 ♪ Sotto la cupola di vetro
+- 22:59 ♪ Polvere d’oro
+- 23:03 ♪ Mongolfiera
+- 23:06 ♪ Il canto delle sirene
+- 23:10 ♪ Lume blu
+- 23:14 ♪ Se mi senti
+- 23:17 ♪ Guardavo te
+- 23:21 ♪ Duecento anni
+- 23:25 ♪ Duecento inverni
+- 23:28 ♪ Stretta a te
+- 23:31 ♪ Dita di ghiaccio
+- 23:34 ♪ Maschera nera
+- 23:38 ♪ Indovina il mio nome
+- 23:40 ♪ Tra le Acque e il Silenzio
+- 23:44 ♪ Cuore puro
+- 23:47 ♪ Chi sono io
+- 23:50 ♪ Nessuno ci ha visto
 - 23:55 ♪ Notte di mistero
 
 ## Mercoledì
 
-- 00:00 ♪ Baci fantasma
-- 00:04 ♪ Il canto delle sirene
-- 00:08 ♪ Maschera nera
-- 00:11 ♪ Asso di coppe
-- 00:14 ♪ Nessuno ci ha visto
-- 00:19 ♪ Il mistero più grande
-- 00:24 ♪ La donna nelle ombre
-- 00:27 ♪ Credo in te
-- 00:31 ♪ Due metà
-- 00:34 ♪ Duecento inverni
-- 00:37 ♪ Maschera di Venezia (versione di Alessio)
-- 00:39 ♪ Maschera di Venezia
-- 00:44 ♪ Non stanotte
-- 00:48 ♪ Stretta a te
-- 00:51 ♪ Amare a duecento anni
-- 00:55 ♪ Maschera di Venezia
-- 00:58 ♪ Per la prima volta
-- 01:02 ♪ Mongolfiera
-- 01:06 ♪ Amore lunare
-- 01:08 ♪ Balla con me
-- 01:13 ♪ Più dell’oro
-- 01:16 ♪ Carezza di luce
-- 01:19 ♪ Lume blu
-- 01:22 ♪ Manoscritto d’acqua
-- 01:26 ♪ Indovina il mio nome
-- 01:28 ♪ Dell’amore parliamo dopo
-- 01:31 ♪ Il labirinto dei tuoi baci
-- 01:35 ♪ Straniero
-- 01:38 ♪ Duecento inverni e un’estate
-- 01:43 ♪ Chi sono io
-- 01:46 ♪ Matevirus
-- 01:50 ♪ Sotto la cupola di vetro
-- 01:54 ♪ Il mate farsa
-- 01:57 ♪ A febbraio torneremo
-- 02:00 ♪ Sale e gelsomino
-- 02:03 ♪ Il volo della principessa
-- 02:07 ♪ Il mistero più grande (lei)
-- 02:11 ♪ Gondola senza gondoliere
-- 02:15 ♪ Perché mi hai baciato?
-- 02:18 ♪ Cuore puro
+- 00:00 ♪ Maschera di Venezia
+- 00:03 ♪ Cicatrice
+- 00:07 ♪ A febbraio torneremo
+- 00:10 ♪ Per la prima volta
+- 00:14 ♪ Sale e gelsomino
+- 00:17 ♪ Ti ricordi?
+- 00:21 ♪ Sottomarino
+- 00:25 ♪ Tango in laguna
+- 00:28 ♪ Dell’amore parliamo dopo
+- 00:31 ♪ Non stanotte
+- 00:36 ♪ Amare a duecento anni
+- 00:39 ♪ Sono il passato
+- 00:43 ♪ Tu sai amare
+- 00:46 ♪ Carezza di luce
+- 00:49 ♪ Manoscritto d’acqua
+- 00:52 ♪ Moretta
+- 00:54 ♪ Perché mi hai baciato?
+- 00:57 ♪ La donna nelle ombre
+- 01:01 ♪ Maschera di Venezia
+- 01:05 ♪ Notte di insonnia
+- 01:07 ♪ Asso di coppe
+- 01:11 ♪ Duecento inverni e un’estate
+- 01:15 ♪ Benvenuto a casa mia
+- 01:18 ♪ Il labirinto dei tuoi baci
+- 01:22 ♪ Straniero
+- 01:25 ♪ Dieci minuti
+- 01:29 ♪ Il mistero più grande (lei)
+- 01:33 ♪ Il mistero più grande
+- 01:38 ♪ Baci fantasma
+- 01:41 ♪ Il canto delle sirene
+- 01:46 ♪ Credo in te
+- 01:50 ♪ Mongolfiera
+- 01:53 ♪ Più dell’oro
+- 01:57 ♪ Guardavo te
+- 02:00 ♪ Se mi senti
+- 02:04 ♪ Gondola senza gondoliere
+- 02:08 ♪ Matevirus
+- 02:12 ♪ Duecento inverni
+- 02:14 ♪ Il mate farsa
+- 02:18 ♪ Sotto la cupola di vetro
 - 02:21 ♪ Promettilo
-- 02:24 ♪ Moretta
-- 02:27 ♪ Notte di mistero
-- 02:32 ♪ Dita di ghiaccio
-- 02:35 ♪ Sottomarino
-- 02:39 ♪ Ti ricordi?
-- 02:43 ♪ Notte di insonnia
-- 02:45 ♪ Il canto delle sirene
-- 02:49 ♪ Baci fantasma
-- 02:53 ♪ Più veloce del vento
-- 02:56 ♪ La donna nelle ombre
-- 03:00 ♪ Nessuno ci ha visto
-- 03:04 ♪ Tango in laguna
-- 03:08 ♪ Polvere d’oro
-- 03:12 ♪ Asso di coppe
-- 03:15 ♪ Credo in te
-- 03:19 ♪ Guardavo te
-- 03:23 ♪ Se mi senti
-- 03:26 ♪ Maschera di Venezia
-- 03:30 ♪ Benvenuto a casa mia
-- 03:34 ♪ Dieci minuti
-- 03:37 ♪ Stretta a te
-- 03:40 ♪ Duecento anni
-- 03:44 ♪ Maschera di Venezia
-- 03:48 ♪ Mongolfiera
-- 03:51 ♪ Maschera nera
-- 03:55 ♪ Due metà
-- 03:58 ♪ Non stanotte
-- 04:02 ♪ Amore lunare
-- 04:05 ♪ Amare a duecento anni
-- 04:09 ♪ Indovina il mio nome
-- 04:11 ♪ Più dell’oro
-- 04:15 ♪ Manoscritto d’acqua
-- 04:18 ♪ Duecento inverni e un’estate
-- 04:22 ♪ Carezza di luce
-- 04:26 ♪ Tra le Acque e il Silenzio
-- 04:29 ♪ Le donne di fuoco
-- 04:33 ♪ Chi sono io
-- 04:36 ♪ Sotto la cupola di vetro
-- 04:40 ♪ Duecento inverni
-- 04:43 ♪ Tu sai amare
-- 04:46 ♪ A febbraio torneremo
-- 04:49 ♪ Perché mi hai baciato?
-- 04:52 ♪ Per la prima volta
-- 04:56 ♪ Il mistero più grande
-- 05:00 ♪ Notte di mistero
-- 05:05 ♪ Sono il passato
-- 05:09 ♪ Gondola senza gondoliere
-- 05:13 ♪ Sottomarino
-- 05:16 ♪ Dell’amore parliamo dopo
-- 05:19 ♪ Lume blu
-- 05:22 ♪ Cicatrice
-- 05:26 ♪ Io, il sindaco
-- 05:29 ♪ Baci fantasma
-- 05:33 ♪ Notte di insonnia
-- 05:35 ♪ Moretta
-- 05:38 ♪ Il mate farsa
-- 05:41 ♪ Polvere d’oro
-- 05:44 ♪ Il labirinto dei tuoi baci
-- 05:48 ♪ Nessuno ci ha visto
-- 05:53 ♪ Balla con me
-- 05:57 ♪ Asso di coppe
-- 06:00 ♪ Straniero
-- 06:04 ♪ Promettilo
-- 06:07 ♪ Dieci minuti
-- 06:10 ♪ Cuore puro
-- 06:13 ♪ Benvenuto a casa mia
-- 06:16 ♪ Se mi senti
-- 06:20 ♪ I tuoi occhi
-- 06:23 ♪ Più veloce del vento
-- 06:27 ♪ Duecento anni
-- 06:31 ♪ Ti ricordi?
-- 06:35 ♪ Dita di ghiaccio
-- 06:38 ♪ Credo in te
-- 06:42 ♪ Più dell’oro
-- 06:45 ♪ Maschera di Venezia (versione di Alessio)
-- 06:48 ♪ Manoscritto d’acqua
-- 06:51 ♪ Matevirus
-- 06:55 ♪ Due metà
-- 06:58 ♪ Amore lunare
-- 07:01 ♪ Tango in laguna
-- 07:05 ♪ Duecento inverni e un’estate
-- 07:09 ♪ Indovina il mio nome
-- 07:12 ♪ Mongolfiera
-- 07:15 ♪ Richiamo argentino
-- 07:18 ♪ Il canto delle sirene
-- 07:22 ♪ Il volo della principessa
-- 07:25 ♪ Guardavo te
-- 07:29 ♪ Le donne di fuoco
-- 07:33 ♪ Perché mi hai baciato?
-- 07:35 ♪ Il mistero più grande (lei)
-- 07:40 ♪ Il mistero più grande
-- 07:45 ♪ Amare a duecento anni
-- 07:48 ♪ A febbraio torneremo
-- 07:52 ♪ Sottomarino
-- 07:55 ♪ Non stanotte
-- 07:59 ♪ La donna nelle ombre
-- 08:03 ♪ Lume blu
-- 08:06 ♪ Io, il sindaco
-- 08:09 ♪ Carezza di luce
-- 08:12 ♪ Sotto la cupola di vetro
-- 08:16 ♪ Chi sono io
-- 08:20 ♪ Gondola senza gondoliere
-- 08:24 ♪ Cicatrice
-- 08:28 ♪ Sale e gelsomino
+- 02:25 ♪ Indovina il mio nome
+- 02:28 ♪ Amore lunare
+- 02:30 ♪ Maschera nera
+- 02:34 ♪ Stretta a te
+- 02:37 ♪ Dita di ghiaccio
+- 02:40 ♪ Cicatrice
+- 02:44 ♪ Maschera di Venezia
+- 02:47 ♪ Nessuno ci ha visto
+- 02:52 ♪ Lume blu
+- 02:55 ♪ Chi sono io
+- 02:59 ♪ Ti ricordi?
+- 03:03 ♪ Tra le Acque e il Silenzio
+- 03:06 ♪ Notte di mistero
+- 03:12 ♪ Per la prima volta
+- 03:15 ♪ Sottomarino
+- 03:18 ♪ Due metà
+- 03:22 ♪ Sono il passato
+- 03:25 ♪ Amare a duecento anni
+- 03:29 ♪ Manoscritto d’acqua
+- 03:32 ♪ Maschera di Venezia
+- 03:36 ♪ La donna nelle ombre
+- 03:39 ♪ Non stanotte
+- 03:43 ♪ Moretta
+- 03:46 ♪ Io, il sindaco
+- 03:49 ♪ Dell’amore parliamo dopo
+- 03:52 ♪ Il labirinto dei tuoi baci
+- 03:56 ♪ Tu sai amare
+- 03:59 ♪ Straniero
+- 04:02 ♪ Polvere d’oro
+- 04:05 ♪ Sale e gelsomino
+- 04:08 ♪ Asso di coppe
+- 04:12 ♪ Il canto delle sirene
+- 04:16 ♪ Il mistero più grande
+- 04:20 ♪ Notte di insonnia
+- 04:23 ♪ Alba sulla Serenissima
+- 04:27 ♪ Dieci minuti
+- 04:30 ♪ Il mistero più grande (lei)
+- 04:35 ♪ Balla con me
+- 04:39 ♪ Perché mi hai baciato?
+- 04:42 ♪ Benvenuto a casa mia
+- 04:45 ♪ Credo in te
+- 04:49 ♪ Carezza di luce
+- 04:52 ♪ Gondola senza gondoliere
+- 04:56 ♪ Duecento inverni
+- 04:59 ♪ Sotto la cupola di vetro
+- 05:03 ♪ Duecento inverni e un’estate
+- 05:07 ♪ Mongolfiera
+- 05:11 ♪ Guardavo te
+- 05:15 ♪ Dita di ghiaccio
+- 05:18 ♪ Amore lunare
+- 05:21 ♪ A febbraio torneremo
+- 05:24 ♪ Baci fantasma
+- 05:28 ♪ Duecento anni
+- 05:32 ♪ Maschera nera
+- 05:36 ♪ Promettilo
+- 05:39 ♪ Se mi senti
+- 05:43 ♪ Chi sono io
+- 05:46 ♪ Nessuno ci ha visto
+- 05:51 ♪ Tango in laguna
+- 05:55 ♪ Maschera di Venezia
+- 05:58 ♪ Indovina il mio nome
+- 06:01 ♪ Maschera di Venezia (versione di Alessio)
+- 06:04 ♪ Il volo della principessa
+- 06:07 ♪ Cuore puro
+- 06:10 ♪ Amare a duecento anni
+- 06:14 ♪ Manoscritto d’acqua
+- 06:16 ♪ Cicatrice
+- 06:20 ♪ Richiamo argentino
+- 06:23 ♪ Lume blu
+- 06:26 ♪ Le donne di fuoco
+- 06:30 ♪ Maschera di Venezia
+- 06:34 ♪ Io, il sindaco
+- 06:36 ♪ Non stanotte
+- 06:41 ♪ Asso di coppe
+- 06:44 ♪ I tuoi occhi
+- 06:48 ♪ Più veloce del vento
+- 06:51 ♪ Il mate farsa
+- 06:54 ♪ Polvere d’oro
+- 06:57 ♪ Tu sai amare
+- 07:00 ♪ Matevirus
+- 07:04 ♪ Per la prima volta
+- 07:08 ♪ Due metà
+- 07:11 ♪ Balla con me
+- 07:15 ♪ Alba sulla Serenissima
+- 07:19 ♪ Benvenuto a casa mia
+- 07:22 ♪ Dieci minuti
+- 07:26 ♪ Più dell’oro
+- 07:29 ♪ Ti ricordi?
+- 07:33 ♪ Carezza di luce
+- 07:36 ♪ Sotto la cupola di vetro
+- 07:39 ♪ Il mistero più grande
+- 07:44 ♪ Duecento inverni
+- 07:47 ♪ Dell’amore parliamo dopo
+- 07:49 ♪ Sono il passato
+- 07:53 ♪ A febbraio torneremo
+- 07:56 ♪ Amore lunare
+- 07:59 ♪ Il labirinto dei tuoi baci
+- 08:03 ♪ Duecento anni
+- 08:07 ♪ Gondola senza gondoliere
+- 08:11 ♪ Sale e gelsomino
+- 08:14 ♪ Mongolfiera
+- 08:18 ♪ Nessuno ci ha visto
+- 08:23 ♪ Tango in laguna
+- 08:27 ♪ Duecento inverni e un’estate
 - 08:31 ♪ Stretta a te
-- 08:33 ♪ Asso di coppe
-- 08:37 ♪ Per la prima volta
-- 08:40 ♪ Baci fantasma
-- 08:44 ♪ Il labirinto dei tuoi baci
-- 08:48 ♪ Balla con me
-- 08:52 ♪ Cuore puro
-- 08:55 ♪ Più veloce del vento
-- 08:58 ♪ Polvere d’oro
-- 09:02 ♪ Dell’amore parliamo dopo
-- 09:04 ♪ Sono il passato
-- 09:08 ♪ Maschera di Venezia
-- 09:12 ♪ Tu sai amare
-- 09:15 ♪ Il mate farsa
-- 09:18 ♪ Moretta
-- 09:20 ♪ I tuoi occhi
-- 09:24 ♪ Credo in te
-- 09:28 ♪ Notte di insonnia
-- 09:30 ♪ Duecento anni
-- 09:34 ♪ Manoscritto d’acqua
-- 09:37 ♪ Dieci minuti
-- 09:41 ♪ Promettilo
-- 09:44 ♪ Se mi senti
-- 09:48 ♪ Matevirus
-- 09:51 ♪ Maschera di Venezia
-- 09:55 ♪ Nessuno ci ha visto
+- 08:34 ♪ Notte di insonnia
+- 08:37 ♪ Credo in te
+- 08:41 ♪ Guardavo te
+- 08:44 ♪ Baci fantasma
+- 08:48 ♪ Maschera di Venezia (versione di Alessio)
+- 08:51 ♪ Manoscritto d’acqua
+- 08:54 ♪ Cicatrice
+- 08:58 ♪ Richiamo argentino
+- 09:00 ♪ Il volo della principessa
+- 09:03 ♪ Lume blu
+- 09:07 ♪ Cuore puro
+- 09:09 ♪ Perché mi hai baciato?
+- 09:12 ♪ Il mistero più grande (lei)
+- 09:17 ♪ I tuoi occhi
+- 09:20 ♪ Indovina il mio nome
+- 09:22 ♪ Io, il sindaco
+- 09:26 ♪ Straniero
+- 09:29 ♪ Il mate farsa
+- 09:32 ♪ Le donne di fuoco
+- 09:36 ♪ Moretta
+- 09:38 ♪ Dita di ghiaccio
+- 09:41 ♪ Asso di coppe
+- 09:45 ♪ Più veloce del vento
+- 09:48 ♪ Tra le Acque e il Silenzio
+- 09:52 ♪ Notte di mistero
+- 09:56 ♪ Due metà
 - 10:00 🎙 Capitolo 10: La Rivelazione della Loggia (replica)
 - 10:04 🎙 Capitolo 11: La Gondola dei Segreti (replica)
 - 10:08 🎙 Capitolo 12: Gli Occhi nel Buio (replica)
-- 10:12 ♪ Notte di mistero
-- 10:17 🎙 Capitolo 13: La Prova del Cuore Puro (replica)
-- 10:22 🎙 Capitolo 14: Il Potere della Maschera (replica)
-- 10:27 ♪ Maschera nera
-- 10:30 🎙 Capitolo 15: Il Tradimento del Sangue (replica)
-- 10:35 🎙 Capitolo 16: Il Giudizio delle Acque (replica)
-- 10:39 🎙 Capitolo 17: La Trappola della Loggia (replica)
-- 10:42 ♪ Il mistero più grande
-- 10:46 🎙 Capitolo 18: L’Ordine del Coprifuoco (replica)
-- 10:49 🎙 Capitolo 19: Il Ritorno Malizioso (replica)
-- 10:53 🎙 Capitolo 20: Allarme Matevirus: #RestaACasa (replica)
-- 10:57 ♪ Amare a duecento anni
-- 11:01 🎙 Capitolo 21: Il Segreto del Cuore (replica)
-- 11:05 🎙 Capitolo 22: Fuga nella Laguna (replica)
-- 11:08 ♪ Dita di ghiaccio
-- 11:12 ♪ Amore lunare
-- 11:14 ♪ Il labirinto dei tuoi baci
-- 11:18 ♪ Sale e gelsomino
-- 11:21 ♪ Il canto delle sirene
-- 11:25 ♪ Gondola senza gondoliere
-- 11:29 ♪ Lume blu
-- 11:33 ♪ Più veloce del vento
-- 11:36 ♪ Il mistero più grande (lei)
-- 11:41 ♪ Duecento inverni
-- 11:43 ♪ Tango in laguna
-- 11:47 ♪ Cuore puro
-- 11:50 ♪ Carezza di luce
-- 11:53 ♪ Per la prima volta
-- 11:56 ♪ Il mate farsa
-- 12:00 ♪ Indovina il mio nome
-- 12:02 ♪ Le donne di fuoco
-- 12:06 ♪ Credo in te
-- 12:10 ♪ Richiamo argentino
-- 12:13 ♪ Il volo della principessa
-- 12:16 ♪ Mongolfiera
-- 12:20 ♪ Maschera di Venezia (versione di Alessio)
-- 12:22 ♪ Sotto la cupola di vetro
-- 12:26 ♪ Dell’amore parliamo dopo
-- 12:29 ♪ I tuoi occhi
-- 12:32 ♪ Stretta a te
-- 12:35 ♪ Più dell’oro
-- 12:38 ♪ Perché mi hai baciato?
-- 12:41 ♪ Notte di insonnia
-- 12:43 ♪ Matevirus
-- 12:48 ♪ Tra le Acque e il Silenzio
-- 12:51 ♪ Io, il sindaco
-- 12:54 ♪ Moretta
-- 12:56 ♪ Dieci minuti
+- 10:11 ♪ Maschera di Venezia
+- 10:15 🎙 Capitolo 13: La Prova del Cuore Puro (replica)
+- 10:20 🎙 Capitolo 14: Il Potere della Maschera (replica)
+- 10:25 ♪ Maschera nera
+- 10:29 🎙 Capitolo 15: Il Tradimento del Sangue (replica)
+- 10:34 🎙 Capitolo 16: Il Giudizio delle Acque (replica)
+- 10:37 🎙 Capitolo 17: La Trappola della Loggia (replica)
+- 10:40 ♪ Sotto la cupola di vetro
+- 10:44 🎙 Capitolo 18: L’Ordine del Coprifuoco (replica)
+- 10:47 🎙 Capitolo 19: Il Ritorno Malizioso (replica)
+- 10:51 🎙 Capitolo 20: Allarme Matevirus: #RestaACasa (replica)
+- 10:55 ♪ Non stanotte
+- 10:59 🎙 Capitolo 21: Il Segreto del Cuore (replica)
+- 11:03 🎙 Capitolo 22: Fuga nella Laguna (replica)
+- 11:07 ♪ Sale e gelsomino
+- 11:10 ♪ Balla con me
+- 11:14 ♪ Più dell’oro
+- 11:17 ♪ Amare a duecento anni
+- 11:21 ♪ Ti ricordi?
+- 11:25 ♪ Maschera di Venezia
+- 11:29 ♪ Polvere d’oro
+- 11:32 ♪ Gondola senza gondoliere
+- 11:36 ♪ Baci fantasma
+- 11:40 ♪ Richiamo argentino
+- 11:42 ♪ Tango in laguna
+- 11:46 ♪ Il labirinto dei tuoi baci
+- 11:50 ♪ Il volo della principessa
+- 11:53 ♪ Perché mi hai baciato?
+- 11:56 ♪ Promettilo
+- 11:59 ♪ Il mate farsa
+- 12:02 ♪ Guardavo te
+- 12:06 ♪ Indovina il mio nome
+- 12:09 ♪ Cuore puro
+- 12:11 ♪ Matevirus
+- 12:15 ♪ Duecento inverni
+- 12:18 ♪ Più veloce del vento
+- 12:21 ♪ Benvenuto a casa mia
+- 12:25 ♪ Lume blu
+- 12:28 ♪ Mongolfiera
+- 12:32 ♪ Credo in te
+- 12:36 ♪ I tuoi occhi
+- 12:39 ♪ Per la prima volta
+- 12:43 ♪ Manoscritto d’acqua
+- 12:45 ♪ Alba sulla Serenissima
+- 12:49 ♪ Sono il passato
+- 12:52 ♪ Maschera di Venezia (versione di Alessio)
+- 12:55 ♪ Nessuno ci ha visto
 - 13:00 🎙 Il carnevale
-- 13:01 ♪ La donna nelle ombre
+- 13:01 ♪ Straniero
 - 13:04 🎙 L’incontro nella folla
-- 13:06 ♪ Polvere d’oro
+- 13:06 ♪ Sottomarino
 - 13:09 🎙 La teoria delle acque · Il ballo
-- 13:10 ♪ Manoscritto d’acqua
+- 13:10 ♪ Carezza di luce
 - 13:13 🎙 Il segreto dei simboli
-- 13:14 ♪ Balla con me
+- 13:14 ♪ Due metà
 - 13:18 🎙 La Loggia e l’interrogatorio
-- 13:20 ♪ Cicatrice
-- 13:23 🎙 Il bacio nel caos
-- 13:25 ♪ Due metà
-- 13:28 ♪ Promettilo
-- 13:31 ♪ Asso di coppe
-- 13:35 ♪ Straniero
-- 13:38 ♪ Guardavo te
-- 13:42 ♪ Amore lunare
-- 13:45 ♪ Dita di ghiaccio
-- 13:48 ♪ Tu sai amare
-- 13:51 ♪ Baci fantasma
-- 13:55 ♪ Sale e gelsomino
-- 13:58 ♪ Duecento inverni e un’estate
-- 14:02 ♪ Ti ricordi?
-- 14:06 ♪ Lume blu
-- 14:10 ♪ Il mistero più grande (lei)
-- 14:14 ♪ Tango in laguna
-- 14:18 ♪ Benvenuto a casa mia
-- 14:21 ♪ Chi sono io
-- 14:25 ♪ A febbraio torneremo
-- 14:28 ♪ Duecento anni
-- 14:32 ♪ Carezza di luce
-- 14:36 ♪ Il labirinto dei tuoi baci
-- 14:40 ♪ Amare a duecento anni
-- 14:43 ♪ Richiamo argentino
-- 14:46 ♪ Il mistero più grande
-- 14:51 ♪ Il volo della principessa
-- 14:54 ♪ Per la prima volta
-- 14:57 ♪ Duecento inverni
-- 15:00 ♪ Gondola senza gondoliere
-- 15:04 ♪ Maschera di Venezia (versione di Alessio)
-- 15:06 ♪ Più dell’oro
-- 15:10 ♪ Sono il passato
-- 15:13 ♪ Perché mi hai baciato?
-- 15:16 ♪ Sottomarino
-- 15:19 ♪ Sotto la cupola di vetro
-- 15:23 ♪ Dell’amore parliamo dopo
-- 15:26 ♪ Moretta
-- 15:29 ♪ Le donne di fuoco
-- 15:32 ♪ Più veloce del vento
-- 15:35 ♪ Indovina il mio nome
-- 15:38 ♪ Dieci minuti
-- 15:41 ♪ Credo in te
-- 15:45 ♪ Il mate farsa
-- 15:48 ♪ Se mi senti
-- 15:52 ♪ Cuore puro
-- 15:55 ♪ Non stanotte
-- 15:59 ♪ Notte di insonnia
-- 16:02 ♪ Asso di coppe
-- 16:05 ♪ Mongolfiera
-- 16:09 ♪ Io, il sindaco
-- 16:12 ♪ Maschera di Venezia
-- 16:15 ♪ Amore lunare
-- 16:18 ♪ Cicatrice
-- 16:22 ♪ Guardavo te
-- 16:25 ♪ Stretta a te
-- 16:29 ♪ Polvere d’oro
-- 16:32 ♪ Sale e gelsomino
-- 16:35 ♪ I tuoi occhi
-- 16:39 ♪ Duecento inverni e un’estate
-- 16:43 ♪ Tra le Acque e il Silenzio
-- 16:46 ♪ Maschera di Venezia
-- 16:50 ♪ La donna nelle ombre
-- 16:53 ♪ Manoscritto d’acqua
-- 16:56 ♪ Promettilo
+- 13:19 ♪ Dieci minuti
+- 13:22 🎙 Il bacio nel caos
+- 13:24 ♪ Amore lunare
+- 13:26 ♪ Cicatrice
+- 13:30 ♪ Dell’amore parliamo dopo
+- 13:33 ♪ A febbraio torneremo
+- 13:37 ♪ Sotto la cupola di vetro
+- 13:40 ♪ Il mistero più grande
+- 13:45 ♪ Più dell’oro
+- 13:48 ♪ Stretta a te
+- 13:51 ♪ Balla con me
+- 13:55 ♪ Tra le Acque e il Silenzio
+- 13:59 ♪ Duecento inverni e un’estate
+- 14:03 ♪ Dita di ghiaccio
+- 14:06 ♪ Asso di coppe
+- 14:10 ♪ Sale e gelsomino
+- 14:13 ♪ Duecento anni
+- 14:17 ♪ Il canto delle sirene
+- 14:21 ♪ Amare a duecento anni
+- 14:25 ♪ Il labirinto dei tuoi baci
+- 14:29 ♪ Il mistero più grande (lei)
+- 14:33 ♪ Ti ricordi?
+- 14:37 ♪ Polvere d’oro
+- 14:40 ♪ Promettilo
+- 14:44 ♪ Indovina il mio nome
+- 14:46 ♪ Duecento inverni
+- 14:49 ♪ Tango in laguna
+- 14:53 ♪ Gondola senza gondoliere
+- 14:57 ♪ Chi sono io
+- 15:01 ♪ Lume blu
+- 15:04 ♪ Più veloce del vento
+- 15:07 ♪ Baci fantasma
+- 15:11 ♪ Perché mi hai baciato?
+- 15:14 ♪ Matevirus
+- 15:18 ♪ Benvenuto a casa mia
+- 15:21 ♪ Non stanotte
+- 15:25 ♪ Maschera di Venezia (versione di Alessio)
+- 15:28 ♪ Per la prima volta
+- 15:32 ♪ Moretta
+- 15:34 ♪ Le donne di fuoco
+- 15:38 ♪ Maschera di Venezia
+- 15:42 ♪ Se mi senti
+- 15:45 ♪ Due metà
+- 15:49 ♪ Mongolfiera
+- 15:52 ♪ Guardavo te
+- 15:56 ♪ Credo in te
+- 16:00 ♪ Cicatrice
+- 16:04 ♪ Io, il sindaco
+- 16:07 ♪ Amore lunare
+- 16:09 ♪ Carezza di luce
+- 16:13 ♪ Il volo della principessa
+- 16:16 ♪ A febbraio torneremo
+- 16:19 ♪ Sono il passato
+- 16:23 ♪ Notte di insonnia
+- 16:25 ♪ Tu sai amare
+- 16:28 ♪ Dell’amore parliamo dopo
+- 16:31 ♪ Sottomarino
+- 16:35 ♪ Più dell’oro
+- 16:38 ♪ Straniero
+- 16:41 ♪ Dita di ghiaccio
+- 16:44 ♪ Cuore puro
+- 16:47 ♪ Notte di mistero
+- 16:52 ♪ Stretta a te
+- 16:55 ♪ Nessuno ci ha visto
 - 17:00 🎙 Maschera di Venezia: dal Carnevale al coprifuoco
 - 17:15 ♪ Maschera nera
-- 17:19 ♪ Dita di ghiaccio
-- 17:22 ♪ Duecento anni
-- 17:26 ♪ Amare a duecento anni
-- 17:30 ♪ Il canto delle sirene
-- 17:34 ♪ A febbraio torneremo
-- 17:38 ♪ Richiamo argentino
-- 17:40 ♪ Notte di mistero
-- 17:45 ♪ Maschera di Venezia (versione di Alessio)
-- 17:48 ♪ Nessuno ci ha visto
-- 17:53 ♪ Matevirus
-- 17:57 ♪ Il labirinto dei tuoi baci
-- 18:00 ♪ Tu sai amare
-- 18:03 ♪ Il mistero più grande
-- 18:08 ♪ Perché mi hai baciato?
-- 18:11 ♪ Sottomarino
-- 18:14 ♪ Tango in laguna
-- 18:18 ♪ Due metà
-- 18:21 ♪ Più dell’oro
-- 18:24 ♪ Le donne di fuoco
-- 18:28 ♪ Moretta
-- 18:31 ♪ Dell’amore parliamo dopo
-- 18:34 ♪ Più veloce del vento
-- 18:37 ♪ Baci fantasma
-- 18:41 ♪ Straniero
-- 18:44 ♪ Maschera di Venezia
-- 18:48 ♪ Indovina il mio nome
-- 18:51 ♪ Ti ricordi?
-- 18:54 ♪ Il mate farsa
-- 18:57 ♪ Cicatrice
-- 19:01 ♪ Duecento inverni
-- 19:03 ♪ Non stanotte
-- 19:08 ♪ Sale e gelsomino
-- 19:11 ♪ Lume blu
-- 19:14 ♪ Se mi senti
-- 19:18 ♪ Benvenuto a casa mia
-- 19:21 ♪ Guardavo te
-- 19:25 ♪ Sotto la cupola di vetro
-- 19:28 ♪ Credo in te
-- 19:33 ♪ I tuoi occhi
-- 19:36 ♪ Balla con me
-- 19:40 ♪ Il volo della principessa
-- 19:43 ♪ Mongolfiera
-- 19:47 ♪ Per la prima volta
-- 19:50 ♪ Amore lunare
-- 19:54 ♪ Tra le Acque e il Silenzio
-- 19:57 ♪ Gondola senza gondoliere
-- 20:01 ♪ Il canto delle sirene
-- 20:05 ♪ Polvere d’oro
-- 20:08 ♪ Stretta a te
-- 20:11 ♪ Carezza di luce
-- 20:15 ♪ Richiamo argentino
-- 20:17 ♪ Duecento inverni e un’estate
-- 20:22 ♪ Maschera di Venezia
-- 20:25 ♪ Il mistero più grande (lei)
-- 20:30 ♪ Promettilo
-- 20:33 ♪ Notte di mistero
-- 20:39 ♪ Matevirus
-- 20:42 ♪ Io, il sindaco
-- 20:45 ♪ Sono il passato
-- 20:49 ♪ Cuore puro
-- 20:51 ♪ Nessuno ci ha visto
-- 20:56 ♪ Tango in laguna
+- 17:19 ♪ Il canto delle sirene
+- 17:23 ♪ Il labirinto dei tuoi baci
+- 17:27 ♪ Maschera di Venezia
+- 17:30 ♪ Dieci minuti
+- 17:34 ♪ Tra le Acque e il Silenzio
+- 17:37 ♪ Il mate farsa
+- 17:40 ♪ La donna nelle ombre
+- 17:43 ♪ Richiamo argentino
+- 17:46 ♪ Indovina il mio nome
+- 17:49 ♪ I tuoi occhi
+- 17:52 ♪ Matevirus
+- 17:56 ♪ Più veloce del vento
+- 17:59 ♪ Maschera di Venezia (versione di Alessio)
+- 18:02 ♪ Il mistero più grande (lei)
+- 18:07 ♪ Polvere d’oro
+- 18:10 ♪ Duecento anni
+- 18:14 ♪ Benvenuto a casa mia
+- 18:17 ♪ Perché mi hai baciato?
+- 18:20 ♪ Duecento inverni e un’estate
+- 18:25 ♪ Ti ricordi?
+- 18:29 ♪ Promettilo
+- 18:32 ♪ Sotto la cupola di vetro
+- 18:36 ♪ Guardavo te
+- 18:40 ♪ Duecento inverni
+- 18:42 ♪ Il mistero più grande
+- 18:47 ♪ Tango in laguna
+- 18:51 ♪ Lume blu
+- 18:54 ♪ Baci fantasma
+- 18:58 ♪ A febbraio torneremo
+- 19:01 ♪ Le donne di fuoco
+- 19:05 ♪ Più dell’oro
+- 19:08 ♪ Sottomarino
+- 19:11 ♪ Tu sai amare
+- 19:14 ♪ Maschera di Venezia
+- 19:18 ♪ Il volo della principessa
+- 19:21 ♪ Dell’amore parliamo dopo
+- 19:24 ♪ Per la prima volta
+- 19:28 ♪ Due metà
+- 19:31 ♪ Balla con me
+- 19:35 ♪ Manoscritto d’acqua
+- 19:38 ♪ Gondola senza gondoliere
+- 19:42 ♪ Amore lunare
+- 19:45 ♪ Carezza di luce
+- 19:48 ♪ Moretta
+- 19:51 ♪ Il canto delle sirene
+- 19:55 ♪ Amare a duecento anni
+- 19:59 ♪ Maschera di Venezia
+- 20:03 ♪ Stretta a te
+- 20:05 ♪ Straniero
+- 20:09 ♪ Credo in te
+- 20:13 ♪ Maschera nera
+- 20:17 ♪ Dita di ghiaccio
+- 20:20 ♪ Richiamo argentino
+- 20:23 ♪ Tra le Acque e il Silenzio
+- 20:26 ♪ Più veloce del vento
+- 20:29 ♪ La donna nelle ombre
+- 20:33 ♪ Io, il sindaco
+- 20:36 ♪ Maschera di Venezia (versione di Alessio)
+- 20:38 ♪ Indovina il mio nome
+- 20:41 ♪ Il mate farsa
+- 20:44 ♪ Alba sulla Serenissima
+- 20:48 ♪ Se mi senti
+- 20:51 ♪ Chi sono io
+- 20:55 ♪ Notte di mistero
 - 21:00 🎙 Capitolo 23: Il Messaggio e la Battaglia
 - 21:06 🎙 Capitolo 24: Cena e Confessioni Sotterranee
-- 21:12 ♪ Dell’amore parliamo dopo
-- 21:14 🎙 Capitolo 25: La Caccia all’Argentino
-- 21:19 🎙 Capitolo 26: La Caduta della Maschera
-- 21:26 ♪ Chi sono io
-- 21:29 🎙 Capitolo 27: La Rivolta del Popolo
-- 21:34 🎙 Capitolo 28: La Rivolta e il Ritorno della Maschera
-- 21:40 ♪ Straniero
-- 21:43 🎙 Capitolo 29: Il Duello per la Maschera
-- 21:52 🎙 Capitolo 30: Lo Sparo dal Cielo
-- 21:59 ♪ Moretta
-- 22:01 🎙 Capitolo 31: Lacrime Color Miele
-- 22:07 ♪ Duecento inverni
-- 22:10 ♪ La donna nelle ombre
-- 22:13 ♪ A febbraio torneremo
-- 22:17 ♪ Sotto la cupola di vetro
-- 22:20 ♪ Duecento anni
-- 22:24 ♪ Maschera di Venezia
-- 22:29 ♪ Credo in te
-- 22:33 ♪ Maschera di Venezia (versione di Alessio)
-- 22:35 ♪ Se mi senti
-- 22:39 ♪ Polvere d’oro
-- 22:42 ♪ Amore lunare
-- 22:45 ♪ Perché mi hai baciato?
-- 22:48 ♪ Sottomarino
-- 22:51 ♪ Il mistero più grande
-- 22:56 ♪ Tu sai amare
-- 22:59 ♪ Per la prima volta
-- 23:02 ♪ Carezza di luce
-- 23:05 ♪ Cicatrice
-- 23:10 ♪ Il mistero più grande (lei)
+- 21:12 ♪ Sono il passato
+- 21:15 🎙 Capitolo 25: La Caccia all’Argentino
+- 21:20 🎙 Capitolo 26: La Caduta della Maschera
+- 21:26 ♪ Sotto la cupola di vetro
+- 21:30 🎙 Capitolo 27: La Rivolta del Popolo
+- 21:35 🎙 Capitolo 28: La Rivolta e il Ritorno della Maschera
+- 21:40 ♪ Non stanotte
+- 21:45 🎙 Capitolo 29: Il Duello per la Maschera
+- 21:53 🎙 Capitolo 30: Lo Sparo dal Cielo
+- 22:00 ♪ Il mistero più grande
+- 22:05 🎙 Capitolo 31: Lacrime Color Miele
+- 22:11 ♪ Sottomarino
+- 22:14 ♪ Gondola senza gondoliere
+- 22:18 ♪ Cuore puro
+- 22:21 ♪ Benvenuto a casa mia
+- 22:24 ♪ Per la prima volta
+- 22:27 ♪ Tu sai amare
+- 22:31 ♪ Polvere d’oro
+- 22:34 ♪ Guardavo te
+- 22:38 ♪ Amare a duecento anni
+- 22:42 ♪ Duecento inverni e un’estate
+- 22:46 ♪ Duecento anni
+- 22:50 ♪ Due metà
+- 22:54 ♪ Baci fantasma
+- 22:57 ♪ Moretta
+- 23:00 ♪ Amore lunare
+- 23:03 ♪ Il canto delle sirene
+- 23:07 ♪ La donna nelle ombre
+- 23:10 ♪ Asso di coppe
 - 23:14 ♪ Indovina il mio nome
-- 23:17 ♪ Maschera nera
-- 23:20 ♪ Lume blu
-- 23:23 ♪ Balla con me
-- 23:28 ♪ Promettilo
-- 23:31 ♪ Ti ricordi?
-- 23:35 ♪ Tango in laguna
-- 23:39 ♪ Dieci minuti
-- 23:42 ♪ Duecento inverni e un’estate
-- 23:47 ♪ I tuoi occhi
-- 23:50 ♪ Tra le Acque e il Silenzio
-- 23:53 ♪ Sono il passato
-- 23:56 ♪ Il volo della principessa
+- 23:16 ♪ Dita di ghiaccio
+- 23:19 ♪ Credo in te
+- 23:24 ♪ Chi sono io
+- 23:27 ♪ Dieci minuti
+- 23:31 ♪ Lume blu
+- 23:34 ♪ I tuoi occhi
+- 23:37 ♪ Maschera di Venezia
+- 23:41 ♪ Se mi senti
+- 23:44 ♪ Notte di insonnia
+- 23:47 ♪ Alba sulla Serenissima
+- 23:51 ♪ Nessuno ci ha visto
+- 23:55 ♪ Il mistero più grande (lei)
 
 ## Giovedì
 
-- 00:00 ♪ Non stanotte
-- 00:04 ♪ Baci fantasma
-- 00:08 ♪ Più dell’oro
-- 00:11 ♪ Il canto delle sirene
-- 00:15 ♪ Stretta a te
-- 00:18 ♪ Guardavo te
-- 00:22 ♪ Dell’amore parliamo dopo
-- 00:25 ♪ Maschera di Venezia
-- 00:28 ♪ Il labirinto dei tuoi baci
-- 00:32 ♪ Mongolfiera
-- 00:36 ♪ Moretta
-- 00:38 ♪ Notte di mistero
-- 00:44 ♪ Benvenuto a casa mia
-- 00:47 ♪ Chi sono io
-- 00:50 ♪ Notte di insonnia
-- 00:53 ♪ Due metà
-- 00:56 ♪ Dita di ghiaccio
-- 00:59 ♪ Duecento inverni
-- 01:02 ♪ Credo in te
-- 01:06 ♪ Straniero
-- 01:09 ♪ Amare a duecento anni
-- 01:13 ♪ Sale e gelsomino
-- 01:16 ♪ Amore lunare
-- 01:19 ♪ Gondola senza gondoliere
-- 01:24 ♪ Cuore puro
-- 01:26 ♪ Maschera di Venezia (versione di Alessio)
-- 01:29 ♪ Duecento anni
-- 01:33 ♪ Più veloce del vento
-- 01:36 ♪ La donna nelle ombre
-- 01:40 ♪ Carezza di luce
-- 01:43 ♪ Il mistero più grande
-- 01:47 ♪ Polvere d’oro
-- 01:51 ♪ Sotto la cupola di vetro
-- 01:55 ♪ Maschera di Venezia
-- 01:58 ♪ Promettilo
-- 02:02 ♪ Maschera nera
-- 02:06 ♪ Ti ricordi?
-- 02:10 ♪ Balla con me
-- 02:14 ♪ Tango in laguna
-- 02:18 ♪ Sottomarino
-- 02:21 ♪ Asso di coppe
-- 02:24 ♪ Lume blu
-- 02:28 ♪ Nessuno ci ha visto
-- 02:32 ♪ Per la prima volta
-- 02:36 ♪ Duecento inverni e un’estate
-- 02:40 ♪ Se mi senti
-- 02:44 ♪ Più dell’oro
-- 02:47 ♪ Il mistero più grande (lei)
-- 02:52 ♪ Baci fantasma
-- 02:55 ♪ Sono il passato
-- 02:59 ♪ Indovina il mio nome
-- 03:01 ♪ Non stanotte
-- 03:06 ♪ Maschera di Venezia
-- 03:09 ♪ Il mate farsa
-- 03:12 ♪ Stretta a te
-- 03:15 ♪ Il canto delle sirene
-- 03:19 ♪ Moretta
-- 03:22 ♪ Notte di insonnia
-- 03:24 ♪ Chi sono io
-- 03:28 ♪ Benvenuto a casa mia
-- 03:32 ♪ Duecento inverni
-- 03:34 ♪ Perché mi hai baciato?
-- 03:37 ♪ Straniero
-- 03:40 ♪ Dell’amore parliamo dopo
-- 03:43 ♪ Notte di mistero
-- 03:48 ♪ Matevirus
-- 03:52 ♪ Tu sai amare
-- 03:55 ♪ Amare a duecento anni
-- 03:59 ♪ Sale e gelsomino
-- 04:02 ♪ Guardavo te
-- 04:06 ♪ Amore lunare
-- 04:09 ♪ Richiamo argentino
-- 04:12 ♪ Mongolfiera
-- 04:15 ♪ Dieci minuti
-- 04:18 ♪ Tra le Acque e il Silenzio
-- 04:22 ♪ Carezza di luce
-- 04:25 ♪ Maschera di Venezia
-- 04:29 ♪ Dita di ghiaccio
-- 04:32 ♪ Due metà
-- 04:35 ♪ Polvere d’oro
-- 04:39 ♪ La donna nelle ombre
-- 04:42 ♪ Sotto la cupola di vetro
-- 04:46 ♪ Cicatrice
-- 04:49 ♪ Maschera nera
-- 04:53 ♪ Promettilo
-- 04:57 ♪ Il mistero più grande
-- 05:01 ♪ Credo in te
-- 05:05 ♪ Nessuno ci ha visto
-- 05:10 ♪ Asso di coppe
-- 05:13 ♪ Tango in laguna
-- 05:17 ♪ Il labirinto dei tuoi baci
-- 05:21 ♪ Lume blu
-- 05:24 ♪ Balla con me
-- 05:28 ♪ Gondola senza gondoliere
-- 05:32 ♪ Il volo della principessa
-- 05:35 ♪ Ti ricordi?
-- 05:40 ♪ Baci fantasma
-- 05:43 ♪ Non stanotte
-- 05:48 ♪ Per la prima volta
-- 05:51 ♪ Il mistero più grande (lei)
-- 05:56 ♪ Moretta
-- 05:58 ♪ Il canto delle sirene
-- 06:02 ♪ Maschera di Venezia (versione di Alessio)
-- 06:05 ♪ Cuore puro
-- 06:08 ♪ I tuoi occhi
-- 06:11 ♪ Più veloce del vento
-- 06:14 ♪ Chi sono io
-- 06:18 ♪ Io, il sindaco
-- 06:21 ♪ Manoscritto d’acqua
-- 06:24 ♪ Matevirus
-- 06:28 ♪ Amare a duecento anni
-- 06:32 ♪ Le donne di fuoco
-- 06:35 ♪ Duecento anni
-- 06:39 ♪ Indovina il mio nome
-- 06:42 ♪ Richiamo argentino
-- 06:45 ♪ Duecento inverni e un’estate
-- 06:49 ♪ Straniero
-- 06:53 ♪ Notte di insonnia
-- 06:55 ♪ Duecento inverni
-- 06:58 ♪ Il mate farsa
-- 07:01 ♪ Sale e gelsomino
-- 07:04 ♪ Dell’amore parliamo dopo
-- 07:07 ♪ Sottomarino
-- 07:10 ♪ Polvere d’oro
-- 07:14 ♪ Dita di ghiaccio
-- 07:17 ♪ Benvenuto a casa mia
-- 07:20 ♪ Più dell’oro
-- 07:23 ♪ Tu sai amare
-- 07:26 ♪ Maschera di Venezia
-- 07:30 ♪ La donna nelle ombre
-- 07:34 ♪ Credo in te
-- 07:38 ♪ Cicatrice
-- 07:42 ♪ Guardavo te
-- 07:45 ♪ Dieci minuti
-- 07:48 ♪ Stretta a te
-- 07:52 ♪ Amore lunare
-- 07:54 ♪ Il labirinto dei tuoi baci
-- 07:58 ♪ Due metà
-- 08:01 ♪ Lume blu
-- 08:05 ♪ Tango in laguna
-- 08:08 ♪ Il volo della principessa
-- 08:12 ♪ Baci fantasma
-- 08:15 ♪ Promettilo
-- 08:19 ♪ Asso di coppe
-- 08:22 ♪ Il mistero più grande (lei)
-- 08:27 ♪ Maschera di Venezia
-- 08:30 ♪ Moretta
-- 08:33 ♪ Sono il passato
-- 08:36 ♪ Nessuno ci ha visto
-- 08:41 ♪ Cuore puro
-- 08:44 ♪ Il mistero più grande
-- 08:48 ♪ Io, il sindaco
-- 08:51 ♪ Il canto delle sirene
-- 08:55 ♪ Maschera di Venezia (versione di Alessio)
-- 08:58 ♪ I tuoi occhi
-- 09:01 ♪ Mongolfiera
-- 09:05 ♪ Carezza di luce
-- 09:08 ♪ Le donne di fuoco
-- 09:12 ♪ Non stanotte
-- 09:16 ♪ Manoscritto d’acqua
-- 09:19 ♪ Duecento anni
-- 09:23 ♪ Richiamo argentino
-- 09:26 ♪ Sotto la cupola di vetro
-- 09:29 ♪ Straniero
-- 09:33 ♪ Matevirus
-- 09:37 ♪ Perché mi hai baciato?
-- 09:40 ♪ Il mate farsa
-- 09:42 ♪ Ti ricordi?
-- 09:47 ♪ Tra le Acque e il Silenzio
-- 09:50 ♪ Se mi senti
-- 09:53 ♪ Più veloce del vento
-- 09:57 ♪ Dell’amore parliamo dopo
+- 00:00 ♪ Sotto la cupola di vetro
+- 00:03 ♪ Maschera nera
+- 00:07 ♪ Carezza di luce
+- 00:11 ♪ Ti ricordi?
+- 00:14 ♪ Stretta a te
+- 00:17 ♪ Tango in laguna
+- 00:21 ♪ A febbraio torneremo
+- 00:25 ♪ Dell’amore parliamo dopo
+- 00:28 ♪ Balla con me
+- 00:32 ♪ Notte di mistero
+- 00:37 ♪ Perché mi hai baciato?
+- 00:40 ♪ Duecento inverni
+- 00:42 ♪ Sale e gelsomino
+- 00:45 ♪ Più veloce del vento
+- 00:49 ♪ Richiamo argentino
+- 00:52 ♪ Più dell’oro
+- 00:55 ♪ Il mistero più grande
+- 00:59 ♪ Tu sai amare
+- 01:02 ♪ Non stanotte
+- 01:06 ♪ Cuore puro
+- 01:09 ♪ Gondola senza gondoliere
+- 01:13 ♪ Mongolfiera
+- 01:17 ♪ Amare a duecento anni
+- 01:20 ♪ Benvenuto a casa mia
+- 01:24 ♪ Maschera di Venezia
+- 01:28 ♪ Sono il passato
+- 01:31 ♪ Duecento anni
+- 01:36 ♪ Duecento inverni e un’estate
+- 01:40 ♪ Tra le Acque e il Silenzio
+- 01:43 ♪ Io, il sindaco
+- 01:46 ♪ Per la prima volta
+- 01:50 ♪ Moretta
+- 01:52 ♪ Cicatrice
+- 01:56 ♪ La donna nelle ombre
+- 01:59 ♪ Il canto delle sirene
+- 02:03 ♪ Il mate farsa
+- 02:07 ♪ Chi sono io
+- 02:10 ♪ Indovina il mio nome
+- 02:13 ♪ Guardavo te
+- 02:17 ♪ Dita di ghiaccio
+- 02:20 ♪ Promettilo
+- 02:23 ♪ Le donne di fuoco
+- 02:27 ♪ Nessuno ci ha visto
+- 02:32 ♪ Notte di insonnia
+- 02:34 ♪ Amore lunare
+- 02:37 ♪ Maschera di Venezia
+- 02:41 ♪ Carezza di luce
+- 02:44 ♪ Sottomarino
+- 02:47 ♪ Sotto la cupola di vetro
+- 02:51 ♪ Dieci minuti
+- 02:54 ♪ Se mi senti
+- 02:58 ♪ Baci fantasma
+- 03:02 ♪ Il labirinto dei tuoi baci
+- 03:06 ♪ Il mistero più grande (lei)
+- 03:10 ♪ Maschera nera
+- 03:14 ♪ Due metà
+- 03:17 ♪ Tango in laguna
+- 03:21 ♪ Notte di mistero
+- 03:26 ♪ Polvere d’oro
+- 03:29 ♪ Stretta a te
+- 03:32 ♪ Tu sai amare
+- 03:35 ♪ Balla con me
+- 03:39 ♪ Gondola senza gondoliere
+- 03:44 ♪ Sale e gelsomino
+- 03:47 ♪ Più dell’oro
+- 03:50 ♪ Duecento inverni
+- 03:53 ♪ Mongolfiera
+- 03:56 ♪ Il volo della principessa
+- 03:59 ♪ Più veloce del vento
+- 04:03 ♪ Maschera di Venezia
+- 04:06 ♪ Duecento inverni e un’estate
+- 04:11 ♪ Asso di coppe
+- 04:14 ♪ Perché mi hai baciato?
+- 04:17 ♪ Dell’amore parliamo dopo
+- 04:20 ♪ Il mistero più grande
+- 04:25 ♪ Maschera di Venezia (versione di Alessio)
+- 04:27 ♪ La donna nelle ombre
+- 04:31 ♪ Per la prima volta
+- 04:34 ♪ Cicatrice
+- 04:38 ♪ Benvenuto a casa mia
+- 04:41 ♪ Moretta
+- 04:44 ♪ Credo in te
+- 04:48 ♪ Duecento anni
+- 04:52 ♪ Ti ricordi?
+- 04:56 ♪ Chi sono io
+- 04:59 ♪ Io, il sindaco
+- 05:02 ♪ Il canto delle sirene
+- 05:07 ♪ Promettilo
+- 05:10 ♪ Guardavo te
+- 05:14 ♪ Amore lunare
+- 05:17 ♪ Lume blu
+- 05:20 ♪ Non stanotte
+- 05:24 ♪ Carezza di luce
+- 05:27 ♪ Dieci minuti
+- 05:31 ♪ Notte di insonnia
+- 05:33 ♪ Straniero
+- 05:37 ♪ Baci fantasma
+- 05:40 ♪ Indovina il mio nome
+- 05:43 ♪ Amare a duecento anni
+- 05:47 ♪ Nessuno ci ha visto
+- 05:52 ♪ Maschera di Venezia
+- 05:55 ♪ Dita di ghiaccio
+- 05:59 ♪ Notte di mistero
+- 06:04 ♪ Richiamo argentino
+- 06:06 ♪ Matevirus
+- 06:10 ♪ Il labirinto dei tuoi baci
+- 06:14 ♪ Cuore puro
+- 06:17 ♪ Alba sulla Serenissima
+- 06:21 ♪ I tuoi occhi
+- 06:24 ♪ Il mate farsa
+- 06:27 ♪ Balla con me
+- 06:31 ♪ Tu sai amare
+- 06:34 ♪ Più dell’oro
+- 06:37 ♪ Le donne di fuoco
+- 06:41 ♪ Sono il passato
+- 06:44 ♪ Asso di coppe
+- 06:47 ♪ Manoscritto d’acqua
+- 06:51 ♪ Stretta a te
+- 06:54 ♪ Duecento inverni e un’estate
+- 06:58 ♪ Il volo della principessa
+- 07:01 ♪ Duecento inverni
+- 07:04 ♪ Gondola senza gondoliere
+- 07:08 ♪ Tango in laguna
+- 07:12 ♪ Maschera di Venezia (versione di Alessio)
+- 07:15 ♪ Cicatrice
+- 07:18 ♪ Sale e gelsomino
+- 07:21 ♪ Il mistero più grande
+- 07:26 ♪ Ti ricordi?
+- 07:29 ♪ Più veloce del vento
+- 07:33 ♪ Sottomarino
+- 07:36 ♪ Il canto delle sirene
+- 07:40 ♪ Guardavo te
+- 07:44 ♪ Io, il sindaco
+- 07:47 ♪ Due metà
+- 07:50 ♪ Per la prima volta
+- 07:54 ♪ Se mi senti
+- 07:57 ♪ Credo in te
+- 08:01 ♪ Benvenuto a casa mia
+- 08:05 ♪ Amore lunare
+- 08:08 ♪ Sotto la cupola di vetro
+- 08:11 ♪ Tra le Acque e il Silenzio
+- 08:15 ♪ Carezza di luce
+- 08:18 ♪ Mongolfiera
+- 08:22 ♪ Duecento anni
+- 08:26 ♪ A febbraio torneremo
+- 08:29 ♪ Notte di insonnia
+- 08:32 ♪ Promettilo
+- 08:36 ♪ Dell’amore parliamo dopo
+- 08:38 ♪ Amare a duecento anni
+- 08:42 ♪ Matevirus
+- 08:46 ♪ Perché mi hai baciato?
+- 08:49 ♪ Polvere d’oro
+- 08:52 ♪ La donna nelle ombre
+- 08:56 ♪ Cuore puro
+- 08:58 ♪ Dieci minuti
+- 09:02 ♪ Il mate farsa
+- 09:05 ♪ Richiamo argentino
+- 09:07 ♪ I tuoi occhi
+- 09:10 ♪ Alba sulla Serenissima
+- 09:15 ♪ Nessuno ci ha visto
+- 09:19 ♪ Straniero
+- 09:22 ♪ Tu sai amare
+- 09:26 ♪ Il labirinto dei tuoi baci
+- 09:29 ♪ Più dell’oro
+- 09:32 ♪ Duecento inverni
+- 09:35 ♪ Manoscritto d’acqua
+- 09:38 ♪ Balla con me
+- 09:42 ♪ Sono il passato
+- 09:46 ♪ Le donne di fuoco
+- 09:49 ♪ Maschera nera
+- 09:53 ♪ Chi sono io
+- 09:56 ♪ Asso di coppe
 - 10:00 🎙 Capitolo 23: Il Messaggio e la Battaglia (replica)
 - 10:06 🎙 Capitolo 24: Cena e Confessioni Sotterranee (replica)
-- 10:12 ♪ Guardavo te
-- 10:15 🎙 Capitolo 25: La Caccia all’Argentino (replica)
-- 10:20 🎙 Capitolo 26: La Caduta della Maschera (replica)
-- 10:27 ♪ Chi sono io
-- 10:30 🎙 Capitolo 27: La Rivolta del Popolo (replica)
-- 10:35 🎙 Capitolo 28: La Rivolta e il Ritorno della Maschera (replica)
-- 10:40 ♪ Dita di ghiaccio
-- 10:44 🎙 Capitolo 29: Il Duello per la Maschera (replica)
-- 10:52 🎙 Capitolo 30: Lo Sparo dal Cielo (replica)
-- 10:59 ♪ Notte di insonnia
-- 11:02 🎙 Capitolo 31: Lacrime Color Miele (replica)
-- 11:08 ♪ Per la prima volta
-- 11:11 ♪ Maschera di Venezia
-- 11:15 ♪ La donna nelle ombre
-- 11:19 ♪ Maschera di Venezia
-- 11:22 ♪ Indovina il mio nome
-- 11:25 ♪ Tango in laguna
-- 11:29 ♪ Duecento inverni e un’estate
-- 11:33 ♪ Balla con me
-- 11:37 ♪ Credo in te
-- 11:42 ♪ Amore lunare
-- 11:44 ♪ Più dell’oro
-- 11:47 ♪ Manoscritto d’acqua
-- 11:51 ♪ Stretta a te
-- 11:54 ♪ Moretta
-- 11:56 ♪ Sale e gelsomino
-- 11:59 ♪ Due metà
-- 12:02 ♪ Amare a duecento anni
-- 12:06 ♪ Cicatrice
-- 12:10 ♪ Duecento anni
-- 12:14 ♪ Gondola senza gondoliere
-- 12:18 ♪ Maschera di Venezia (versione di Alessio)
-- 12:21 ♪ Sono il passato
-- 12:24 ♪ Sotto la cupola di vetro
-- 12:28 ♪ I tuoi occhi
-- 12:31 ♪ Perché mi hai baciato?
-- 12:34 ♪ Le donne di fuoco
-- 12:37 ♪ Più veloce del vento
-- 12:41 ♪ Richiamo argentino
-- 12:43 ♪ Il mistero più grande (lei)
-- 12:48 ♪ Io, il sindaco
-- 12:51 ♪ Cuore puro
-- 12:53 ♪ Il mate farsa
-- 12:56 ♪ Sottomarino
+- 10:12 ♪ Notte di mistero
+- 10:17 🎙 Capitolo 25: La Caccia all’Argentino (replica)
+- 10:22 🎙 Capitolo 26: La Caduta della Maschera (replica)
+- 10:28 ♪ Ti ricordi?
+- 10:32 🎙 Capitolo 27: La Rivolta del Popolo (replica)
+- 10:37 🎙 Capitolo 28: La Rivolta e il Ritorno della Maschera (replica)
+- 10:42 ♪ Sale e gelsomino
+- 10:45 🎙 Capitolo 29: Il Duello per la Maschera (replica)
+- 10:54 🎙 Capitolo 30: Lo Sparo dal Cielo (replica)
+- 11:01 ♪ Maschera di Venezia
+- 11:05 🎙 Capitolo 31: Lacrime Color Miele (replica)
+- 11:11 ♪ Per la prima volta
+- 11:14 ♪ Stretta a te
+- 11:17 ♪ Mongolfiera
+- 11:21 ♪ Maschera di Venezia
+- 11:24 ♪ Guardavo te
+- 11:28 ♪ Polvere d’oro
+- 11:31 ♪ Amare a duecento anni
+- 11:35 ♪ Il volo della principessa
+- 11:38 ♪ Amore lunare
+- 11:41 ♪ Matevirus
+- 11:45 ♪ Lume blu
+- 11:48 ♪ Maschera di Venezia (versione di Alessio)
+- 11:51 ♪ Indovina il mio nome
+- 11:54 ♪ Baci fantasma
+- 11:57 ♪ Notte di insonnia
+- 12:00 ♪ Perché mi hai baciato?
+- 12:03 ♪ Benvenuto a casa mia
+- 12:06 ♪ Duecento inverni e un’estate
+- 12:11 ♪ Carezza di luce
+- 12:14 ♪ Più dell’oro
+- 12:17 ♪ Più veloce del vento
+- 12:20 ♪ Tango in laguna
+- 12:24 ♪ Promettilo
+- 12:28 ♪ Credo in te
+- 12:32 ♪ Straniero
+- 12:35 ♪ Manoscritto d’acqua
+- 12:38 ♪ Due metà
+- 12:41 ♪ I tuoi occhi
+- 12:45 ♪ Alba sulla Serenissima
+- 12:48 ♪ Se mi senti
+- 12:52 ♪ Io, il sindaco
+- 12:55 ♪ Notte di mistero
 - 13:00 🎙 Il carnevale
-- 13:01 ♪ Il canto delle sirene
+- 13:01 ♪ Il mistero più grande
 - 13:05 🎙 L’incontro nella folla
-- 13:06 ♪ Carezza di luce
+- 13:07 ♪ Sottomarino
 - 13:10 🎙 La teoria delle acque · Il ballo
-- 13:11 ♪ Baci fantasma
+- 13:11 ♪ Dieci minuti
 - 13:14 🎙 Il segreto dei simboli
-- 13:16 ♪ Mongolfiera
-- 13:19 🎙 La Loggia e l’interrogatorio
-- 13:20 ♪ Ti ricordi?
-- 13:24 🎙 Il bacio nel caos
-- 13:26 ♪ Dita di ghiaccio
-- 13:29 ♪ Guardavo te
-- 13:33 ♪ Promettilo
-- 13:36 ♪ Non stanotte
-- 13:40 ♪ Per la prima volta
-- 13:44 ♪ Straniero
-- 13:48 ♪ Polvere d’oro
-- 13:51 ♪ Dell’amore parliamo dopo
-- 13:54 ♪ Chi sono io
-- 13:58 ♪ Duecento inverni
-- 14:00 ♪ Tu sai amare
-- 14:03 ♪ Lume blu
-- 14:07 ♪ Maschera di Venezia
-- 14:10 ♪ Nessuno ci ha visto
-- 14:15 ♪ Il labirinto dei tuoi baci
-- 14:19 ♪ Il volo della principessa
-- 14:22 ♪ Stretta a te
-- 14:25 ♪ Tra le Acque e il Silenzio
-- 14:29 ♪ Credo in te
-- 14:33 ♪ Dieci minuti
-- 14:36 ♪ Amare a duecento anni
-- 14:40 ♪ Benvenuto a casa mia
-- 14:43 ♪ Balla con me
-- 14:47 ♪ Matevirus
-- 14:51 ♪ Due metà
-- 14:54 ♪ Maschera di Venezia (versione di Alessio)
-- 14:57 ♪ Indovina il mio nome
-- 15:00 ♪ Amore lunare
-- 15:03 ♪ Notte di insonnia
-- 15:05 ♪ Più dell’oro
-- 15:08 ♪ Tango in laguna
-- 15:12 ♪ Notte di mistero
-- 15:17 ♪ Asso di coppe
-- 15:21 ♪ Se mi senti
-- 15:24 ♪ Duecento inverni e un’estate
-- 15:28 ♪ Perché mi hai baciato?
-- 15:31 ♪ Cicatrice
-- 15:35 ♪ Sotto la cupola di vetro
-- 15:38 ♪ Il mistero più grande (lei)
-- 15:43 ♪ Duecento anni
-- 15:47 ♪ Il mistero più grande
-- 15:52 ♪ Sale e gelsomino
-- 15:55 ♪ Manoscritto d’acqua
-- 15:58 ♪ Sottomarino
-- 16:01 ♪ Dita di ghiaccio
-- 16:05 ♪ Mongolfiera
-- 16:08 ♪ Le donne di fuoco
-- 16:12 ♪ Il mate farsa
-- 16:15 ♪ Più veloce del vento
-- 16:18 ♪ Guardavo te
-- 16:22 ♪ Carezza di luce
+- 13:16 ♪ Duecento inverni
+- 13:18 🎙 La Loggia e l’interrogatorio
+- 13:19 ♪ Dita di ghiaccio
+- 13:23 🎙 Il bacio nel caos
+- 13:25 ♪ Sotto la cupola di vetro
+- 13:28 ♪ Tu sai amare
+- 13:31 ♪ Asso di coppe
+- 13:35 ♪ Dell’amore parliamo dopo
+- 13:37 ♪ Duecento anni
+- 13:41 ♪ Balla con me
+- 13:46 ♪ Sale e gelsomino
+- 13:49 ♪ Mongolfiera
+- 13:52 ♪ Il labirinto dei tuoi baci
+- 13:56 ♪ Per la prima volta
+- 14:00 ♪ Sono il passato
+- 14:03 ♪ Guardavo te
+- 14:07 ♪ Amare a duecento anni
+- 14:11 ♪ Cuore puro
+- 14:13 ♪ Cicatrice
+- 14:17 ♪ Polvere d’oro
+- 14:20 ♪ Lume blu
+- 14:24 ♪ Stretta a te
+- 14:27 ♪ Il mistero più grande (lei)
+- 14:31 ♪ Tra le Acque e il Silenzio
+- 14:35 ♪ Gondola senza gondoliere
+- 14:39 ♪ Indovina il mio nome
+- 14:41 ♪ Maschera di Venezia (versione di Alessio)
+- 14:44 ♪ Matevirus
+- 14:48 ♪ Il canto delle sirene
+- 14:52 ♪ Non stanotte
+- 14:56 ♪ Più dell’oro
+- 15:00 ♪ Benvenuto a casa mia
+- 15:03 ♪ Richiamo argentino
+- 15:05 ♪ Le donne di fuoco
+- 15:09 ♪ Il volo della principessa
+- 15:12 ♪ Ti ricordi?
+- 15:16 ♪ Chi sono io
+- 15:20 ♪ Tango in laguna
+- 15:23 ♪ Il mate farsa
+- 15:26 ♪ Promettilo
+- 15:30 ♪ Duecento inverni e un’estate
+- 15:35 ♪ Maschera nera
+- 15:38 ♪ Credo in te
+- 15:42 ♪ Sottomarino
+- 15:46 ♪ Manoscritto d’acqua
+- 15:48 ♪ Amore lunare
+- 15:51 ♪ Straniero
+- 15:55 ♪ Dieci minuti
+- 15:58 ♪ Baci fantasma
+- 16:02 ♪ Carezza di luce
+- 16:05 ♪ Dell’amore parliamo dopo
+- 16:08 ♪ Tu sai amare
+- 16:11 ♪ Più veloce del vento
+- 16:14 ♪ Balla con me
+- 16:19 ♪ Asso di coppe
+- 16:22 ♪ Sale e gelsomino
 - 16:25 ♪ Maschera di Venezia
-- 16:29 ♪ Straniero
-- 16:32 ♪ Ti ricordi?
-- 16:36 ♪ Duecento inverni
-- 16:39 ♪ Per la prima volta
-- 16:42 ♪ Dell’amore parliamo dopo
-- 16:45 ♪ Io, il sindaco
-- 16:48 ♪ Maschera nera
-- 16:52 ♪ Non stanotte
-- 16:56 ♪ Maschera di Venezia
+- 16:29 ♪ A febbraio torneremo
+- 16:33 ♪ Perché mi hai baciato?
+- 16:35 ♪ Alba sulla Serenissima
+- 16:39 ♪ Duecento anni
+- 16:43 ♪ Il mistero più grande
+- 16:48 ♪ Io, il sindaco
+- 16:50 ♪ I tuoi occhi
+- 16:54 ♪ Moretta
+- 16:56 ♪ Polvere d’oro
 - 17:00 🎙 Oltre il Carnevale: le maschere di Venezia
-- 17:05 ♪ Moretta
-- 17:08 ♪ Il canto delle sirene
-- 17:12 ♪ Nessuno ci ha visto
-- 17:17 ♪ Dieci minuti
-- 17:20 ♪ Chi sono io
-- 17:23 ♪ Gondola senza gondoliere
-- 17:28 ♪ Il volo della principessa
-- 17:31 ♪ Richiamo argentino
-- 17:33 ♪ Notte di insonnia
-- 17:36 ♪ Più dell’oro
-- 17:39 ♪ Tu sai amare
-- 17:42 ♪ Matevirus
-- 17:46 ♪ Notte di mistero
-- 17:51 ♪ Tango in laguna
-- 17:55 ♪ La donna nelle ombre
-- 17:58 ♪ Baci fantasma
-- 18:02 ♪ Maschera di Venezia (versione di Alessio)
-- 18:05 ♪ Stretta a te
-- 18:08 ♪ A febbraio torneremo
-- 18:11 ♪ Cicatrice
-- 18:15 ♪ Duecento anni
-- 18:19 ♪ Perché mi hai baciato?
-- 18:22 ♪ Amare a duecento anni
-- 18:26 ♪ Cuore puro
-- 18:28 ♪ Credo in te
-- 18:32 ♪ Polvere d’oro
-- 18:36 ♪ Sotto la cupola di vetro
-- 18:40 ♪ Asso di coppe
-- 18:43 ♪ Benvenuto a casa mia
-- 18:46 ♪ Balla con me
-- 18:50 ♪ Il mistero più grande
-- 18:55 ♪ Mongolfiera
-- 18:58 ♪ Le donne di fuoco
-- 19:02 ♪ Ti ricordi?
-- 19:06 ♪ Il mistero più grande (lei)
-- 19:11 ♪ Due metà
-- 19:14 ♪ Carezza di luce
-- 19:17 ♪ Lume blu
-- 19:20 ♪ Per la prima volta
-- 19:24 ♪ Duecento inverni e un’estate
-- 19:28 ♪ Dell’amore parliamo dopo
-- 19:31 ♪ Più veloce del vento
-- 19:35 ♪ Sale e gelsomino
-- 19:38 ♪ Indovina il mio nome
-- 19:40 ♪ Il mate farsa
-- 19:43 ♪ Promettilo
-- 19:47 ♪ Duecento inverni
-- 19:49 ♪ Straniero
-- 19:53 ♪ Dieci minuti
-- 19:56 ♪ Guardavo te
-- 20:00 ♪ Manoscritto d’acqua
-- 20:03 ♪ Amore lunare
-- 20:06 ♪ Maschera nera
-- 20:09 ♪ Dita di ghiaccio
-- 20:13 ♪ Tra le Acque e il Silenzio
-- 20:16 ♪ Più dell’oro
-- 20:19 ♪ Io, il sindaco
-- 20:22 ♪ Non stanotte
-- 20:27 ♪ Gondola senza gondoliere
-- 20:31 ♪ La donna nelle ombre
-- 20:34 ♪ Tu sai amare
-- 20:37 ♪ Chi sono io
-- 20:41 ♪ Sono il passato
-- 20:44 ♪ I tuoi occhi
-- 20:47 ♪ Maschera di Venezia
-- 20:51 ♪ Notte di mistero
-- 20:56 ♪ Matevirus
+- 17:06 ♪ Maschera di Venezia
+- 17:09 ♪ La donna nelle ombre
+- 17:12 ♪ Notte di insonnia
+- 17:15 ♪ Maschera di Venezia (versione di Alessio)
+- 17:18 ♪ Nessuno ci ha visto
+- 17:22 ♪ Notte di mistero
+- 17:27 ♪ Non stanotte
+- 17:32 ♪ Sono il passato
+- 17:35 ♪ Il canto delle sirene
+- 17:39 ♪ Tra le Acque e il Silenzio
+- 17:42 ♪ Richiamo argentino
+- 17:45 ♪ Due metà
+- 17:49 ♪ Matevirus
+- 17:52 ♪ Il volo della principessa
+- 17:55 ♪ Il mate farsa
+- 17:58 ♪ Lume blu
+- 18:02 ♪ Benvenuto a casa mia
+- 18:05 ♪ Il mistero più grande (lei)
+- 18:09 ♪ Cicatrice
+- 18:13 ♪ Duecento inverni e un’estate
+- 18:17 ♪ Più dell’oro
+- 18:21 ♪ Gondola senza gondoliere
+- 18:25 ♪ Duecento inverni
+- 18:27 ♪ Dita di ghiaccio
+- 18:31 ♪ Amore lunare
+- 18:34 ♪ Stretta a te
+- 18:37 ♪ Sotto la cupola di vetro
+- 18:40 ♪ Sottomarino
+- 18:44 ♪ Tango in laguna
+- 18:48 ♪ Guardavo te
+- 18:51 ♪ Amare a duecento anni
+- 18:55 ♪ Balla con me
+- 18:59 ♪ Baci fantasma
+- 19:03 ♪ Le donne di fuoco
+- 19:07 ♪ Dell’amore parliamo dopo
+- 19:10 ♪ Maschera di Venezia
+- 19:14 ♪ Dieci minuti
+- 19:17 ♪ Mongolfiera
+- 19:20 ♪ Straniero
+- 19:24 ♪ Indovina il mio nome
+- 19:27 ♪ Ti ricordi?
+- 19:30 ♪ A febbraio torneremo
+- 19:34 ♪ Credo in te
+- 19:38 ♪ Perché mi hai baciato?
+- 19:41 ♪ Maschera di Venezia
+- 19:44 ♪ Duecento anni
+- 19:49 ♪ Nessuno ci ha visto
+- 19:53 ♪ Maschera nera
+- 19:57 ♪ Asso di coppe
+- 20:00 ♪ Per la prima volta
+- 20:04 ♪ Non stanotte
+- 20:08 ♪ Il mistero più grande
+- 20:12 ♪ Promettilo
+- 20:16 ♪ Il canto delle sirene
+- 20:20 ♪ Tu sai amare
+- 20:23 ♪ Carezza di luce
+- 20:26 ♪ Chi sono io
+- 20:30 ♪ Polvere d’oro
+- 20:33 ♪ Lume blu
+- 20:36 ♪ Matevirus
+- 20:41 ♪ Benvenuto a casa mia
+- 20:44 ♪ Alba sulla Serenissima
+- 20:48 ♪ Richiamo argentino
+- 20:50 ♪ Duecento inverni e un’estate
+- 20:55 ♪ Notte di mistero
 - 21:00 🎙 Capitolo 32: Il Prezzo del Potere
 - 21:04 🎙 Capitolo 33: Sott’Acqua
-- 21:10 ♪ Moretta
+- 21:10 ♪ Due metà
 - 21:13 🎙 Capitolo 34: Il Sottomarino
-- 21:17 🎙 Capitolo 35: La Rivolta dell’Acqua
-- 21:22 ♪ Perché mi hai baciato?
-- 21:24 🎙 Capitolo 36: La Venezia Sommersa
+- 21:18 🎙 Capitolo 35: La Rivolta dell’Acqua
+- 21:22 ♪ Stretta a te
+- 21:25 🎙 Capitolo 36: La Venezia Sommersa
 - 21:29 🎙 Capitolo 37: Un Incontro Inatteso
-- 21:35 ♪ Nessuno ci ha visto
-- 21:40 🎙 Capitolo 38: Il Principe di Venezia
+- 21:36 ♪ Cicatrice
+- 21:39 🎙 Capitolo 38: Il Principe di Venezia
 - 21:45 🎙 Capitolo 39: Tra l’Amore e il Destino
-- 21:50 ♪ Lume blu
-- 21:53 🎙 Capitolo 40: Il Diluvio
+- 21:49 ♪ Sale e gelsomino
+- 21:52 🎙 Capitolo 40: Il Diluvio
 - 21:57 🎙 Capitolo 41: Salto nel Vuoto
-- 22:05 ♪ Più veloce del vento
-- 22:08 🎙 Capitolo 42: Cinque Carte per Venezia
-- 22:11 ♪ Richiamo argentino
-- 22:14 ♪ Indovina il mio nome
-- 22:16 ♪ Sale e gelsomino
-- 22:19 ♪ Il mistero più grande (lei)
-- 22:24 ♪ Promettilo
-- 22:27 ♪ Per la prima volta
-- 22:31 ♪ Duecento inverni
-- 22:33 ♪ Sottomarino
-- 22:37 ♪ Benvenuto a casa mia
-- 22:40 ♪ Straniero
-- 22:43 ♪ Mongolfiera
-- 22:47 ♪ Se mi senti
-- 22:51 ♪ Due metà
-- 22:54 ♪ Notte di insonnia
-- 22:57 ♪ Tra le Acque e il Silenzio
-- 23:00 ♪ Gondola senza gondoliere
-- 23:04 ♪ Manoscritto d’acqua
-- 23:07 ♪ Più dell’oro
-- 23:10 ♪ Maschera nera
-- 23:14 ♪ Sotto la cupola di vetro
-- 23:17 ♪ Amore lunare
-- 23:20 ♪ Il canto delle sirene
-- 23:24 ♪ Maschera di Venezia
-- 23:28 ♪ Dita di ghiaccio
-- 23:32 ♪ Dell’amore parliamo dopo
-- 23:34 ♪ Sono il passato
-- 23:38 ♪ Credo in te
-- 23:42 ♪ Balla con me
-- 23:46 ♪ Io, il sindaco
-- 23:49 ♪ I tuoi occhi
-- 23:52 ♪ Il volo della principessa
-- 23:55 ♪ Il mistero più grande
+- 22:04 ♪ Più veloce del vento
+- 22:07 🎙 Capitolo 42: Cinque Carte per Venezia
+- 22:10 ♪ Sottomarino
+- 22:14 ♪ Gondola senza gondoliere
+- 22:18 ♪ Dieci minuti
+- 22:21 ♪ Dell’amore parliamo dopo
+- 22:24 ♪ Nessuno ci ha visto
+- 22:28 ♪ Notte di insonnia
+- 22:31 ♪ Indovina il mio nome
+- 22:34 ♪ Credo in te
+- 22:38 ♪ Tango in laguna
+- 22:42 ♪ Perché mi hai baciato?
+- 22:45 ♪ Il mistero più grande (lei)
+- 22:49 ♪ Promettilo
+- 22:53 ♪ Asso di coppe
+- 22:56 ♪ Duecento inverni
+- 22:59 ♪ Il mistero più grande
+- 23:03 ♪ Il labirinto dei tuoi baci
+- 23:07 ♪ Carezza di luce
+- 23:10 ♪ Duecento anni
+- 23:15 ♪ A febbraio torneremo
+- 23:18 ♪ Chi sono io
+- 23:21 ♪ Dita di ghiaccio
+- 23:25 ♪ Non stanotte
+- 23:29 ♪ Amore lunare
+- 23:32 ♪ Straniero
+- 23:35 ♪ Guardavo te
+- 23:39 ♪ Alba sulla Serenissima
+- 23:43 ♪ Sotto la cupola di vetro
+- 23:47 ♪ Se mi senti
+- 23:50 ♪ Cuore puro
+- 23:53 ♪ Le donne di fuoco
+- 23:56 ♪ Benvenuto a casa mia
 
 ## Venerdì
 
-- 00:00 ♪ Asso di coppe
-- 00:03 ♪ Notte di mistero
-- 00:08 ♪ Stretta a te
-- 00:11 ♪ Nessuno ci ha visto
-- 00:16 ♪ Amare a duecento anni
-- 00:19 ♪ Guardavo te
-- 00:24 ♪ Cuore puro
-- 00:26 ♪ Maschera di Venezia (versione di Alessio)
-- 00:29 ♪ La donna nelle ombre
-- 00:32 ♪ Ti ricordi?
-- 00:36 ♪ Carezza di luce
-- 00:39 ♪ Più veloce del vento
-- 00:43 ♪ Chi sono io
-- 00:46 ♪ Tu sai amare
+- 00:00 ♪ Maschera di Venezia
+- 00:04 ♪ Sono il passato
+- 00:07 ♪ Cicatrice
+- 00:11 ♪ Amare a duecento anni
+- 00:14 ♪ Manoscritto d’acqua
+- 00:17 ♪ Più dell’oro
+- 00:21 ♪ Per la prima volta
+- 00:24 ♪ Richiamo argentino
+- 00:27 ♪ Balla con me
+- 00:31 ♪ Il canto delle sirene
+- 00:35 ♪ Lume blu
+- 00:38 ♪ La donna nelle ombre
+- 00:42 ♪ Maschera di Venezia
+- 00:45 ♪ Maschera nera
 - 00:49 ♪ Moretta
-- 00:52 ♪ Non stanotte
-- 00:56 ♪ Dieci minuti
-- 00:59 ♪ Cicatrice
-- 01:03 ♪ Lume blu
-- 01:07 ♪ Per la prima volta
-- 01:10 ♪ Perché mi hai baciato?
-- 01:13 ♪ Sottomarino
-- 01:16 ♪ Maschera di Venezia
-- 01:20 ♪ Sale e gelsomino
-- 01:23 ♪ Duecento inverni
-- 01:26 ♪ Polvere d’oro
-- 01:29 ♪ Tango in laguna
-- 01:33 ♪ Mongolfiera
-- 01:37 ♪ A febbraio torneremo
-- 01:40 ♪ Notte di insonnia
-- 01:43 ♪ Il mistero più grande (lei)
-- 01:48 ♪ Sotto la cupola di vetro
-- 01:51 ♪ Indovina il mio nome
-- 01:54 ♪ Promettilo
-- 01:57 ♪ Maschera nera
-- 02:01 ♪ Il canto delle sirene
-- 02:05 ♪ Baci fantasma
-- 02:09 ♪ Due metà
-- 02:12 ♪ Credo in te
-- 02:16 ♪ Duecento inverni e un’estate
-- 02:20 ♪ Più dell’oro
-- 02:23 ♪ Gondola senza gondoliere
-- 02:28 ♪ Dita di ghiaccio
-- 02:31 ♪ Benvenuto a casa mia
-- 02:34 ♪ Sono il passato
-- 02:38 ♪ Notte di mistero
-- 02:43 ♪ Il labirinto dei tuoi baci
-- 02:46 ♪ Se mi senti
-- 02:50 ♪ Amore lunare
-- 02:53 ♪ Guardavo te
-- 02:56 ♪ Il mate farsa
-- 02:59 ♪ Asso di coppe
-- 03:03 ♪ I tuoi occhi
-- 03:06 ♪ La donna nelle ombre
-- 03:10 ♪ Stretta a te
-- 03:13 ♪ Straniero
-- 03:16 ♪ Richiamo argentino
-- 03:19 ♪ Dell’amore parliamo dopo
-- 03:22 ♪ Maschera di Venezia
-- 03:25 ♪ Il volo della principessa
-- 03:29 ♪ Tu sai amare
-- 03:32 ♪ Dieci minuti
-- 03:35 ♪ Il mistero più grande
-- 03:39 ♪ Cicatrice
-- 03:43 ♪ Perché mi hai baciato?
-- 03:45 ♪ Balla con me
-- 03:50 ♪ Duecento anni
-- 03:54 ♪ Moretta
-- 03:57 ♪ Duecento inverni
-- 04:00 ♪ Maschera di Venezia
-- 04:03 ♪ Amare a duecento anni
-- 04:07 ♪ Sottomarino
-- 04:11 ♪ Nessuno ci ha visto
-- 04:15 ♪ Tango in laguna
-- 04:19 ♪ Il mistero più grande (lei)
-- 04:24 ♪ A febbraio torneremo
-- 04:27 ♪ Chi sono io
-- 04:30 ♪ Io, il sindaco
-- 04:34 ♪ Lume blu
-- 04:37 ♪ Maschera nera
-- 04:41 ♪ Notte di insonnia
-- 04:43 ♪ Sale e gelsomino
-- 04:46 ♪ Mongolfiera
-- 04:50 ♪ Credo in te
-- 04:54 ♪ Più dell’oro
-- 04:57 ♪ Non stanotte
-- 05:01 ♪ Benvenuto a casa mia
-- 05:05 ♪ Ti ricordi?
-- 05:08 ♪ Per la prima volta
-- 05:12 ♪ Il canto delle sirene
-- 05:16 ♪ Sono il passato
-- 05:19 ♪ Gondola senza gondoliere
-- 05:23 ♪ Più veloce del vento
-- 05:27 ♪ Notte di mistero
-- 05:32 ♪ Promettilo
-- 05:35 ♪ I tuoi occhi
-- 05:39 ♪ Cuore puro
-- 05:41 ♪ Polvere d’oro
-- 05:45 ♪ Il labirinto dei tuoi baci
-- 05:49 ♪ Richiamo argentino
-- 05:51 ♪ Baci fantasma
-- 05:55 ♪ Se mi senti
-- 05:59 ♪ Carezza di luce
-- 06:02 ♪ Manoscritto d’acqua
-- 06:05 ♪ Amore lunare
-- 06:08 ♪ Il volo della principessa
-- 06:11 ♪ Matevirus
-- 06:15 ♪ Le donne di fuoco
-- 06:19 ♪ Il mistero più grande
-- 06:23 ♪ Duecento inverni e un’estate
-- 06:27 ♪ Balla con me
-- 06:32 ♪ Tu sai amare
-- 06:35 ♪ Cicatrice
-- 06:38 ♪ Dita di ghiaccio
-- 06:42 ♪ Duecento anni
-- 06:46 ♪ Stretta a te
-- 06:49 ♪ Il mate farsa
-- 06:52 ♪ Asso di coppe
-- 06:55 ♪ Maschera di Venezia (versione di Alessio)
-- 06:58 ♪ Il mistero più grande (lei)
-- 07:02 ♪ Due metà
-- 07:06 ♪ Dieci minuti
-- 07:09 ♪ A febbraio torneremo
-- 07:12 ♪ Lume blu
-- 07:16 ♪ Guardavo te
-- 07:19 ♪ Tra le Acque e il Silenzio
-- 07:23 ♪ Dell’amore parliamo dopo
-- 07:26 ♪ Mongolfiera
-- 07:29 ♪ Sottomarino
-- 07:33 ♪ Straniero
-- 07:36 ♪ Credo in te
-- 07:40 ♪ Perché mi hai baciato?
-- 07:43 ♪ Tango in laguna
-- 07:47 ♪ Io, il sindaco
-- 07:50 ♪ Indovina il mio nome
-- 07:53 ♪ Non stanotte
-- 07:57 ♪ Sale e gelsomino
-- 08:00 ♪ Duecento inverni
-- 08:03 ♪ Gondola senza gondoliere
-- 08:07 ♪ Più dell’oro
-- 08:10 ♪ Amare a duecento anni
-- 08:14 ♪ Cuore puro
-- 08:16 ♪ Promettilo
-- 08:20 ♪ Sono il passato
-- 08:23 ♪ Benvenuto a casa mia
-- 08:26 ♪ I tuoi occhi
-- 08:30 ♪ Richiamo argentino
-- 08:32 ♪ Più veloce del vento
-- 08:36 ♪ Manoscritto d’acqua
-- 08:39 ♪ Il volo della principessa
-- 08:42 ♪ Per la prima volta
-- 08:46 ♪ Notte di insonnia
-- 08:48 ♪ Amore lunare
-- 08:51 ♪ Il mistero più grande
-- 08:55 ♪ Le donne di fuoco
-- 08:59 ♪ Polvere d’oro
-- 09:02 ♪ Carezza di luce
+- 00:52 ♪ Gondola senza gondoliere
+- 00:56 ♪ Duecento inverni e un’estate
+- 01:00 ♪ Notte di mistero
+- 01:05 ♪ Notte di insonnia
+- 01:08 ♪ Nessuno ci ha visto
+- 01:12 ♪ Sottomarino
+- 01:16 ♪ Polvere d’oro
+- 01:19 ♪ Sale e gelsomino
+- 01:22 ♪ Tango in laguna
+- 01:26 ♪ Baci fantasma
+- 01:30 ♪ Stretta a te
+- 01:33 ♪ Ti ricordi?
+- 01:37 ♪ Il mistero più grande (lei)
+- 01:41 ♪ Dell’amore parliamo dopo
+- 01:44 ♪ Promettilo
+- 01:48 ♪ A febbraio torneremo
+- 01:51 ♪ Il volo della principessa
+- 01:54 ♪ Il labirinto dei tuoi baci
+- 01:58 ♪ Tra le Acque e il Silenzio
+- 02:02 ♪ Due metà
+- 02:05 ♪ Straniero
+- 02:09 ♪ Dieci minuti
+- 02:12 ♪ Carezza di luce
+- 02:15 ♪ Dita di ghiaccio
+- 02:18 ♪ Sotto la cupola di vetro
+- 02:22 ♪ Mongolfiera
+- 02:25 ♪ Tu sai amare
+- 02:29 ♪ Indovina il mio nome
+- 02:31 ♪ Il mistero più grande
+- 02:36 ♪ Sono il passato
+- 02:39 ♪ Duecento inverni
+- 02:42 ♪ Chi sono io
+- 02:45 ♪ Perché mi hai baciato?
+- 02:49 ♪ Maschera di Venezia
+- 02:52 ♪ Duecento anni
+- 02:56 ♪ Guardavo te
+- 03:00 ♪ Amore lunare
+- 03:03 ♪ Benvenuto a casa mia
+- 03:06 ♪ Il canto delle sirene
+- 03:10 ♪ Cicatrice
+- 03:14 ♪ Non stanotte
+- 03:18 ♪ La donna nelle ombre
+- 03:22 ♪ Maschera nera
+- 03:25 ♪ Credo in te
+- 03:29 ♪ Maschera di Venezia
+- 03:33 ♪ Amare a duecento anni
+- 03:37 ♪ Duecento inverni e un’estate
+- 03:41 ♪ Notte di mistero
+- 03:46 ♪ Polvere d’oro
+- 03:49 ♪ Asso di coppe
+- 03:53 ♪ Più dell’oro
+- 03:56 ♪ Notte di insonnia
+- 03:58 ♪ Sale e gelsomino
+- 04:01 ♪ Moretta
+- 04:04 ♪ Ti ricordi?
+- 04:08 ♪ Il mistero più grande (lei)
+- 04:12 ♪ I tuoi occhi
+- 04:16 ♪ Più veloce del vento
+- 04:19 ♪ Dell’amore parliamo dopo
+- 04:22 ♪ Le donne di fuoco
+- 04:26 ♪ A febbraio torneremo
+- 04:29 ♪ Se mi senti
+- 04:33 ♪ Promettilo
+- 04:37 ♪ Per la prima volta
+- 04:40 ♪ Nessuno ci ha visto
+- 04:45 ♪ Baci fantasma
+- 04:48 ♪ Due metà
+- 04:52 ♪ Stretta a te
+- 04:55 ♪ Dita di ghiaccio
+- 04:58 ♪ Dieci minuti
+- 05:01 ♪ Il labirinto dei tuoi baci
+- 05:05 ♪ Cuore puro
+- 05:08 ♪ Carezza di luce
+- 05:11 ♪ Gondola senza gondoliere
+- 05:15 ♪ Balla con me
+- 05:20 ♪ Sotto la cupola di vetro
+- 05:23 ♪ Chi sono io
+- 05:27 ♪ Tra le Acque e il Silenzio
+- 05:30 ♪ Sottomarino
+- 05:34 ♪ Straniero
+- 05:37 ♪ Il canto delle sirene
+- 05:42 ♪ Lume blu
+- 05:45 ♪ Duecento anni
+- 05:49 ♪ Guardavo te
+- 05:53 ♪ Tu sai amare
+- 05:56 ♪ Maschera nera
+- 05:59 ♪ La donna nelle ombre
+- 06:03 ♪ Io, il sindaco
+- 06:06 ♪ Amore lunare
+- 06:08 ♪ Manoscritto d’acqua
+- 06:11 ♪ Il mate farsa
+- 06:14 ♪ Indovina il mio nome
+- 06:17 ♪ Maschera di Venezia
+- 06:21 ♪ Sono il passato
+- 06:24 ♪ Maschera di Venezia (versione di Alessio)
+- 06:27 ♪ Cicatrice
+- 06:30 ♪ Matevirus
+- 06:34 ♪ Amare a duecento anni
+- 06:38 ♪ Asso di coppe
+- 06:41 ♪ Perché mi hai baciato?
+- 06:44 ♪ Alba sulla Serenissima
+- 06:48 ♪ I tuoi occhi
+- 06:51 ♪ Richiamo argentino
+- 06:54 ♪ Benvenuto a casa mia
+- 06:57 ♪ Mongolfiera
+- 07:01 ♪ Più dell’oro
+- 07:04 ♪ Più veloce del vento
+- 07:07 ♪ Duecento inverni e un’estate
+- 07:12 ♪ Promettilo
+- 07:15 ♪ Il volo della principessa
+- 07:18 ♪ Le donne di fuoco
+- 07:22 ♪ Il mistero più grande (lei)
+- 07:26 ♪ Notte di insonnia
+- 07:29 ♪ Dieci minuti
+- 07:32 ♪ Se mi senti
+- 07:36 ♪ Sale e gelsomino
+- 07:39 ♪ Il mistero più grande
+- 07:44 ♪ Per la prima volta
+- 07:47 ♪ Il labirinto dei tuoi baci
+- 07:51 ♪ Balla con me
+- 07:55 ♪ Cuore puro
+- 07:58 ♪ Carezza di luce
+- 08:01 ♪ Gondola senza gondoliere
+- 08:05 ♪ Sottomarino
+- 08:09 ♪ Baci fantasma
+- 08:12 ♪ Stretta a te
+- 08:15 ♪ Straniero
+- 08:19 ♪ Dita di ghiaccio
+- 08:22 ♪ Duecento anni
+- 08:26 ♪ Tu sai amare
+- 08:29 ♪ Dell’amore parliamo dopo
+- 08:32 ♪ Ti ricordi?
+- 08:36 ♪ Io, il sindaco
+- 08:39 ♪ A febbraio torneremo
+- 08:42 ♪ Lume blu
+- 08:46 ♪ La donna nelle ombre
+- 08:49 ♪ Credo in te
+- 08:53 ♪ Amore lunare
+- 08:56 ♪ Duecento inverni
+- 08:59 ♪ Il mate farsa
+- 09:02 ♪ Tango in laguna
 - 09:06 ♪ Sotto la cupola di vetro
-- 09:09 ♪ Baci fantasma
-- 09:13 ♪ Matevirus
-- 09:17 ♪ Chi sono io
-- 09:20 ♪ Maschera di Venezia
-- 09:25 ♪ Nessuno ci ha visto
-- 09:29 ♪ Duecento anni
-- 09:33 ♪ Maschera di Venezia (versione di Alessio)
-- 09:36 ♪ Il mistero più grande (lei)
-- 09:40 ♪ Duecento inverni e un’estate
-- 09:45 ♪ Se mi senti
-- 09:48 ♪ Maschera nera
-- 09:52 ♪ Maschera di Venezia
-- 09:55 ♪ Balla con me
+- 09:10 ♪ Due metà
+- 09:13 ♪ Perché mi hai baciato?
+- 09:16 ♪ Alba sulla Serenissima
+- 09:19 ♪ Maschera di Venezia (versione di Alessio)
+- 09:22 ♪ I tuoi occhi
+- 09:25 ♪ Indovina il mio nome
+- 09:28 ♪ Matevirus
+- 09:32 ♪ Manoscritto d’acqua
+- 09:35 ♪ Polvere d’oro
+- 09:38 ♪ Guardavo te
+- 09:42 ♪ Maschera di Venezia
+- 09:46 ♪ Tra le Acque e il Silenzio
+- 09:49 ♪ Sono il passato
+- 09:53 ♪ Cicatrice
+- 09:56 ♪ Promettilo
 - 10:00 🎙 Capitolo 32: Il Prezzo del Potere (replica)
 - 10:04 🎙 Capitolo 33: Sott’Acqua (replica)
-- 10:10 ♪ Due metà
+- 10:10 ♪ Benvenuto a casa mia
 - 10:13 🎙 Capitolo 34: Il Sottomarino (replica)
 - 10:18 🎙 Capitolo 35: La Rivolta dell’Acqua (replica)
-- 10:22 ♪ Il canto delle sirene
-- 10:26 🎙 Capitolo 36: La Venezia Sommersa (replica)
-- 10:31 🎙 Capitolo 37: Un Incontro Inatteso (replica)
-- 10:37 ♪ Straniero
-- 10:40 🎙 Capitolo 38: Il Principe di Venezia (replica)
-- 10:46 🎙 Capitolo 39: Tra l’Amore e il Destino (replica)
-- 10:50 ♪ Lume blu
-- 10:53 🎙 Capitolo 40: Il Diluvio (replica)
+- 10:22 ♪ Sale e gelsomino
+- 10:25 🎙 Capitolo 36: La Venezia Sommersa (replica)
+- 10:30 🎙 Capitolo 37: Un Incontro Inatteso (replica)
+- 10:36 ♪ Per la prima volta
+- 10:39 🎙 Capitolo 38: Il Principe di Venezia (replica)
+- 10:45 🎙 Capitolo 39: Tra l’Amore e il Destino (replica)
+- 10:49 ♪ Non stanotte
+- 10:54 🎙 Capitolo 40: Il Diluvio (replica)
 - 10:58 🎙 Capitolo 41: Salto nel Vuoto (replica)
 - 11:05 ♪ Richiamo argentino
 - 11:08 🎙 Capitolo 42: Cinque Carte per Venezia (replica)
-- 11:11 ♪ Tu sai amare
-- 11:14 ♪ Stretta a te
-- 11:17 ♪ Notte di insonnia
-- 11:20 ♪ Promettilo
-- 11:23 ♪ Dell’amore parliamo dopo
-- 11:26 ♪ Il volo della principessa
-- 11:29 ♪ Cuore puro
-- 11:32 ♪ Più veloce del vento
-- 11:35 ♪ Amore lunare
-- 11:38 ♪ I tuoi occhi
-- 11:41 ♪ Il mate farsa
-- 11:44 ♪ Io, il sindaco
-- 11:47 ♪ La donna nelle ombre
-- 11:50 ♪ Amare a duecento anni
-- 11:54 ♪ Manoscritto d’acqua
-- 11:57 ♪ Sottomarino
-- 12:01 ♪ Gondola senza gondoliere
-- 12:05 ♪ Duecento anni
-- 12:09 ♪ Più dell’oro
-- 12:12 ♪ Asso di coppe
-- 12:15 ♪ A febbraio torneremo
-- 12:19 ♪ Maschera di Venezia (versione di Alessio)
-- 12:21 ♪ Il labirinto dei tuoi baci
-- 12:25 ♪ Perché mi hai baciato?
-- 12:28 ♪ Carezza di luce
-- 12:31 ♪ Mongolfiera
-- 12:35 ♪ Duecento inverni e un’estate
-- 12:40 ♪ Matevirus
-- 12:44 ♪ Tra le Acque e il Silenzio
-- 12:47 ♪ Maschera nera
+- 11:11 ♪ Più dell’oro
+- 11:14 ♪ Asso di coppe
+- 11:17 ♪ La donna nelle ombre
+- 11:21 ♪ Duecento inverni e un’estate
+- 11:25 ♪ Maschera di Venezia
+- 11:29 ♪ Stretta a te
+- 11:32 ♪ Ti ricordi?
+- 11:36 ♪ Chi sono io
+- 11:39 ♪ Balla con me
+- 11:44 ♪ Amore lunare
+- 11:46 ♪ Il volo della principessa
+- 11:49 ♪ Se mi senti
+- 11:53 ♪ Gondola senza gondoliere
+- 11:57 ♪ Duecento inverni
+- 12:00 ♪ Amare a duecento anni
+- 12:04 ♪ Straniero
+- 12:07 ♪ Le donne di fuoco
+- 12:11 ♪ Duecento anni
+- 12:15 ♪ Matevirus
+- 12:19 ♪ Alba sulla Serenissima
+- 12:23 ♪ Cicatrice
+- 12:26 ♪ Il mistero più grande
+- 12:31 ♪ Baci fantasma
+- 12:34 ♪ Sotto la cupola di vetro
+- 12:38 ♪ Maschera di Venezia (versione di Alessio)
+- 12:41 ♪ Più veloce del vento
+- 12:44 ♪ Cuore puro
+- 12:47 ♪ Tra le Acque e il Silenzio
 - 12:50 ♪ Notte di mistero
-- 12:55 ♪ Non stanotte
+- 12:55 ♪ Nessuno ci ha visto
 - 13:00 🎙 Il carnevale
-- 13:01 ♪ Cicatrice
+- 13:01 ♪ Manoscritto d’acqua
 - 13:04 🎙 L’incontro nella folla
-- 13:06 ♪ Guardavo te
-- 13:09 🎙 La teoria delle acque · Il ballo
-- 13:11 ♪ Credo in te
-- 13:15 🎙 Il segreto dei simboli
-- 13:16 ♪ Polvere d’oro
-- 13:19 🎙 La Loggia e l’interrogatorio
-- 13:20 ♪ Il mistero più grande
-- 13:25 🎙 Il bacio nel caos
-- 13:26 ♪ Il mistero più grande (lei)
-- 13:31 ♪ Lume blu
-- 13:34 ♪ Indovina il mio nome
-- 13:37 ♪ Baci fantasma
-- 13:40 ♪ Dieci minuti
-- 13:43 ♪ Sotto la cupola di vetro
-- 13:48 ♪ Sale e gelsomino
-- 13:51 ♪ Promettilo
+- 13:05 ♪ Due metà
+- 13:08 🎙 La teoria delle acque · Il ballo
+- 13:09 ♪ Dita di ghiaccio
+- 13:13 🎙 Il segreto dei simboli
+- 13:14 ♪ Credo in te
+- 13:18 🎙 La Loggia e l’interrogatorio
+- 13:19 ♪ Sottomarino
+- 13:22 🎙 Il bacio nel caos
+- 13:24 ♪ Mongolfiera
+- 13:28 ♪ Sale e gelsomino
+- 13:31 ♪ Tango in laguna
+- 13:35 ♪ Perché mi hai baciato?
+- 13:37 ♪ Promettilo
+- 13:41 ♪ Io, il sindaco
+- 13:44 ♪ Dieci minuti
+- 13:47 ♪ Per la prima volta
+- 13:51 ♪ Il mate farsa
 - 13:54 ♪ Dell’amore parliamo dopo
-- 13:57 ♪ Le donne di fuoco
-- 14:01 ♪ Straniero
-- 14:04 ♪ Dita di ghiaccio
-- 14:07 ♪ Due metà
-- 14:10 ♪ Balla con me
-- 14:15 ♪ Il volo della principessa
-- 14:18 ♪ Amore lunare
-- 14:21 ♪ Benvenuto a casa mia
-- 14:24 ♪ Se mi senti
-- 14:28 ♪ Tu sai amare
-- 14:31 ♪ Per la prima volta
-- 14:34 ♪ Gondola senza gondoliere
-- 14:38 ♪ Sono il passato
-- 14:42 ♪ Tango in laguna
-- 14:45 ♪ Ti ricordi?
-- 14:49 ♪ Maschera di Venezia (versione di Alessio)
-- 14:52 ♪ Asso di coppe
-- 14:55 ♪ Cuore puro
-- 14:58 ♪ Più dell’oro
-- 15:01 ♪ Perché mi hai baciato?
-- 15:04 ♪ Stretta a te
-- 15:07 ♪ Chi sono io
-- 15:11 ♪ Il labirinto dei tuoi baci
-- 15:14 ♪ La donna nelle ombre
-- 15:18 ♪ A febbraio torneremo
-- 15:21 ♪ Mongolfiera
-- 15:25 ♪ Carezza di luce
-- 15:28 ♪ Tra le Acque e il Silenzio
-- 15:32 ♪ Matevirus
-- 15:36 ♪ Maschera di Venezia
-- 15:39 ♪ Guardavo te
-- 15:43 ♪ Duecento inverni e un’estate
-- 15:47 ♪ Amare a duecento anni
-- 15:52 ♪ Il mate farsa
-- 15:54 ♪ Duecento anni
-- 15:58 ♪ Cicatrice
-- 16:02 ♪ Credo in te
-- 16:06 ♪ Nessuno ci ha visto
-- 16:11 ♪ Il mistero più grande
-- 16:15 ♪ Duecento inverni
-- 16:18 ♪ Dieci minuti
-- 16:21 ♪ Il mistero più grande (lei)
+- 13:56 ♪ Guardavo te
+- 14:00 ♪ Notte di insonnia
+- 14:03 ♪ Benvenuto a casa mia
+- 14:06 ♪ Indovina il mio nome
+- 14:09 ♪ Più dell’oro
+- 14:12 ♪ Lume blu
+- 14:15 ♪ Stretta a te
+- 14:18 ♪ Asso di coppe
+- 14:22 ♪ Balla con me
+- 14:26 ♪ Chi sono io
+- 14:29 ♪ Duecento inverni e un’estate
+- 14:34 ♪ Duecento inverni
+- 14:37 ♪ Gondola senza gondoliere
+- 14:41 ♪ Sono il passato
+- 14:44 ♪ Il mistero più grande (lei)
+- 14:49 ♪ Straniero
+- 14:52 ♪ Richiamo argentino
+- 14:55 ♪ A febbraio torneremo
+- 14:58 ♪ Duecento anni
+- 15:02 ♪ Carezza di luce
+- 15:06 ♪ Cicatrice
+- 15:09 ♪ Non stanotte
+- 15:13 ♪ Matevirus
+- 15:17 ♪ Il volo della principessa
+- 15:20 ♪ Sotto la cupola di vetro
+- 15:24 ♪ Ti ricordi?
+- 15:28 ♪ Amore lunare
+- 15:31 ♪ Maschera di Venezia (versione di Alessio)
+- 15:34 ♪ Amare a duecento anni
+- 15:38 ♪ Il mistero più grande
+- 15:42 ♪ Dita di ghiaccio
+- 15:45 ♪ Due metà
+- 15:48 ♪ Il labirinto dei tuoi baci
+- 15:52 ♪ Polvere d’oro
+- 15:55 ♪ Sottomarino
+- 15:59 ♪ Manoscritto d’acqua
+- 16:02 ♪ Più veloce del vento
+- 16:05 ♪ Credo in te
+- 16:10 ♪ I tuoi occhi
+- 16:13 ♪ Perché mi hai baciato?
+- 16:16 ♪ Tra le Acque e il Silenzio
+- 16:19 ♪ Tu sai amare
+- 16:22 ♪ Tango in laguna
 - 16:26 ♪ Sale e gelsomino
-- 16:29 ♪ Indovina il mio nome
-- 16:31 ♪ Richiamo argentino
-- 16:34 ♪ Dita di ghiaccio
-- 16:37 ♪ Dell’amore parliamo dopo
-- 16:40 ♪ Baci fantasma
-- 16:44 ♪ Le donne di fuoco
-- 16:48 ♪ Maschera nera
-- 16:51 ♪ Non stanotte
-- 16:55 ♪ Balla con me
+- 16:29 ♪ Promettilo
+- 16:33 ♪ Le donne di fuoco
+- 16:36 ♪ Se mi senti
+- 16:40 ♪ Benvenuto a casa mia
+- 16:43 ♪ Dell’amore parliamo dopo
+- 16:46 ♪ Io, il sindaco
+- 16:49 ♪ Cuore puro
+- 16:51 ♪ Alba sulla Serenissima
+- 16:55 ♪ Nessuno ci ha visto
 - 17:00 🎙 Venezia non è nata sull'acqua
-- 17:12 ♪ Notte di insonnia
-- 17:14 ♪ Moretta
-- 17:17 ♪ Benvenuto a casa mia
-- 17:20 ♪ Sottomarino
-- 17:23 ♪ Maschera di Venezia (versione di Alessio)
-- 17:26 ♪ Se mi senti
-- 17:30 ♪ Notte di mistero
-- 17:35 ♪ Manoscritto d’acqua
-- 17:38 ♪ Il canto delle sirene
-- 17:42 ♪ Maschera di Venezia
-- 17:46 ♪ Tu sai amare
-- 17:49 ♪ Il volo della principessa
-- 17:52 ♪ La donna nelle ombre
-- 17:55 ♪ Cuore puro
-- 17:58 ♪ Asso di coppe
-- 18:01 ♪ Il labirinto dei tuoi baci
-- 18:05 ♪ Per la prima volta
-- 18:09 ♪ Due metà
-- 18:12 ♪ Lume blu
-- 18:15 ♪ Gondola senza gondoliere
-- 18:19 ♪ Straniero
-- 18:23 ♪ Più dell’oro
-- 18:26 ♪ Più veloce del vento
-- 18:29 ♪ Duecento inverni e un’estate
-- 18:34 ♪ Sotto la cupola di vetro
-- 18:37 ♪ Polvere d’oro
-- 18:41 ♪ Tango in laguna
-- 18:45 ♪ Nessuno ci ha visto
-- 18:49 ♪ Guardavo te
-- 18:53 ♪ Amore lunare
-- 18:56 ♪ Cicatrice
-- 18:59 ♪ Perché mi hai baciato?
-- 19:02 ♪ Tra le Acque e il Silenzio
-- 19:06 ♪ Duecento inverni
-- 19:08 ♪ Dita di ghiaccio
-- 19:12 ♪ Stretta a te
-- 19:15 ♪ Dell’amore parliamo dopo
-- 19:18 ♪ Il mistero più grande (lei)
-- 19:22 ♪ Baci fantasma
-- 19:26 ♪ Ti ricordi?
-- 19:30 ♪ Indovina il mio nome
-- 19:32 ♪ Dieci minuti
-- 19:36 ♪ Il mate farsa
-- 19:39 ♪ Carezza di luce
-- 19:42 ♪ Promettilo
-- 19:46 ♪ Maschera di Venezia
-- 19:49 ♪ Matevirus
-- 19:53 ♪ Credo in te
-- 19:57 ♪ Balla con me
-- 20:01 ♪ Il mistero più grande
-- 20:06 ♪ Le donne di fuoco
-- 20:10 ♪ Non stanotte
-- 20:14 ♪ Io, il sindaco
-- 20:17 ♪ Maschera nera
-- 20:20 ♪ Benvenuto a casa mia
-- 20:24 ♪ Notte di insonnia
-- 20:26 ♪ Amare a duecento anni
-- 20:30 ♪ Sale e gelsomino
-- 20:33 ♪ Notte di mistero
-- 20:38 ♪ Moretta
-- 20:41 ♪ Maschera di Venezia
-- 20:44 ♪ Il labirinto dei tuoi baci
-- 20:48 ♪ Il canto delle sirene
-- 20:52 ♪ Sottomarino
-- 20:55 ♪ Duecento anni
+- 17:12 ♪ Notte di mistero
+- 17:17 ♪ La donna nelle ombre
+- 17:20 ♪ Il canto delle sirene
+- 17:24 ♪ Moretta
+- 17:27 ♪ Maschera di Venezia
+- 17:30 ♪ Maschera nera
+- 17:34 ♪ Notte di insonnia
+- 17:36 ♪ Duecento inverni
+- 17:39 ♪ Il mate farsa
+- 17:42 ♪ Richiamo argentino
+- 17:45 ♪ Non stanotte
+- 17:49 ♪ Maschera di Venezia
+- 17:53 ♪ Duecento anni
+- 17:57 ♪ Matevirus
+- 18:01 ♪ Balla con me
+- 18:05 ♪ Cicatrice
+- 18:09 ♪ Sotto la cupola di vetro
+- 18:13 ♪ Baci fantasma
+- 18:16 ♪ Indovina il mio nome
+- 18:19 ♪ Maschera di Venezia (versione di Alessio)
+- 18:22 ♪ Gondola senza gondoliere
+- 18:26 ♪ Asso di coppe
+- 18:29 ♪ Due metà
+- 18:32 ♪ Stretta a te
+- 18:36 ♪ Polvere d’oro
+- 18:39 ♪ Mongolfiera
+- 18:42 ♪ Per la prima volta
+- 18:46 ♪ Carezza di luce
+- 18:49 ♪ Il mistero più grande
+- 18:54 ♪ Lume blu
+- 18:57 ♪ Il labirinto dei tuoi baci
+- 19:01 ♪ Promettilo
+- 19:04 ♪ A febbraio torneremo
+- 19:08 ♪ Sottomarino
+- 19:11 ♪ Perché mi hai baciato?
+- 19:14 ♪ Le donne di fuoco
+- 19:18 ♪ Più dell’oro
+- 19:21 ♪ Dita di ghiaccio
+- 19:24 ♪ Dieci minuti
+- 19:28 ♪ Ti ricordi?
+- 19:31 ♪ Duecento inverni e un’estate
+- 19:36 ♪ Benvenuto a casa mia
+- 19:39 ♪ Guardavo te
+- 19:43 ♪ Amore lunare
+- 19:46 ♪ Il mistero più grande (lei)
+- 19:50 ♪ Il canto delle sirene
+- 19:54 ♪ Straniero
+- 19:57 ♪ Manoscritto d’acqua
+- 20:01 ♪ Nessuno ci ha visto
+- 20:05 ♪ Cuore puro
+- 20:08 ♪ Sale e gelsomino
+- 20:11 ♪ Notte di mistero
+- 20:16 ♪ Il mate farsa
+- 20:19 ♪ Tu sai amare
+- 20:22 ♪ Più veloce del vento
+- 20:25 ♪ Dell’amore parliamo dopo
+- 20:28 ♪ Richiamo argentino
+- 20:31 ♪ Il volo della principessa
+- 20:34 ♪ Balla con me
+- 20:38 ♪ Tango in laguna
+- 20:42 ♪ Moretta
+- 20:45 ♪ Io, il sindaco
+- 20:48 ♪ Alba sulla Serenissima
+- 20:51 ♪ Non stanotte
+- 20:56 ♪ Matevirus
 - 21:00 🎙 Capitolo 43: Il Sussurro dell’Acqua
 - 21:04 🎙 Capitolo 44: L’Isola tra la Luce e l’Acqua
-- 21:10 ♪ Più dell’oro
+- 21:10 ♪ Baci fantasma
 - 21:13 🎙 Capitolo 45: Il Due di Spade sul Ponte dei Sospiri
 - 21:18 🎙 Capitolo 46: L’Asso di Bastoni
-- 21:21 🎙 Capitolo 47: In Diretta
-- 21:26 ♪ Polvere d’oro
-- 21:29 🎙 Capitolo 48: Le Maschere della Quarantena
-- 21:34 🎙 Capitolo 49: Pizza, Maschere e un Campanile
-- 21:41 ♪ Richiamo argentino
-- 21:43 🎙 Capitolo 50: La Scelta
-- 21:48 🎙 Capitolo 51: Luci sull’Arsenale
-- 21:55 ♪ Più veloce del vento
-- 21:58 🎙 Capitolo 52: L’Asso di Coppe
-- 22:06 ♪ Dita di ghiaccio
-- 22:09 ♪ A febbraio torneremo
-- 22:13 ♪ Duecento inverni e un’estate
-- 22:17 ♪ Indovina il mio nome
-- 22:20 ♪ Per la prima volta
-- 22:23 ♪ Amore lunare
-- 22:26 ♪ Sotto la cupola di vetro
-- 22:30 ♪ La donna nelle ombre
-- 22:33 ♪ Due metà
-- 22:37 ♪ Lume blu
-- 22:40 ♪ Duecento inverni
-- 22:42 ♪ Credo in te
-- 22:47 ♪ Nessuno ci ha visto
-- 22:52 ♪ Tu sai amare
-- 22:55 ♪ Se mi senti
-- 22:58 ♪ Il mistero più grande
-- 23:03 ♪ Dieci minuti
-- 23:06 ♪ Guardavo te
-- 23:10 ♪ Stretta a te
-- 23:13 ♪ Gondola senza gondoliere
-- 23:17 ♪ Maschera di Venezia
-- 23:21 ♪ Asso di coppe
-- 23:24 ♪ Il mate farsa
-- 23:27 ♪ Non stanotte
-- 23:31 ♪ Maschera di Venezia
-- 23:35 ♪ Notte di mistero
-- 23:40 ♪ Dell’amore parliamo dopo
-- 23:43 ♪ Balla con me
-- 23:47 ♪ Sono il passato
-- 23:50 ♪ Tra le Acque e il Silenzio
-- 23:54 ♪ Io, il sindaco
-- 23:57 ♪ Sale e gelsomino
+- 21:22 🎙 Capitolo 47: In Diretta
+- 21:27 ♪ Stretta a te
+- 21:30 🎙 Capitolo 48: Le Maschere della Quarantena
+- 21:35 🎙 Capitolo 49: Pizza, Maschere e un Campanile
+- 21:41 ♪ La donna nelle ombre
+- 21:44 🎙 Capitolo 50: La Scelta
+- 21:49 🎙 Capitolo 51: Luci sull’Arsenale
+- 21:56 ♪ Maschera nera
+- 21:59 🎙 Capitolo 52: L’Asso di Coppe
+- 22:07 ♪ Maschera di Venezia
+- 22:11 ♪ Duecento inverni e un’estate
+- 22:15 ♪ Indovina il mio nome
+- 22:18 ♪ Mongolfiera
+- 22:21 ♪ A febbraio torneremo
+- 22:25 ♪ Sottomarino
+- 22:29 ♪ Notte di insonnia
+- 22:31 ♪ Amare a duecento anni
+- 22:35 ♪ Benvenuto a casa mia
+- 22:38 ♪ Sotto la cupola di vetro
+- 22:42 ♪ Dita di ghiaccio
+- 22:45 ♪ Il labirinto dei tuoi baci
+- 22:49 ♪ Il mate farsa
+- 22:52 ♪ Credo in te
+- 22:56 ♪ Nessuno ci ha visto
+- 23:01 ♪ Dieci minuti
+- 23:04 ♪ Il mistero più grande
+- 23:08 ♪ Polvere d’oro
+- 23:12 ♪ Tra le Acque e il Silenzio
+- 23:15 ♪ Il mistero più grande (lei)
+- 23:20 ♪ Dell’amore parliamo dopo
+- 23:23 ♪ Straniero
+- 23:26 ♪ Cuore puro
+- 23:29 ♪ Tu sai amare
+- 23:32 ♪ Manoscritto d’acqua
+- 23:35 ♪ Asso di coppe
+- 23:38 ♪ Più dell’oro
+- 23:41 ♪ Il canto delle sirene
+- 23:45 ♪ I tuoi occhi
+- 23:48 ♪ Se mi senti
+- 23:52 ♪ Non stanotte
+- 23:56 ♪ Promettilo
 
 ## Sabato
 
-- 00:00 ♪ Il canto delle sirene
-- 00:04 ♪ Il labirinto dei tuoi baci
-- 00:07 ♪ Polvere d’oro
-- 00:11 ♪ Richiamo argentino
-- 00:13 ♪ Perché mi hai baciato?
-- 00:16 ♪ Il volo della principessa
-- 00:20 ♪ Amare a duecento anni
-- 00:24 ♪ Più dell’oro
-- 00:27 ♪ Promettilo
-- 00:30 ♪ Cicatrice
-- 00:34 ♪ Moretta
-- 00:36 ♪ Chi sono io
-- 00:40 ♪ Straniero
-- 00:43 ♪ A febbraio torneremo
-- 00:47 ♪ Notte di insonnia
-- 00:49 ♪ Indovina il mio nome
-- 00:52 ♪ Più veloce del vento
-- 00:55 ♪ Dita di ghiaccio
-- 00:59 ♪ Matevirus
-- 01:03 ♪ Il mistero più grande (lei)
-- 01:07 ♪ Amore lunare
-- 01:10 ♪ Duecento inverni
-- 01:13 ♪ Due metà
-- 01:16 ♪ Duecento anni
-- 01:20 ♪ Maschera nera
-- 01:24 ♪ Lume blu
-- 01:27 ♪ Benvenuto a casa mia
-- 01:30 ♪ Per la prima volta
-- 01:34 ♪ Sottomarino
-- 01:37 ♪ Baci fantasma
-- 01:41 ♪ Carezza di luce
-- 01:44 ♪ Nessuno ci ha visto
-- 01:49 ♪ Duecento inverni e un’estate
-- 01:54 ♪ Ti ricordi?
-- 01:57 ♪ Stretta a te
-- 02:00 ♪ Il mistero più grande
-- 02:05 ♪ Credo in te
-- 02:09 ♪ Il mate farsa
-- 02:12 ♪ Maschera di Venezia
-- 02:16 ♪ Balla con me
-- 02:20 ♪ Dell’amore parliamo dopo
-- 02:23 ♪ Tango in laguna
-- 02:27 ♪ Notte di mistero
-- 02:32 ♪ Sotto la cupola di vetro
-- 02:35 ♪ Dieci minuti
-- 02:39 ♪ Non stanotte
-- 02:43 ♪ Sale e gelsomino
-- 02:46 ♪ Asso di coppe
-- 02:49 ♪ Tra le Acque e il Silenzio
-- 02:53 ♪ Il canto delle sirene
-- 02:57 ♪ La donna nelle ombre
-- 03:00 ♪ Maschera di Venezia
-- 03:04 ♪ Tu sai amare
-- 03:07 ♪ Più dell’oro
-- 03:11 ♪ Il labirinto dei tuoi baci
-- 03:14 ♪ Cicatrice
-- 03:18 ♪ Notte di insonnia
-- 03:20 ♪ Sono il passato
-- 03:24 ♪ Se mi senti
-- 03:27 ♪ Guardavo te
-- 03:31 ♪ Promettilo
-- 03:34 ♪ A febbraio torneremo
-- 03:38 ♪ Cuore puro
-- 03:41 ♪ Straniero
-- 03:44 ♪ Gondola senza gondoliere
-- 03:48 ♪ Polvere d’oro
-- 03:52 ♪ Duecento inverni
-- 03:54 ♪ Perché mi hai baciato?
-- 03:57 ♪ Amore lunare
-- 04:00 ♪ Il mistero più grande (lei)
-- 04:04 ♪ Maschera nera
-- 04:08 ♪ Mongolfiera
-- 04:12 ♪ Duecento anni
-- 04:16 ♪ Nessuno ci ha visto
-- 04:20 ♪ Manoscritto d’acqua
-- 04:23 ♪ Benvenuto a casa mia
-- 04:27 ♪ Il volo della principessa
-- 04:30 ♪ Più veloce del vento
-- 04:33 ♪ Per la prima volta
-- 04:37 ♪ Credo in te
-- 04:41 ♪ Baci fantasma
-- 04:45 ♪ Indovina il mio nome
-- 04:47 ♪ Moretta
-- 04:50 ♪ Dell’amore parliamo dopo
-- 04:53 ♪ Il mistero più grande
-- 04:57 ♪ Dita di ghiaccio
-- 05:01 ♪ Tango in laguna
-- 05:05 ♪ Sottomarino
-- 05:08 ♪ Amare a duecento anni
-- 05:12 ♪ Sotto la cupola di vetro
-- 05:16 ♪ Le donne di fuoco
-- 05:19 ♪ Non stanotte
-- 05:23 ♪ Sale e gelsomino
-- 05:27 ♪ Notte di mistero
-- 05:31 ♪ Maschera di Venezia
-- 05:35 ♪ Tu sai amare
-- 05:38 ♪ Carezza di luce
-- 05:41 ♪ Lume blu
-- 05:45 ♪ Richiamo argentino
-- 05:47 ♪ Ti ricordi?
-- 05:51 ♪ Maschera di Venezia
-- 05:55 ♪ Balla con me
-- 06:00 ♪ La donna nelle ombre
-- 06:03 ♪ Io, il sindaco
-- 06:06 ♪ Più dell’oro
-- 06:09 ♪ I tuoi occhi
-- 06:12 ♪ Dieci minuti
-- 06:16 ♪ Maschera di Venezia (versione di Alessio)
-- 06:18 ♪ Asso di coppe
-- 06:22 ♪ Cicatrice
-- 06:25 ♪ Cuore puro
-- 06:28 ♪ Amore lunare
-- 06:31 ♪ Chi sono io
-- 06:34 ♪ Matevirus
-- 06:39 ♪ Polvere d’oro
-- 06:42 ♪ Il mate farsa
-- 06:45 ♪ Il labirinto dei tuoi baci
-- 06:49 ♪ Perché mi hai baciato?
-- 06:51 ♪ Il mistero più grande (lei)
-- 06:56 ♪ Duecento anni
-- 07:00 ♪ Guardavo te
-- 07:04 ♪ Duecento inverni e un’estate
-- 07:08 ♪ Più veloce del vento
-- 07:12 ♪ Stretta a te
-- 07:14 ♪ Straniero
-- 07:18 ♪ Il volo della principessa
-- 07:21 ♪ Baci fantasma
-- 07:25 ♪ Manoscritto d’acqua
-- 07:28 ♪ Maschera nera
-- 07:31 ♪ Dell’amore parliamo dopo
-- 07:34 ♪ Tango in laguna
-- 07:38 ♪ A febbraio torneremo
-- 07:42 ♪ Il mistero più grande
-- 07:46 ♪ Per la prima volta
-- 07:50 ♪ Sottomarino
-- 07:53 ♪ Benvenuto a casa mia
-- 07:56 ♪ Moretta
-- 07:59 ♪ Gondola senza gondoliere
-- 08:03 ♪ Credo in te
-- 08:07 ♪ Indovina il mio nome
-- 08:10 ♪ Sotto la cupola di vetro
-- 08:14 ♪ Maschera di Venezia
-- 08:17 ♪ Due metà
-- 08:20 ♪ Nessuno ci ha visto
-- 08:25 ♪ Lume blu
-- 08:28 ♪ Richiamo argentino
-- 08:31 ♪ Mongolfiera
-- 08:35 ♪ Balla con me
-- 08:39 ♪ Amare a duecento anni
-- 08:42 ♪ I tuoi occhi
-- 08:46 ♪ Io, il sindaco
-- 08:49 ♪ Le donne di fuoco
-- 08:53 ♪ Dita di ghiaccio
-- 08:56 ♪ Il canto delle sirene
-- 09:00 ♪ Carezza di luce
-- 09:03 ♪ Cuore puro
-- 09:06 ♪ Matevirus
-- 09:10 ♪ Asso di coppe
-- 09:13 ♪ Il mate farsa
-- 09:16 ♪ Amore lunare
-- 09:19 ♪ Duecento inverni
-- 09:22 ♪ Cicatrice
-- 09:26 ♪ Sono il passato
-- 09:29 ♪ Chi sono io
-- 09:32 ♪ Dieci minuti
-- 09:36 ♪ Sale e gelsomino
-- 09:39 ♪ Il mistero più grande (lei)
-- 09:43 ♪ Perché mi hai baciato?
-- 09:46 ♪ Tra le Acque e il Silenzio
-- 09:49 ♪ Se mi senti
-- 09:53 ♪ Maschera di Venezia
-- 09:57 ♪ Stretta a te
+- 00:00 ♪ Sono il passato
+- 00:03 ♪ Moretta
+- 00:06 ♪ Perché mi hai baciato?
+- 00:09 ♪ Baci fantasma
+- 00:12 ♪ Richiamo argentino
+- 00:15 ♪ Tango in laguna
+- 00:19 ♪ Notte di mistero
+- 00:24 ♪ La donna nelle ombre
+- 00:27 ♪ Guardavo te
+- 00:31 ♪ Maschera di Venezia
+- 00:35 ♪ Duecento inverni
+- 00:37 ♪ Maschera nera
+- 00:41 ♪ Stretta a te
+- 00:44 ♪ Lume blu
+- 00:47 ♪ Maschera di Venezia
+- 00:51 ♪ Amore lunare
+- 00:54 ♪ Ti ricordi?
+- 00:58 ♪ Indovina il mio nome
+- 01:01 ♪ Duecento inverni e un’estate
+- 01:05 ♪ Alba sulla Serenissima
+- 01:09 ♪ Maschera di Venezia (versione di Alessio)
+- 01:11 ♪ A febbraio torneremo
+- 01:15 ♪ Cicatrice
+- 01:18 ♪ Mongolfiera
+- 01:23 ♪ Duecento anni
+- 01:27 ♪ Chi sono io
+- 01:30 ♪ Dita di ghiaccio
+- 01:34 ♪ Il volo della principessa
+- 01:37 ♪ Dieci minuti
+- 01:40 ♪ Balla con me
+- 01:44 ♪ Due metà
+- 01:47 ♪ Il mistero più grande
+- 01:52 ♪ Benvenuto a casa mia
+- 01:55 ♪ Per la prima volta
+- 01:59 ♪ Credo in te
+- 02:03 ♪ Notte di insonnia
+- 02:05 ♪ Il mate farsa
+- 02:08 ♪ Gondola senza gondoliere
+- 02:12 ♪ Dell’amore parliamo dopo
+- 02:15 ♪ Nessuno ci ha visto
+- 02:20 ♪ Polvere d’oro
+- 02:23 ♪ Il mistero più grande (lei)
+- 02:28 ♪ Sotto la cupola di vetro
+- 02:31 ♪ Sale e gelsomino
+- 02:34 ♪ Il canto delle sirene
+- 02:39 ♪ Perché mi hai baciato?
+- 02:41 ♪ Cuore puro
+- 02:44 ♪ Baci fantasma
+- 02:48 ♪ Non stanotte
+- 02:52 ♪ Straniero
+- 02:56 ♪ La donna nelle ombre
+- 02:59 ♪ Sono il passato
+- 03:02 ♪ Carezza di luce
+- 03:06 ♪ Maschera di Venezia
+- 03:10 ♪ Maschera nera
+- 03:13 ♪ Asso di coppe
+- 03:16 ♪ Tango in laguna
+- 03:20 ♪ Duecento inverni
+- 03:23 ♪ Amore lunare
+- 03:26 ♪ Sottomarino
+- 03:29 ♪ Stretta a te
+- 03:32 ♪ Più dell’oro
+- 03:35 ♪ Se mi senti
+- 03:39 ♪ Guardavo te
+- 03:43 ♪ Notte di mistero
+- 03:48 ♪ Maschera di Venezia
+- 03:51 ♪ A febbraio torneremo
+- 03:55 ♪ Moretta
+- 03:57 ♪ Duecento inverni e un’estate
+- 04:02 ♪ Il labirinto dei tuoi baci
+- 04:06 ♪ Indovina il mio nome
+- 04:08 ♪ Chi sono io
+- 04:12 ♪ Amare a duecento anni
+- 04:16 ♪ Tu sai amare
+- 04:19 ♪ Promettilo
+- 04:23 ♪ Ti ricordi?
+- 04:26 ♪ Per la prima volta
+- 04:30 ♪ Tra le Acque e il Silenzio
+- 04:34 ♪ Dieci minuti
+- 04:37 ♪ Il mistero più grande
+- 04:41 ♪ Mongolfiera
+- 04:45 ♪ Cicatrice
+- 04:48 ♪ Benvenuto a casa mia
+- 04:51 ♪ Gondola senza gondoliere
+- 04:56 ♪ Duecento anni
+- 05:00 ♪ Richiamo argentino
+- 05:03 ♪ Matevirus
+- 05:07 ♪ Il canto delle sirene
+- 05:11 ♪ Lume blu
+- 05:14 ♪ Nessuno ci ha visto
+- 05:19 ♪ Dell’amore parliamo dopo
+- 05:21 ♪ Le donne di fuoco
+- 05:25 ♪ Non stanotte
+- 05:29 ♪ Notte di insonnia
+- 05:32 ♪ Sotto la cupola di vetro
+- 05:36 ♪ Balla con me
+- 05:40 ♪ Carezza di luce
+- 05:44 ♪ I tuoi occhi
+- 05:47 ♪ Tango in laguna
+- 05:51 ♪ Cuore puro
+- 05:53 ♪ Dita di ghiaccio
+- 05:57 ♪ Il mate farsa
+- 06:00 ♪ Manoscritto d’acqua
+- 06:03 ♪ Perché mi hai baciato?
+- 06:05 ♪ Il mistero più grande (lei)
+- 06:10 ♪ Asso di coppe
+- 06:13 ♪ Alba sulla Serenissima
+- 06:17 ♪ Duecento inverni
+- 06:20 ♪ Io, il sindaco
+- 06:23 ♪ Maschera di Venezia (versione di Alessio)
+- 06:25 ♪ Maschera di Venezia
+- 06:29 ♪ Guardavo te
+- 06:33 ♪ Il volo della principessa
+- 06:36 ♪ Straniero
+- 06:39 ♪ Amore lunare
+- 06:42 ♪ Credo in te
+- 06:46 ♪ Più veloce del vento
+- 06:50 ♪ Amare a duecento anni
+- 06:53 ♪ Indovina il mio nome
+- 06:56 ♪ Promettilo
+- 07:00 ♪ Tu sai amare
+- 07:03 ♪ A febbraio torneremo
+- 07:06 ♪ Notte di mistero
+- 07:11 ♪ Il mistero più grande
+- 07:16 ♪ Due metà
+- 07:19 ♪ Baci fantasma
+- 07:23 ♪ Ti ricordi?
+- 07:26 ♪ Per la prima volta
+- 07:30 ♪ Cicatrice
+- 07:33 ♪ Matevirus
+- 07:37 ♪ Richiamo argentino
+- 07:40 ♪ Il labirinto dei tuoi baci
+- 07:44 ♪ Più dell’oro
+- 07:47 ♪ Gondola senza gondoliere
+- 07:51 ♪ Dell’amore parliamo dopo
+- 07:54 ♪ Maschera di Venezia
+- 07:58 ♪ Duecento anni
+- 08:02 ♪ Le donne di fuoco
+- 08:06 ♪ Benvenuto a casa mia
+- 08:09 ♪ Lume blu
+- 08:12 ♪ Nessuno ci ha visto
+- 08:17 ♪ Duecento inverni e un’estate
+- 08:21 ♪ Polvere d’oro
+- 08:25 ♪ Carezza di luce
+- 08:28 ♪ Sottomarino
+- 08:31 ♪ Il canto delle sirene
+- 08:35 ♪ Chi sono io
+- 08:39 ♪ Manoscritto d’acqua
+- 08:42 ♪ Perché mi hai baciato?
+- 08:45 ♪ Il mistero più grande (lei)
+- 08:49 ♪ Sotto la cupola di vetro
+- 08:53 ♪ Alba sulla Serenissima
+- 08:57 ♪ I tuoi occhi
+- 09:00 ♪ Maschera di Venezia (versione di Alessio)
+- 09:03 ♪ Duecento inverni
+- 09:05 ♪ Guardavo te
+- 09:09 ♪ Straniero
+- 09:13 ♪ Tango in laguna
+- 09:17 ♪ Asso di coppe
+- 09:20 ♪ Mongolfiera
+- 09:23 ♪ Dita di ghiaccio
+- 09:27 ♪ Cuore puro
+- 09:30 ♪ Stretta a te
+- 09:33 ♪ Promettilo
+- 09:36 ♪ Amore lunare
+- 09:39 ♪ Sono il passato
+- 09:42 ♪ Credo in te
+- 09:46 ♪ Se mi senti
+- 09:50 ♪ Tra le Acque e il Silenzio
+- 09:53 ♪ Più veloce del vento
+- 09:56 ♪ Dieci minuti
 - 10:00 🎙 Capitolo 43: Il Sussurro dell’Acqua (replica)
 - 10:04 🎙 Capitolo 44: L’Isola tra la Luce e l’Acqua (replica)
-- 10:10 ♪ Notte di mistero
-- 10:15 🎙 Capitolo 45: Il Due di Spade sul Ponte dei Sospiri (replica)
-- 10:20 🎙 Capitolo 46: L’Asso di Bastoni (replica)
-- 10:23 🎙 Capitolo 47: In Diretta (replica)
-- 10:28 ♪ Più veloce del vento
-- 10:31 🎙 Capitolo 48: Le Maschere della Quarantena (replica)
-- 10:36 🎙 Capitolo 49: Pizza, Maschere e un Campanile (replica)
-- 10:42 ♪ A febbraio torneremo
-- 10:46 🎙 Capitolo 50: La Scelta (replica)
-- 10:51 🎙 Capitolo 51: Luci sull’Arsenale (replica)
-- 10:58 ♪ Ti ricordi?
-- 11:01 🎙 Capitolo 52: L’Asso di Coppe (replica)
-- 11:09 ♪ Polvere d’oro
-- 11:13 ♪ Maschera di Venezia
-- 11:16 ♪ Guardavo te
-- 11:20 ♪ Nessuno ci ha visto
-- 11:24 ♪ Più dell’oro
-- 11:27 ♪ Dita di ghiaccio
-- 11:31 ♪ Carezza di luce
-- 11:34 ♪ Gondola senza gondoliere
-- 11:38 ♪ I tuoi occhi
-- 11:42 ♪ Richiamo argentino
-- 11:44 ♪ Maschera di Venezia (versione di Alessio)
-- 11:47 ♪ Le donne di fuoco
-- 11:51 ♪ Dell’amore parliamo dopo
-- 11:54 ♪ Matevirus
-- 11:57 ♪ Mongolfiera
-- 12:01 ♪ Duecento inverni
-- 12:04 ♪ Il mistero più grande
-- 12:08 ♪ Amare a duecento anni
-- 12:12 ♪ Straniero
-- 12:15 ♪ Cuore puro
-- 12:18 ♪ Sotto la cupola di vetro
-- 12:22 ♪ Manoscritto d’acqua
-- 12:25 ♪ Il volo della principessa
-- 12:28 ♪ Il mate farsa
-- 12:31 ♪ Per la prima volta
-- 12:35 ♪ Sono il passato
-- 12:38 ♪ Duecento anni
-- 12:42 ♪ Perché mi hai baciato?
-- 12:45 ♪ Io, il sindaco
-- 12:48 ♪ Tra le Acque e il Silenzio
-- 12:51 ♪ Il canto delle sirene
-- 12:55 ♪ Duecento inverni e un’estate
+- 10:10 ♪ Cicatrice
+- 10:14 🎙 Capitolo 45: Il Due di Spade sul Ponte dei Sospiri (replica)
+- 10:18 🎙 Capitolo 46: L’Asso di Bastoni (replica)
+- 10:22 🎙 Capitolo 47: In Diretta (replica)
+- 10:27 ♪ Il mate farsa
+- 10:30 🎙 Capitolo 48: Le Maschere della Quarantena (replica)
+- 10:35 🎙 Capitolo 49: Pizza, Maschere e un Campanile (replica)
+- 10:41 ♪ Richiamo argentino
+- 10:43 🎙 Capitolo 50: La Scelta (replica)
+- 10:48 🎙 Capitolo 51: Luci sull’Arsenale (replica)
+- 10:55 ♪ Io, il sindaco
+- 10:58 🎙 Capitolo 52: L’Asso di Coppe (replica)
+- 11:06 ♪ Nessuno ci ha visto
+- 11:10 ♪ Baci fantasma
+- 11:14 ♪ Non stanotte
+- 11:18 ♪ Ti ricordi?
+- 11:22 ♪ Duecento anni
+- 11:26 ♪ Sale e gelsomino
+- 11:29 ♪ Maschera di Venezia
+- 11:33 ♪ Tu sai amare
+- 11:36 ♪ Balla con me
+- 11:41 ♪ Amare a duecento anni
+- 11:44 ♪ Maschera di Venezia
+- 11:48 ♪ Carezza di luce
+- 11:51 ♪ A febbraio torneremo
+- 11:55 ♪ Sotto la cupola di vetro
+- 11:58 ♪ Dell’amore parliamo dopo
+- 12:01 ♪ Matevirus
+- 12:05 ♪ Due metà
+- 12:08 ♪ Polvere d’oro
+- 12:12 ♪ Sottomarino
+- 12:15 ♪ Promettilo
+- 12:19 ♪ Le donne di fuoco
+- 12:23 ♪ Stretta a te
+- 12:26 ♪ Più dell’oro
+- 12:29 ♪ Il mistero più grande
+- 12:33 ♪ Il volo della principessa
+- 12:36 ♪ Asso di coppe
+- 12:39 ♪ Dita di ghiaccio
+- 12:43 ♪ Il mistero più grande (lei)
+- 12:47 ♪ I tuoi occhi
+- 12:51 ♪ Se mi senti
+- 12:54 ♪ Manoscritto d’acqua
+- 12:57 ♪ Maschera di Venezia (versione di Alessio)
 - 13:00 🎙 Il carnevale
-- 13:01 ♪ Due metà
-- 13:04 🎙 L’incontro nella folla
-- 13:05 ♪ Il mistero più grande (lei)
-- 13:10 🎙 La teoria delle acque · Il ballo
-- 13:11 ♪ Balla con me
-- 13:15 🎙 Il segreto dei simboli
-- 13:16 ♪ Indovina il mio nome
-- 13:19 🎙 La Loggia e l’interrogatorio
-- 13:20 ♪ Asso di coppe
-- 13:23 🎙 Il bacio nel caos
-- 13:25 ♪ Benvenuto a casa mia
-- 13:28 ♪ Lume blu
-- 13:31 ♪ Tango in laguna
-- 13:36 ♪ Il labirinto dei tuoi baci
-- 13:39 ♪ Dieci minuti
-- 13:42 ♪ Promettilo
-- 13:46 ♪ Sottomarino
-- 13:49 ♪ Ti ricordi?
-- 13:53 ♪ Non stanotte
-- 13:58 ♪ Dita di ghiaccio
-- 14:01 ♪ Più dell’oro
-- 14:04 ♪ Guardavo te
-- 14:08 ♪ A febbraio torneremo
-- 14:11 ♪ Più veloce del vento
-- 14:14 ♪ Maschera di Venezia
-- 14:19 ♪ Gondola senza gondoliere
-- 14:23 ♪ Polvere d’oro
-- 14:26 ♪ Credo in te
-- 14:30 ♪ Dell’amore parliamo dopo
-- 14:33 ♪ Carezza di luce
-- 14:36 ♪ Se mi senti
-- 14:40 ♪ Richiamo argentino
-- 14:42 ♪ Amore lunare
-- 14:45 ♪ Mongolfiera
-- 14:49 ♪ Cicatrice
-- 14:52 ♪ Amare a duecento anni
-- 14:56 ♪ I tuoi occhi
-- 15:00 ♪ Straniero
-- 15:03 ♪ Il mate farsa
-- 15:06 ♪ Per la prima volta
-- 15:09 ♪ Duecento anni
-- 15:13 ♪ Maschera di Venezia (versione di Alessio)
-- 15:16 ♪ Stretta a te
-- 15:19 ♪ Il volo della principessa
-- 15:22 ♪ Duecento inverni
-- 15:25 ♪ Le donne di fuoco
-- 15:29 ♪ Chi sono io
-- 15:32 ♪ Sotto la cupola di vetro
-- 15:36 ♪ Il mistero più grande (lei)
-- 15:41 ♪ Perché mi hai baciato?
-- 15:43 ♪ Il mistero più grande
-- 15:48 ♪ Notte di mistero
-- 15:53 ♪ Due metà
-- 15:56 ♪ Tra le Acque e il Silenzio
-- 15:59 ♪ Balla con me
-- 16:04 ♪ Baci fantasma
-- 16:07 ♪ Lume blu
-- 16:11 ♪ Sale e gelsomino
-- 16:14 ♪ Tango in laguna
-- 16:18 ♪ Benvenuto a casa mia
-- 16:21 ♪ Duecento inverni e un’estate
-- 16:26 ♪ Ti ricordi?
-- 16:29 ♪ Tu sai amare
-- 16:32 ♪ Asso di coppe
-- 16:36 ♪ Notte di insonnia
-- 16:38 ♪ Sono il passato
-- 16:42 ♪ Maschera di Venezia
-- 16:45 ♪ Manoscritto d’acqua
-- 16:48 ♪ Io, il sindaco
-- 16:51 ♪ Matevirus
-- 16:55 ♪ Nessuno ci ha visto
+- 13:01 ♪ Credo in te
+- 13:05 🎙 L’incontro nella folla
+- 13:06 ♪ Perché mi hai baciato?
+- 13:09 🎙 La teoria delle acque · Il ballo
+- 13:10 ♪ Cuore puro
+- 13:13 🎙 Il segreto dei simboli
+- 13:14 ♪ Gondola senza gondoliere
+- 13:18 🎙 La Loggia e l’interrogatorio
+- 13:19 ♪ Più veloce del vento
+- 13:22 🎙 Il bacio nel caos
+- 13:24 ♪ Tango in laguna
+- 13:28 ♪ Cicatrice
+- 13:31 ♪ Mongolfiera
+- 13:35 ♪ Duecento inverni
+- 13:38 ♪ Straniero
+- 13:41 ♪ Per la prima volta
+- 13:45 ♪ Il canto delle sirene
+- 13:49 ♪ Io, il sindaco
+- 13:52 ♪ Guardavo te
+- 13:56 ♪ Benvenuto a casa mia
+- 13:59 ♪ Alba sulla Serenissima
+- 14:02 ♪ Notte di insonnia
+- 14:05 ♪ Il mate farsa
+- 14:08 ♪ La donna nelle ombre
+- 14:12 ♪ Tra le Acque e il Silenzio
+- 14:15 ♪ Balla con me
+- 14:19 ♪ Maschera di Venezia
+- 14:23 ♪ Il labirinto dei tuoi baci
+- 14:27 ♪ Duecento anni
+- 14:31 ♪ Chi sono io
+- 14:34 ♪ Baci fantasma
+- 14:38 ♪ Sotto la cupola di vetro
+- 14:42 ♪ Tu sai amare
+- 14:45 ♪ Lume blu
+- 14:49 ♪ Moretta
+- 14:51 ♪ Nessuno ci ha visto
+- 14:56 ♪ Sale e gelsomino
+- 14:59 ♪ Amare a duecento anni
+- 15:03 ♪ Sono il passato
+- 15:06 ♪ Carezza di luce
+- 15:09 ♪ Dieci minuti
+- 15:12 ♪ Stretta a te
+- 15:15 ♪ Matevirus
+- 15:19 ♪ Dita di ghiaccio
+- 15:23 ♪ Duecento inverni e un’estate
+- 15:27 ♪ Richiamo argentino
+- 15:30 ♪ A febbraio torneremo
+- 15:34 ♪ Maschera di Venezia (versione di Alessio)
+- 15:36 ♪ Dell’amore parliamo dopo
+- 15:39 ♪ Asso di coppe
+- 15:42 ♪ Indovina il mio nome
+- 15:45 ♪ Ti ricordi?
+- 15:49 ♪ Il mistero più grande (lei)
+- 15:53 ♪ I tuoi occhi
+- 15:57 ♪ Gondola senza gondoliere
+- 16:01 ♪ Le donne di fuoco
+- 16:04 ♪ Più veloce del vento
+- 16:08 ♪ Sottomarino
+- 16:11 ♪ Polvere d’oro
+- 16:15 ♪ Il volo della principessa
+- 16:18 ♪ Credo in te
+- 16:22 ♪ Straniero
+- 16:25 ♪ Cicatrice
+- 16:29 ♪ Due metà
+- 16:32 ♪ Perché mi hai baciato?
+- 16:35 ♪ Per la prima volta
+- 16:38 ♪ Più dell’oro
+- 16:41 ♪ Il mistero più grande
+- 16:46 ♪ Io, il sindaco
+- 16:49 ♪ Maschera nera
+- 16:52 ♪ Tra le Acque e il Silenzio
+- 16:56 ♪ Il canto delle sirene
 - 17:00 🎙 Duecento anni e una domenica
-- 17:05 ♪ Dell’amore parliamo dopo
-- 17:08 ♪ Non stanotte
-- 17:12 ♪ Maschera nera
-- 17:16 ♪ Moretta
-- 17:19 ♪ Il canto delle sirene
-- 17:23 ♪ Richiamo argentino
-- 17:25 ♪ Credo in te
-- 17:29 ♪ Mongolfiera
-- 17:33 ♪ Dieci minuti
-- 17:36 ♪ Più veloce del vento
-- 17:40 ♪ La donna nelle ombre
-- 17:43 ♪ I tuoi occhi
-- 17:46 ♪ Promettilo
-- 17:50 ♪ Cuore puro
-- 17:52 ♪ Il volo della principessa
-- 17:56 ♪ A febbraio torneremo
-- 17:59 ♪ Straniero
+- 17:06 ♪ Maschera di Venezia
+- 17:09 ♪ La donna nelle ombre
+- 17:13 ♪ Il mate farsa
+- 17:16 ♪ Notte di mistero
+- 17:21 ♪ Notte di insonnia
+- 17:23 ♪ Moretta
+- 17:26 ♪ Maschera di Venezia
+- 17:29 ♪ Amare a duecento anni
+- 17:33 ♪ Duecento anni
+- 17:37 ♪ Alba sulla Serenissima
+- 17:41 ♪ Benvenuto a casa mia
+- 17:44 ♪ Nessuno ci ha visto
+- 17:49 ♪ Il labirinto dei tuoi baci
+- 17:53 ♪ Matevirus
+- 17:57 ♪ Cuore puro
+- 18:00 ♪ Tango in laguna
 - 18:03 ♪ Duecento inverni
-- 18:06 ♪ Gondola senza gondoliere
-- 18:10 ♪ Per la prima volta
-- 18:13 ♪ Sottomarino
-- 18:17 ♪ Cicatrice
-- 18:20 ♪ Carezza di luce
-- 18:23 ♪ Due metà
-- 18:27 ♪ Amore lunare
-- 18:29 ♪ Duecento anni
-- 18:33 ♪ Dita di ghiaccio
-- 18:37 ♪ Maschera di Venezia (versione di Alessio)
-- 18:40 ♪ Guardavo te
-- 18:43 ♪ Amare a duecento anni
-- 18:47 ♪ Lume blu
-- 18:50 ♪ Benvenuto a casa mia
-- 18:54 ♪ Duecento inverni e un’estate
-- 18:58 ♪ Stretta a te
-- 19:01 ♪ Tango in laguna
-- 19:05 ♪ Più dell’oro
-- 19:08 ♪ Notte di insonnia
-- 19:11 ♪ Il mate farsa
-- 19:14 ♪ Maschera di Venezia
-- 19:18 ♪ Ti ricordi?
-- 19:21 ♪ Asso di coppe
-- 19:25 ♪ Il mistero più grande (lei)
-- 19:29 ♪ Sale e gelsomino
-- 19:32 ♪ Tu sai amare
-- 19:35 ♪ Polvere d’oro
-- 19:39 ♪ Notte di mistero
-- 19:44 ♪ Nessuno ci ha visto
-- 19:48 ♪ Dell’amore parliamo dopo
-- 19:51 ♪ Maschera nera
-- 19:55 ♪ Il labirinto dei tuoi baci
-- 19:58 ♪ Tra le Acque e il Silenzio
-- 20:02 ♪ Baci fantasma
-- 20:06 ♪ Maschera di Venezia
-- 20:09 ♪ Balla con me
-- 20:14 ♪ La donna nelle ombre
-- 20:17 ♪ Sono il passato
-- 20:20 ♪ Richiamo argentino
-- 20:23 ♪ Le donne di fuoco
-- 20:27 ♪ Più veloce del vento
-- 20:30 ♪ I tuoi occhi
-- 20:33 ♪ Dieci minuti
-- 20:37 ♪ Indovina il mio nome
-- 20:39 ♪ Straniero
-- 20:43 ♪ Duecento inverni
-- 20:46 ♪ Se mi senti
-- 20:49 ♪ Io, il sindaco
-- 20:52 ♪ A febbraio torneremo
-- 20:55 ♪ Non stanotte
+- 18:06 ♪ Lume blu
+- 18:09 ♪ Stretta a te
+- 18:12 ♪ Sale e gelsomino
+- 18:15 ♪ Dieci minuti
+- 18:19 ♪ Dell’amore parliamo dopo
+- 18:22 ♪ Promettilo
+- 18:25 ♪ Amore lunare
+- 18:28 ♪ A febbraio torneremo
+- 18:32 ♪ Duecento inverni e un’estate
+- 18:36 ♪ Balla con me
+- 18:40 ♪ Asso di coppe
+- 18:44 ♪ Carezza di luce
+- 18:47 ♪ Ti ricordi?
+- 18:51 ♪ Più veloce del vento
+- 18:54 ♪ Le donne di fuoco
+- 18:58 ♪ Cicatrice
+- 19:01 ♪ Gondola senza gondoliere
+- 19:05 ♪ Guardavo te
+- 19:09 ♪ Sotto la cupola di vetro
+- 19:13 ♪ Indovina il mio nome
+- 19:16 ♪ Il mistero più grande (lei)
+- 19:20 ♪ Richiamo argentino
+- 19:23 ♪ Manoscritto d’acqua
+- 19:26 ♪ Dita di ghiaccio
+- 19:29 ♪ Baci fantasma
+- 19:33 ♪ Il mistero più grande
+- 19:37 ♪ Credo in te
+- 19:41 ♪ Straniero
+- 19:45 ♪ Maschera nera
+- 19:48 ♪ Chi sono io
+- 19:52 ♪ Mongolfiera
+- 19:56 ♪ Polvere d’oro
+- 19:59 ♪ Per la prima volta
+- 20:02 ♪ Più dell’oro
+- 20:06 ♪ Perché mi hai baciato?
+- 20:08 ♪ Due metà
+- 20:11 ♪ Sottomarino
+- 20:15 ♪ Maschera di Venezia (versione di Alessio)
+- 20:18 ♪ Il mate farsa
+- 20:20 ♪ Il volo della principessa
+- 20:24 ♪ Il labirinto dei tuoi baci
+- 20:27 ♪ Duecento anni
+- 20:31 ♪ Nessuno ci ha visto
+- 20:36 ♪ Duecento inverni
+- 20:39 ♪ Benvenuto a casa mia
+- 20:42 ♪ Stretta a te
+- 20:45 ♪ Se mi senti
+- 20:49 ♪ Sono il passato
+- 20:52 ♪ Maschera di Venezia
+- 20:56 ♪ Il canto delle sirene
 - 21:00 🎙 Capitolo 53: La Rinascita di Venezia
 - 21:05 🎙 Capitolo 54: Il Diritto delle Due Spade
-- 21:16 ♪ Maschera di Venezia (versione di Alessio)
-- 21:19 🎙 Capitolo 55: Sangue sulla Maschera
-- 21:29 ♪ Cicatrice
-- 21:33 🎙 Capitolo 56: Il Piano di Arlecchino
-- 21:42 ♪ Promettilo
-- 21:46 🎙 Capitolo 57: Caro Genero
-- 22:00 ♪ Amore lunare
-- 22:03 ♪ Tu sai amare
-- 22:06 ♪ Mongolfiera
-- 22:10 ♪ Il canto delle sirene
-- 22:13 ♪ Maschera di Venezia
-- 22:17 ♪ Ti ricordi?
-- 22:21 ♪ Duecento anni
-- 22:25 ♪ Moretta
-- 22:28 ♪ Sale e gelsomino
-- 22:31 ♪ Gondola senza gondoliere
-- 22:35 ♪ Credo in te
-- 22:39 ♪ Polvere d’oro
-- 22:43 ♪ Più dell’oro
-- 22:46 ♪ Carezza di luce
-- 22:49 ♪ Benvenuto a casa mia
-- 22:52 ♪ Sotto la cupola di vetro
-- 22:56 ♪ Chi sono io
-- 22:59 ♪ Perché mi hai baciato?
-- 23:03 ♪ Per la prima volta
-- 23:06 ♪ Stretta a te
-- 23:09 ♪ Il mistero più grande (lei)
-- 23:14 ♪ Asso di coppe
-- 23:17 ♪ Tra le Acque e il Silenzio
-- 23:20 ♪ Lume blu
-- 23:24 ♪ Cuore puro
-- 23:26 ♪ Notte di mistero
-- 23:31 ♪ Dita di ghiaccio
-- 23:35 ♪ Duecento inverni e un’estate
-- 23:39 ♪ La donna nelle ombre
-- 23:42 ♪ Guardavo te
-- 23:47 ♪ Se mi senti
-- 23:50 ♪ Manoscritto d’acqua
-- 23:53 ♪ Io, il sindaco
-- 23:56 ♪ Le donne di fuoco
+- 21:16 ♪ Maschera di Venezia
+- 21:20 🎙 Capitolo 55: Sangue sulla Maschera
+- 21:31 ♪ Cicatrice
+- 21:34 🎙 Capitolo 56: Il Piano di Arlecchino
+- 21:44 ♪ Promettilo
+- 21:47 🎙 Capitolo 57: Caro Genero
+- 22:01 ♪ Moretta
+- 22:04 ♪ Lume blu
+- 22:07 ♪ Baci fantasma
+- 22:11 ♪ Dieci minuti
+- 22:14 ♪ Guardavo te
+- 22:18 ♪ Balla con me
+- 22:22 ♪ La donna nelle ombre
+- 22:26 ♪ Gondola senza gondoliere
+- 22:30 ♪ Per la prima volta
+- 22:33 ♪ Il mistero più grande
+- 22:38 ♪ Perché mi hai baciato?
+- 22:40 ♪ Tu sai amare
+- 22:44 ♪ Tra le Acque e il Silenzio
+- 22:47 ♪ Carezza di luce
+- 22:50 ♪ Sottomarino
+- 22:54 ♪ Più dell’oro
+- 22:57 ♪ Ti ricordi?
+- 23:01 ♪ Il mistero più grande (lei)
+- 23:05 ♪ Duecento anni
+- 23:09 ♪ Dita di ghiaccio
+- 23:13 ♪ Benvenuto a casa mia
+- 23:16 ♪ Il labirinto dei tuoi baci
+- 23:20 ♪ Maschera di Venezia (versione di Alessio)
+- 23:22 ♪ Non stanotte
+- 23:27 ♪ Maschera nera
+- 23:30 ♪ Amore lunare
+- 23:33 ♪ A febbraio torneremo
+- 23:37 ♪ Io, il sindaco
+- 23:40 ♪ Tango in laguna
+- 23:44 ♪ I tuoi occhi
+- 23:47 ♪ Notte di mistero
+- 23:52 ♪ Polvere d’oro
+- 23:55 ♪ Nessuno ci ha visto
 
 ## Domenica
 
@@ -2481,358 +2479,355 @@ La musica e le voci di «Maschera di Venezia», giorno e notte dalla laguna. Ora
 - 01:37 ♪ Amare a duecento anni
 - 01:40 ♪ Duecento inverni e un’estate
 - 01:45 ♪ Chi sono io
-- 01:49 ♪ Guardavo te
+- 01:49 ♪ Dieci minuti
 - 01:52 ♪ I tuoi occhi
-- 01:56 ♪ Mongolfiera
+- 01:55 ♪ Mongolfiera
 - 01:59 ♪ Tango in laguna
 - 02:03 ♪ Amore lunare
-- 02:06 ♪ Il labirinto dei tuoi baci
-- 02:10 ♪ Maschera di Venezia
-- 02:13 ♪ Lume blu
+- 02:05 ♪ Il labirinto dei tuoi baci
+- 02:09 ♪ Maschera di Venezia
+- 02:13 ♪ Più dell’oro
 - 02:16 ♪ Il mistero più grande
-- 02:21 ♪ Sotto la cupola di vetro
-- 02:25 ♪ Asso di coppe
-- 02:28 ♪ Più dell’oro
+- 02:20 ♪ Credo in te
+- 02:24 ♪ Asso di coppe
+- 02:28 ♪ Lume blu
 - 02:32 ♪ Ti ricordi?
 - 02:35 ♪ Tra le Acque e il Silenzio
 - 02:39 ♪ Duecento inverni
 - 02:42 ♪ Le donne di fuoco
-- 02:45 ♪ Richiamo argentino
-- 02:48 ♪ Io, il sindaco
-- 02:51 ♪ A febbraio torneremo
-- 02:54 ♪ Dieci minuti
-- 02:58 ♪ Carezza di luce
-- 03:01 ♪ Credo in te
-- 03:05 ♪ Il volo della principessa
-- 03:08 ♪ Perché mi hai baciato?
-- 03:11 ♪ Dell’amore parliamo dopo
-- 03:14 ♪ Sale e gelsomino
-- 03:17 ♪ Per la prima volta
-- 03:21 ♪ Matevirus
-- 03:24 ♪ Gondola senza gondoliere
-- 03:28 ♪ Tu sai amare
-- 03:32 ♪ Promettilo
-- 03:35 ♪ Dita di ghiaccio
-- 03:38 ♪ Più veloce del vento
-- 03:42 ♪ Moretta
-- 03:44 ♪ Straniero
-- 03:48 ♪ Notte di mistero
-- 03:53 ♪ Due metà
-- 03:56 ♪ Maschera di Venezia
-- 04:00 ♪ Balla con me
-- 04:04 ♪ Manoscritto d’acqua
-- 04:07 ♪ Non stanotte
-- 04:11 ♪ Cicatrice
-- 04:15 ♪ Stretta a te
-- 04:18 ♪ Notte di insonnia
-- 04:21 ♪ Amare a duecento anni
-- 04:25 ♪ Nessuno ci ha visto
-- 04:29 ♪ Duecento anni
-- 04:33 ♪ Sottomarino
-- 04:37 ♪ Tango in laguna
-- 04:41 ♪ Polvere d’oro
-- 04:44 ♪ Se mi senti
+- 02:45 ♪ A febbraio torneremo
+- 02:49 ♪ Più veloce del vento
+- 02:52 ♪ Richiamo argentino
+- 02:55 ♪ Guardavo te
+- 02:58 ♪ Sotto la cupola di vetro
+- 03:02 ♪ Carezza di luce
+- 03:05 ♪ Straniero
+- 03:09 ♪ Dita di ghiaccio
+- 03:12 ♪ Maschera nera
+- 03:16 ♪ Sale e gelsomino
+- 03:19 ♪ Alba sulla Serenissima
+- 03:23 ♪ Matevirus
+- 03:26 ♪ Gondola senza gondoliere
+- 03:30 ♪ Tu sai amare
+- 03:34 ♪ Per la prima volta
+- 03:37 ♪ Promettilo
+- 03:41 ♪ Io, il sindaco
+- 03:44 ♪ Moretta
+- 03:46 ♪ Perché mi hai baciato?
+- 03:49 ♪ Il canto delle sirene
+- 03:54 ♪ Dell’amore parliamo dopo
+- 03:56 ♪ Notte di mistero
+- 04:01 ♪ Notte di insonnia
+- 04:04 ♪ Maschera di Venezia
+- 04:08 ♪ Nessuno ci ha visto
+- 04:12 ♪ Cicatrice
+- 04:16 ♪ Stretta a te
+- 04:19 ♪ Baci fantasma
+- 04:23 ♪ Sono il passato
+- 04:26 ♪ Il mistero più grande (lei)
+- 04:30 ♪ Amare a duecento anni
+- 04:34 ♪ Sottomarino
+- 04:38 ♪ Tango in laguna
+- 04:42 ♪ Polvere d’oro
+- 04:45 ♪ Benvenuto a casa mia
 - 04:48 ♪ Il labirinto dei tuoi baci
-- 04:51 ♪ Il mistero più grande
-- 04:56 ♪ Mongolfiera
-- 05:00 ♪ Il mate farsa
+- 04:52 ♪ Indovina il mio nome
+- 04:54 ♪ Mongolfiera
+- 04:58 ♪ Duecento anni
 - 05:02 ♪ Maschera di Venezia
-- 05:06 ♪ Baci fantasma
-- 05:10 ♪ Chi sono io
-- 05:13 ♪ Il canto delle sirene
-- 05:17 ♪ Sotto la cupola di vetro
-- 05:21 ♪ Il mistero più grande (lei)
-- 05:26 ♪ Maschera nera
-- 05:29 ♪ Indovina il mio nome
+- 05:06 ♪ Amore lunare
+- 05:09 ♪ Maschera di Venezia (versione di Alessio)
+- 05:11 ♪ Non stanotte
+- 05:16 ♪ Credo in te
+- 05:20 ♪ Due metà
+- 05:23 ♪ Il mistero più grande
+- 05:28 ♪ Ti ricordi?
 - 05:32 ♪ Guardavo te
-- 05:36 ♪ Maschera di Venezia (versione di Alessio)
-- 05:38 ♪ Amore lunare
-- 05:41 ♪ Sono il passato
-- 05:44 ♪ La donna nelle ombre
-- 05:48 ♪ Perché mi hai baciato?
-- 05:51 ♪ Ti ricordi?
-- 05:54 ♪ Sale e gelsomino
-- 05:57 ♪ Duecento inverni e un’estate
-- 06:02 ♪ I tuoi occhi
-- 06:06 ♪ Io, il sindaco
-- 06:08 ♪ Cuore puro
-- 06:11 ♪ Le donne di fuoco
-- 06:15 ♪ Richiamo argentino
-- 06:17 ♪ Lume blu
-- 06:21 ♪ Carezza di luce
-- 06:24 ♪ Il volo della principessa
-- 06:27 ♪ Dell’amore parliamo dopo
-- 06:30 ♪ Più veloce del vento
-- 06:33 ♪ Tu sai amare
-- 06:36 ♪ Gondola senza gondoliere
-- 06:41 ♪ Dita di ghiaccio
-- 06:44 ♪ Matevirus
-- 06:48 ♪ Manoscritto d’acqua
-- 06:51 ♪ Due metà
-- 06:54 ♪ Balla con me
-- 06:58 ♪ Straniero
-- 07:02 ♪ Benvenuto a casa mia
-- 07:05 ♪ Moretta
-- 07:07 ♪ Duecento inverni
-- 07:10 ♪ Tango in laguna
-- 07:14 ♪ Più dell’oro
-- 07:17 ♪ Sottomarino
-- 07:21 ♪ Dieci minuti
-- 07:24 ♪ Cicatrice
-- 07:28 ♪ Credo in te
-- 07:32 ♪ Polvere d’oro
-- 07:35 ♪ Asso di coppe
-- 07:38 ♪ Mongolfiera
-- 07:42 ♪ Notte di mistero
-- 07:47 ♪ A febbraio torneremo
-- 07:50 ♪ Amare a duecento anni
-- 07:54 ♪ Per la prima volta
-- 07:58 ♪ Promettilo
-- 08:01 ♪ Sotto la cupola di vetro
-- 08:05 ♪ Baci fantasma
-- 08:09 ♪ Se mi senti
-- 08:12 ♪ Il mate farsa
-- 08:15 ♪ Amore lunare
-- 08:18 ♪ Duecento anni
-- 08:22 ♪ Maschera di Venezia (versione di Alessio)
-- 08:25 ♪ Maschera nera
-- 08:28 ♪ Perché mi hai baciato?
-- 08:31 ♪ Guardavo te
-- 08:35 ♪ Indovina il mio nome
-- 08:38 ♪ Notte di insonnia
-- 08:40 ♪ Ti ricordi?
-- 08:44 ♪ Stretta a te
-- 08:47 ♪ Duecento inverni e un’estate
-- 08:52 ♪ I tuoi occhi
-- 08:55 ♪ Il labirinto dei tuoi baci
-- 08:59 ♪ Il volo della principessa
-- 09:02 ♪ Io, il sindaco
-- 09:05 ♪ Richiamo argentino
-- 09:08 ♪ Il mistero più grande (lei)
-- 09:12 ♪ Cuore puro
-- 09:15 ♪ Le donne di fuoco
-- 09:18 ♪ Più veloce del vento
-- 09:22 ♪ Lume blu
-- 09:25 ♪ Matevirus
-- 09:29 ♪ Carezza di luce
-- 09:32 ♪ Manoscritto d’acqua
-- 09:35 ♪ Tu sai amare
-- 09:38 ♪ Il mistero più grande
-- 09:43 ♪ Benvenuto a casa mia
+- 05:35 ♪ Manoscritto d’acqua
+- 05:38 ♪ Balla con me
+- 05:43 ♪ Chi sono io
+- 05:46 ♪ La donna nelle ombre
+- 05:49 ♪ Straniero
+- 05:53 ♪ Maschera nera
+- 05:56 ♪ Sale e gelsomino
+- 05:59 ♪ Le donne di fuoco
+- 06:03 ♪ I tuoi occhi
+- 06:07 ♪ Lume blu
+- 06:10 ♪ Cuore puro
+- 06:13 ♪ Duecento inverni e un’estate
+- 06:17 ♪ A febbraio torneremo
+- 06:21 ♪ Più dell’oro
+- 06:24 ♪ Carezza di luce
+- 06:27 ♪ Il volo della principessa
+- 06:30 ♪ Io, il sindaco
+- 06:33 ♪ Duecento inverni
+- 06:36 ♪ Più veloce del vento
+- 06:39 ♪ Matevirus
+- 06:43 ♪ Alba sulla Serenissima
+- 06:47 ♪ Tu sai amare
+- 06:50 ♪ Il mate farsa
+- 06:53 ♪ Dell’amore parliamo dopo
+- 06:56 ♪ Baci fantasma
+- 06:59 ♪ Dieci minuti
+- 07:03 ♪ Stretta a te
+- 07:06 ♪ Maschera di Venezia
+- 07:10 ♪ Notte di mistero
+- 07:15 ♪ Il mistero più grande (lei)
+- 07:19 ♪ Tango in laguna
+- 07:23 ♪ Sotto la cupola di vetro
+- 07:27 ♪ Polvere d’oro
+- 07:30 ♪ Cicatrice
+- 07:34 ♪ Perché mi hai baciato?
+- 07:37 ♪ Dita di ghiaccio
+- 07:40 ♪ Asso di coppe
+- 07:43 ♪ Se mi senti
+- 07:47 ♪ Gondola senza gondoliere
+- 07:51 ♪ Richiamo argentino
+- 07:53 ♪ Il canto delle sirene
+- 07:57 ♪ Promettilo
+- 08:01 ♪ Per la prima volta
+- 08:04 ♪ Sottomarino
+- 08:08 ♪ Amore lunare
+- 08:11 ♪ Benvenuto a casa mia
+- 08:14 ♪ Amare a duecento anni
+- 08:18 ♪ Sono il passato
+- 08:21 ♪ Duecento anni
+- 08:25 ♪ Manoscritto d’acqua
+- 08:28 ♪ Due metà
+- 08:31 ♪ Straniero
+- 08:35 ♪ Credo in te
+- 08:39 ♪ Mongolfiera
+- 08:43 ♪ Balla con me
+- 08:47 ♪ Le donne di fuoco
+- 08:51 ♪ A febbraio torneremo
+- 08:54 ♪ Duecento inverni e un’estate
+- 08:59 ♪ Maschera di Venezia (versione di Alessio)
+- 09:01 ♪ Il labirinto dei tuoi baci
+- 09:05 ♪ Il volo della principessa
+- 09:08 ♪ Più veloce del vento
+- 09:12 ♪ Guardavo te
+- 09:15 ♪ Indovina il mio nome
+- 09:18 ♪ Cuore puro
+- 09:21 ♪ Duecento inverni
+- 09:23 ♪ Io, il sindaco
+- 09:26 ♪ Carezza di luce
+- 09:30 ♪ Ti ricordi?
+- 09:34 ♪ Alba sulla Serenissima
+- 09:37 ♪ Chi sono io
+- 09:41 ♪ Nessuno ci ha visto
 - 09:46 ♪ Tra le Acque e il Silenzio
-- 09:50 ♪ Maschera di Venezia
-- 09:53 ♪ Dell’amore parliamo dopo
-- 09:56 ♪ Straniero
+- 09:49 ♪ Tu sai amare
+- 09:52 ♪ La donna nelle ombre
+- 09:55 ♪ Non stanotte
 - 10:00 🎙 Capitolo 53: La Rinascita di Venezia (replica)
 - 10:05 🎙 Capitolo 54: Il Diritto delle Due Spade (replica)
-- 10:16 ♪ Due metà
+- 10:16 ♪ Dieci minuti
 - 10:19 🎙 Capitolo 55: Sangue sulla Maschera (replica)
 - 10:30 ♪ Cicatrice
-- 10:33 🎙 Capitolo 56: Il Piano di Arlecchino (replica)
+- 10:34 🎙 Capitolo 56: Il Piano di Arlecchino (replica)
 - 10:43 ♪ Promettilo
-- 10:46 🎙 Capitolo 57: Caro Genero (replica)
-- 11:01 ♪ Notte di mistero
-- 11:06 ♪ Sottomarino
-- 11:09 ♪ Polvere d’oro
-- 11:12 ♪ Sono il passato
-- 11:16 ♪ A febbraio torneremo
-- 11:19 ♪ Duecento anni
-- 11:23 ♪ Non stanotte
-- 11:28 ♪ Ti ricordi?
-- 11:31 ♪ Mongolfiera
-- 11:35 ♪ Sale e gelsomino
+- 10:47 🎙 Capitolo 57: Caro Genero (replica)
+- 11:01 ♪ Manoscritto d’acqua
+- 11:04 ♪ Due metà
+- 11:07 ♪ Il mistero più grande (lei)
+- 11:11 ♪ Tango in laguna
+- 11:15 ♪ Moretta
+- 11:18 ♪ Più dell’oro
+- 11:21 ♪ Per la prima volta
+- 11:24 ♪ Le donne di fuoco
+- 11:28 ♪ Sale e gelsomino
+- 11:31 ♪ Sotto la cupola di vetro
+- 11:35 ♪ Sottomarino
 - 11:38 ♪ Il volo della principessa
-- 11:41 ♪ Richiamo argentino
-- 11:44 ♪ Gondola senza gondoliere
-- 11:48 ♪ Maschera di Venezia (versione di Alessio)
-- 11:51 ♪ Sotto la cupola di vetro
-- 11:54 ♪ Credo in te
-- 11:58 ♪ Più dell’oro
-- 12:01 ♪ Maschera di Venezia
-- 12:05 ♪ Tango in laguna
-- 12:09 ♪ Carezza di luce
-- 12:12 ♪ Duecento inverni
-- 12:15 ♪ Lume blu
-- 12:18 ♪ Perché mi hai baciato?
-- 12:21 ♪ I tuoi occhi
-- 12:25 ♪ Per la prima volta
-- 12:28 ♪ Cuore puro
-- 12:31 ♪ Balla con me
-- 12:35 ♪ Le donne di fuoco
-- 12:39 ♪ Amore lunare
-- 12:41 ♪ Tra le Acque e il Silenzio
-- 12:45 ♪ Chi sono io
-- 12:49 ♪ Dieci minuti
-- 12:52 ♪ La donna nelle ombre
-- 12:55 ♪ Il mistero più grande
+- 11:41 ♪ Maschera di Venezia
+- 11:45 ♪ Asso di coppe
+- 11:48 ♪ Polvere d’oro
+- 11:52 ♪ Notte di mistero
+- 11:57 ♪ Benvenuto a casa mia
+- 12:00 ♪ Credo in te
+- 12:04 ♪ I tuoi occhi
+- 12:07 ♪ Il labirinto dei tuoi baci
+- 12:11 ♪ Cuore puro
+- 12:14 ♪ Baci fantasma
+- 12:18 ♪ Matevirus
+- 12:21 ♪ Il mate farsa
+- 12:25 ♪ Balla con me
+- 12:29 ♪ Duecento anni
+- 12:33 ♪ Maschera di Venezia (versione di Alessio)
+- 12:36 ♪ Gondola senza gondoliere
+- 12:40 ♪ Più veloce del vento
+- 12:43 ♪ Amore lunare
+- 12:46 ♪ Notte di insonnia
+- 12:48 ♪ Tra le Acque e il Silenzio
+- 12:52 ♪ Il mistero più grande
+- 12:56 ♪ Dita di ghiaccio
 - 13:00 🎙 Il carnevale
-- 13:01 ♪ Io, il sindaco
+- 13:01 ♪ Stretta a te
 - 13:04 🎙 L’incontro nella folla
-- 13:05 ♪ Benvenuto a casa mia
-- 13:08 🎙 La teoria delle acque · Il ballo
-- 13:09 ♪ Tu sai amare
-- 13:12 🎙 Il segreto dei simboli
-- 13:14 ♪ Asso di coppe
-- 13:17 🎙 La Loggia e l’interrogatorio
-- 13:18 ♪ Stretta a te
-- 13:21 🎙 Il bacio nel caos
-- 13:23 ♪ Dell’amore parliamo dopo
-- 13:26 ♪ Il labirinto dei tuoi baci
-- 13:29 ♪ Duecento inverni e un’estate
-- 13:34 ♪ Il mistero più grande (lei)
-- 13:38 ♪ Moretta
-- 13:41 ♪ Dita di ghiaccio
-- 13:44 ♪ Straniero
-- 13:48 ♪ Indovina il mio nome
-- 13:50 ♪ Sottomarino
-- 13:54 ♪ Baci fantasma
-- 13:58 ♪ Amare a duecento anni
-- 14:01 ♪ Duecento anni
-- 14:06 ♪ Polvere d’oro
-- 14:09 ♪ Mongolfiera
-- 14:13 ♪ Se mi senti
-- 14:16 ♪ Sale e gelsomino
-- 14:19 ♪ Promettilo
-- 14:23 ♪ Il canto delle sirene
-- 14:27 ♪ Matevirus
-- 14:31 ♪ Sono il passato
-- 14:34 ♪ Maschera di Venezia (versione di Alessio)
-- 14:37 ♪ Tango in laguna
-- 14:41 ♪ Il mate farsa
-- 14:43 ♪ Gondola senza gondoliere
-- 14:48 ♪ Ti ricordi?
-- 14:52 ♪ Due metà
-- 14:55 ♪ Duecento inverni
-- 14:57 ♪ Guardavo te
-- 15:01 ♪ Cicatrice
-- 15:05 ♪ Lume blu
-- 15:08 ♪ Sotto la cupola di vetro
-- 15:12 ♪ Carezza di luce
-- 15:15 ♪ Più veloce del vento
-- 15:18 ♪ Credo in te
-- 15:22 ♪ Amore lunare
-- 15:25 ♪ Dieci minuti
-- 15:29 ♪ Più dell’oro
-- 15:32 ♪ Le donne di fuoco
-- 15:35 ♪ Balla con me
-- 15:40 ♪ Perché mi hai baciato?
-- 15:42 ♪ Chi sono io
-- 15:46 ♪ Tu sai amare
-- 15:49 ♪ A febbraio torneremo
-- 15:53 ♪ Tra le Acque e il Silenzio
-- 15:56 ♪ Stretta a te
-- 15:59 ♪ Maschera di Venezia
-- 16:03 ♪ Per la prima volta
-- 16:06 ♪ Asso di coppe
-- 16:10 ♪ Il mistero più grande
-- 16:14 ♪ Il volo della principessa
-- 16:18 ♪ Benvenuto a casa mia
-- 16:21 ♪ Il mistero più grande (lei)
-- 16:25 ♪ Sottomarino
-- 16:29 ♪ Dita di ghiaccio
-- 16:32 ♪ Dell’amore parliamo dopo
-- 16:35 ♪ Richiamo argentino
-- 16:37 ♪ Duecento anni
-- 16:42 ♪ Notte di insonnia
-- 16:44 ♪ Nessuno ci ha visto
-- 16:49 ♪ La donna nelle ombre
-- 16:52 ♪ Non stanotte
-- 16:56 ♪ Polvere d’oro
+- 13:05 ♪ Se mi senti
+- 13:09 🎙 La teoria delle acque · Il ballo
+- 13:10 ♪ Alba sulla Serenissima
+- 13:14 🎙 Il segreto dei simboli
+- 13:15 ♪ Tu sai amare
+- 13:18 🎙 La Loggia e l’interrogatorio
+- 13:19 ♪ Dell’amore parliamo dopo
+- 13:22 🎙 Il bacio nel caos
+- 13:23 ♪ Ti ricordi?
+- 13:27 ♪ Promettilo
+- 13:31 ♪ Perché mi hai baciato?
+- 13:34 ♪ Due metà
+- 13:37 ♪ Mongolfiera
+- 13:40 ♪ Amare a duecento anni
+- 13:44 ♪ Duecento inverni
+- 13:47 ♪ Duecento inverni e un’estate
+- 13:51 ♪ Dieci minuti
+- 13:55 ♪ Straniero
+- 13:58 ♪ Più dell’oro
+- 14:01 ♪ Sale e gelsomino
+- 14:04 ♪ Richiamo argentino
+- 14:07 ♪ Lume blu
+- 14:10 ♪ Indovina il mio nome
+- 14:13 ♪ Chi sono io
+- 14:17 ♪ Il canto delle sirene
+- 14:21 ♪ Carezza di luce
+- 14:24 ♪ Sono il passato
+- 14:27 ♪ Maschera di Venezia
+- 14:31 ♪ Il mistero più grande (lei)
+- 14:35 ♪ Il volo della principessa
+- 14:39 ♪ Non stanotte
+- 14:43 ♪ Guardavo te
+- 14:47 ♪ Polvere d’oro
+- 14:50 ♪ Tango in laguna
+- 14:54 ♪ Credo in te
+- 14:58 ♪ Sottomarino
+- 15:01 ♪ Matevirus
+- 15:05 ♪ Cicatrice
+- 15:09 ♪ Duecento anni
+- 15:13 ♪ Sotto la cupola di vetro
+- 15:17 ♪ Benvenuto a casa mia
+- 15:20 ♪ Maschera di Venezia (versione di Alessio)
+- 15:23 ♪ Balla con me
+- 15:27 ♪ Asso di coppe
+- 15:30 ♪ Baci fantasma
+- 15:34 ♪ Notte di mistero
+- 15:39 ♪ A febbraio torneremo
+- 15:43 ♪ Tra le Acque e il Silenzio
+- 15:46 ♪ Il mistero più grande
+- 15:50 ♪ Amore lunare
+- 15:53 ♪ Dita di ghiaccio
+- 15:57 ♪ Stretta a te
+- 16:00 ♪ Le donne di fuoco
+- 16:03 ♪ Se mi senti
+- 16:07 ♪ Dell’amore parliamo dopo
+- 16:10 ♪ Ti ricordi?
+- 16:14 ♪ Perché mi hai baciato?
+- 16:16 ♪ Mongolfiera
+- 16:20 ♪ Due metà
+- 16:23 ♪ Per la prima volta
+- 16:27 ♪ Moretta
+- 16:30 ♪ Cuore puro
+- 16:32 ♪ Duecento inverni e un’estate
+- 16:37 ♪ Dieci minuti
+- 16:40 ♪ Gondola senza gondoliere
+- 16:44 ♪ Maschera di Venezia
+- 16:48 ♪ Nessuno ci ha visto
+- 16:52 ♪ Chi sono io
+- 16:56 ♪ Il labirinto dei tuoi baci
 - 17:00 🎙 Duecento anni e una domenica
-- 17:06 ♪ Maschera nera
+- 17:05 ♪ Maschera di Venezia
 - 17:09 🎙 La città sotto Venezia
-- 17:28 ♪ Maschera di Venezia
+- 17:28 ♪ Maschera nera
 - 17:32 🎙 Maschera di Venezia: dal Carnevale al coprifuoco
 - 17:47 ♪ Il canto delle sirene
 - 17:51 🎙 Oltre il Carnevale: le maschere di Venezia
-- 17:57 ♪ Maschera di Venezia (versione di Alessio)
-- 18:00 🎙 Venezia non è nata sull'acqua
-- 18:12 ♪ Cicatrice
-- 18:15 ♪ Baci fantasma
-- 18:19 ♪ Due metà
-- 18:22 ♪ Il labirinto dei tuoi baci
-- 18:26 ♪ Duecento inverni e un’estate
-- 18:30 ♪ Carezza di luce
-- 18:34 ♪ Promettilo
-- 18:37 ♪ Guardavo te
-- 18:41 ♪ Indovina il mio nome
-- 18:44 ♪ Il mistero più grande
-- 18:48 ♪ Il volo della principessa
-- 18:51 ♪ Il mistero più grande (lei)
-- 18:56 ♪ Tango in laguna
-- 19:00 ♪ Più veloce del vento
-- 19:03 ♪ Straniero
-- 19:06 ♪ Il mate farsa
-- 19:09 ♪ Amore lunare
-- 19:12 ♪ Stretta a te
-- 19:15 ♪ Gondola senza gondoliere
-- 19:19 ♪ Dieci minuti
-- 19:22 ♪ Lume blu
-- 19:26 ♪ Dita di ghiaccio
-- 19:29 ♪ Richiamo argentino
-- 19:32 ♪ Moretta
-- 19:34 ♪ Duecento inverni
-- 19:37 ♪ Non stanotte
-- 19:41 ♪ Sotto la cupola di vetro
-- 19:45 ♪ Amare a duecento anni
-- 19:49 ♪ Perché mi hai baciato?
-- 19:52 ♪ Polvere d’oro
-- 19:55 ♪ Maschera nera
-- 19:59 ♪ Benvenuto a casa mia
-- 20:02 ♪ Tu sai amare
-- 20:05 ♪ Mongolfiera
-- 20:09 ♪ Duecento anni
-- 20:13 ♪ Balla con me
-- 20:17 ♪ A febbraio torneremo
-- 20:21 ♪ Sottomarino
-- 20:24 ♪ Sale e gelsomino
-- 20:27 ♪ Più dell’oro
-- 20:30 ♪ Asso di coppe
-- 20:33 ♪ Il canto delle sirene
-- 20:38 ♪ Ti ricordi?
-- 20:41 ♪ Nessuno ci ha visto
-- 20:46 ♪ Cuore puro
-- 20:49 ♪ Manoscritto d’acqua
-- 20:51 ♪ I tuoi occhi
-- 20:55 ♪ Notte di mistero
+- 17:57 ♪ Matevirus
+- 18:01 🎙 Venezia non è nata sull'acqua
+- 18:13 ♪ Indovina il mio nome
+- 18:16 ♪ Sotto la cupola di vetro
+- 18:20 ♪ Notte di insonnia
+- 18:22 ♪ Balla con me
+- 18:26 ♪ Asso di coppe
+- 18:30 ♪ Notte di mistero
+- 18:35 ♪ Polvere d’oro
+- 18:38 ♪ Benvenuto a casa mia
+- 18:41 ♪ Dita di ghiaccio
+- 18:45 ♪ Richiamo argentino
+- 18:47 ♪ Le donne di fuoco
+- 18:51 ♪ Il mistero più grande
+- 18:56 ♪ Tu sai amare
+- 18:59 ♪ Carezza di luce
+- 19:02 ♪ Amare a duecento anni
+- 19:06 ♪ Credo in te
+- 19:10 ♪ Dieci minuti
+- 19:13 ♪ Lume blu
+- 19:16 ♪ Più dell’oro
+- 19:19 ♪ Due metà
+- 19:22 ♪ Il volo della principessa
+- 19:26 ♪ Duecento anni
+- 19:30 ♪ Baci fantasma
+- 19:33 ♪ A febbraio torneremo
+- 19:37 ♪ Per la prima volta
+- 19:41 ♪ Sale e gelsomino
+- 19:44 ♪ Stretta a te
+- 19:47 ♪ Sottomarino
+- 19:50 ♪ Nessuno ci ha visto
+- 19:55 ♪ Dell’amore parliamo dopo
+- 19:58 ♪ Tango in laguna
+- 20:02 ♪ Duecento inverni e un’estate
+- 20:06 ♪ Amore lunare
+- 20:09 ♪ Moretta
+- 20:12 ♪ I tuoi occhi
+- 20:15 ♪ Manoscritto d’acqua
+- 20:18 ♪ Duecento inverni
+- 20:21 ♪ Mongolfiera
+- 20:24 ♪ Promettilo
+- 20:28 ♪ Straniero
+- 20:31 ♪ Il labirinto dei tuoi baci
+- 20:35 ♪ La donna nelle ombre
+- 20:38 ♪ Gondola senza gondoliere
+- 20:42 ♪ Il mate farsa
+- 20:45 ♪ Io, il sindaco
+- 20:48 ♪ Alba sulla Serenissima
+- 20:52 ♪ Maschera di Venezia
+- 20:55 ♪ Non stanotte
 - 21:00 🎙 Capitolo 58: Il Volo dell’Angelo
-- 21:12 ♪ Le donne di fuoco
-- 21:16 🎙 Capitolo 59: Il Rischio dell’Amore
+- 21:12 ♪ Dita di ghiaccio
+- 21:15 🎙 Capitolo 59: Il Rischio dell’Amore
 - 21:24 🎙 Capitolo 60: La Giacca di Mendoza
-- 21:37 ♪ Cicatrice
-- 21:40 🎙 Capitolo 61: Una Sola Famiglia
-- 21:52 ♪ Indovina il mio nome
+- 21:36 ♪ Cicatrice
+- 21:39 🎙 Capitolo 61: Una Sola Famiglia
+- 21:52 ♪ Asso di coppe
 - 21:55 🎙 Capitolo 62: Roma
-- 21:59 ♪ Maschera di Venezia
+- 21:59 ♪ Perché mi hai baciato?
 - 22:02 🎙 Finale alternativo, 1: L’Assalto e la Purificazione
-- 22:08 ♪ La donna nelle ombre
-- 22:11 🎙 Finale alternativo, 2: La Chiamata di Roma
-- 22:19 ♪ Dieci minuti
-- 22:22 ♪ Dell’amore parliamo dopo
-- 22:25 ♪ Perché mi hai baciato?
-- 22:28 ♪ Straniero
-- 22:31 ♪ Tango in laguna
-- 22:35 ♪ Sono il passato
-- 22:38 ♪ Tra le Acque e il Silenzio
-- 22:42 ♪ Notte di insonnia
-- 22:44 ♪ Benvenuto a casa mia
-- 22:48 ♪ Amore lunare
-- 22:51 ♪ Dita di ghiaccio
-- 22:54 ♪ Carezza di luce
-- 22:57 ♪ Promettilo
-- 23:01 ♪ Tu sai amare
-- 23:04 ♪ Maschera di Venezia
-- 23:08 ♪ Sale e gelsomino
-- 23:11 ♪ Più dell’oro
-- 23:14 ♪ Il labirinto dei tuoi baci
-- 23:18 ♪ Nessuno ci ha visto
-- 23:22 ♪ Sotto la cupola di vetro
-- 23:26 ♪ Credo in te
-- 23:30 ♪ Il canto delle sirene
-- 23:34 ♪ Mongolfiera
-- 23:38 ♪ Chi sono io
-- 23:41 ♪ Duecento inverni
-- 23:44 ♪ Se mi senti
-- 23:48 ♪ Matevirus
-- 23:51 ♪ Notte di mistero
-- 23:56 ♪ Più veloce del vento
+- 22:07 ♪ Il mistero più grande
+- 22:12 🎙 Finale alternativo, 2: La Chiamata di Roma
+- 22:19 ♪ Più dell’oro
+- 22:22 ♪ Amare a duecento anni
+- 22:26 ♪ Ti ricordi?
+- 22:30 ♪ Tra le Acque e il Silenzio
+- 22:33 ♪ Nessuno ci ha visto
+- 22:38 ♪ Cuore puro
+- 22:41 ♪ Sale e gelsomino
+- 22:44 ♪ Guardavo te
+- 22:48 ♪ Indovina il mio nome
+- 22:50 ♪ Polvere d’oro
+- 22:54 ♪ Tango in laguna
+- 22:57 ♪ Moretta
+- 23:01 ♪ Duecento inverni
+- 23:03 ♪ Balla con me
+- 23:07 ♪ Straniero
+- 23:11 ♪ Amore lunare
+- 23:14 ♪ Matevirus
+- 23:18 ♪ Il labirinto dei tuoi baci
+- 23:22 ♪ Due metà
+- 23:25 ♪ A febbraio torneremo
+- 23:28 ♪ Lume blu
+- 23:31 ♪ Duecento anni
+- 23:36 ♪ Benvenuto a casa mia
+- 23:39 ♪ Sono il passato
+- 23:42 ♪ Dell’amore parliamo dopo
+- 23:45 ♪ Più veloce del vento
+- 23:48 ♪ Se mi senti
+- 23:52 ♪ Il mate farsa
+- 23:55 ♪ Notte di mistero
