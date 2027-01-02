@@ -1248,6 +1248,28 @@
     93
    ],
    "testo": "testi/46-a-febbraio-torneremo.txt"
+  },
+  {
+   "id": "il-labirinto-dei-tuoi-baci",
+   "title": "Il labirinto dei tuoi baci",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia",
+   "mood": "A",
+   "voice": "song",
+   "duration": 220,
+   "src": "https://robertfader4-pixel.github.io/radiomaschera/audio/canzoni/il-labirinto-dei-tuoi-baci.mp3",
+   "cap": [
+    8,
+    2
+   ],
+   "img": [
+    11,
+    12,
+    3,
+    4,
+    5
+   ],
+   "testo": "testi/il-labirinto-dei-tuoi-baci.txt"
   }
  ]
 }
