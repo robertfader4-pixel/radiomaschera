@@ -1270,6 +1270,25 @@
     5
    ],
    "testo": "testi/il-labirinto-dei-tuoi-baci.txt"
+  },
+  {
+   "id": "alba-sulla-serenissima",
+   "title": "Alba sulla Serenissima",
+   "artist": "Luis Fader",
+   "disc": "Maschera di Venezia",
+   "mood": "E",
+   "voice": "song",
+   "duration": 218,
+   "src": "https://robertfader4-pixel.github.io/radiomaschera/audio/canzoni/alba-sulla-serenissima.mp3",
+   "cap": [
+    61,
+    59
+   ],
+   "img": [
+    95,
+    90
+   ],
+   "testo": "testi/alba-sulla-serenissima.txt"
   }
  ]
 }
